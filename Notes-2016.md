@@ -1,1 +1,0 @@
-* Give more bacterial options
