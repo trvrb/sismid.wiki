@@ -11,6 +11,11 @@ Tiger Li, Charlton Callender, Maureen Kessler
 
 ## Serology
 - Four major serotypes. Antibody against one serotype generally cannot neutralize others.
+- ELISA
+- Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
+- Generally cannot determine the order of infection, despite original antigenic sin.
+
+
 
 ## Pathology
 - Wide spectrum of pathology:
