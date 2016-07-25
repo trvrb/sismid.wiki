@@ -7,4 +7,4 @@
 * [[Norovirus]]
 * [[Pneumococcus]]
 * [[Rotavirus]]
-* [[Swine flu]]
+
