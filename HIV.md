@@ -1,5 +1,5 @@
 # Groups
 
-Stephanie Stacy
+Stephanie Stacy, Sophia Ng, Elizabeth Duke
 
 # Notes
