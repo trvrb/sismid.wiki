@@ -1,4 +1,4 @@
 Pages:
 
-* [[Topic ideas]]
-* [[Practical ideas]]
+* [[Synthesis]]
+
