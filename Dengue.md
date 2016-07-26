@@ -13,15 +13,14 @@ Tiger Li, Charlton Callender, Maureen Kessler
 -- Dengue fever
 -- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
 
-## Serology
+## Phylogenetics
+- Pyke et al. 2016. Five distinct genotypes.
+![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
 
+## Serology
 - Four major serotypes. Antibody against one serotype generally cannot neutralize others.
 - ELISA
 - Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
 - Katzelnick et al. 2015.
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F2.large.jpg?width=800&height=600&carousel=1)
-
-## Phylogenetics
-- Pyke et al. 2016. Five distinct genotypes.
-![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
