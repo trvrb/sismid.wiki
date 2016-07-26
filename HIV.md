@@ -11,5 +11,5 @@ Intro:
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/HIV-SIV-phylogenetic-tree_straight.svg)
 
 Serology
-
-
+Fig 1 in Wrin et al. 1994
+This paper shows a delayed antibody response to the HIV isolates, indicating the HIV dynamics within host can be driven by evasion from host immunity inferred by antibody protection.
