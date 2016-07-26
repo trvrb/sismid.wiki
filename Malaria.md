@@ -19,6 +19,11 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
            These proteins are expressed on the surface of the infected red blood cells and are important to both the pathogen and the host's immune system; they control both how well the infected cells adhere to host cells but also the ease at which the host immune system can locate the infected cells. Transcriptional switching can occur between the about 60 _var_ genes which controls which PfEMP1 proteins are expressed on the surface to evade antibody response. In addition, these genes are subject to mutually exclusive transcriptional switching.
 
+     * Mathematical model of _var_ gene transcription profiles
+
+          Clones of different genotypes of _Pf_ showed very different patterns of gene transcription. In particular, it was shown that while the phenotypes presented were relatively stable, there were fluctuations in the gene expression. The authors decided to use a model to investigate how these switching profiles developed. This was a stochastic matrix (rows sum to 1), where the element [i,j] described the probability of switching from gene i to gene j, given gene i is "on" in the starting state. 
+
+     * Genetic Algorithms for Discrete Optimization Problem
 
 # Idle thoughts
 1. Overview of malaria:
