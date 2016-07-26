@@ -38,6 +38,7 @@ Presence o88f antibodies helps to produce more Rotavirus and increases its visab
 
 Protein A and Rotavirus Antiserum increased visibility (71% visability of Rotavirus with vs. 20% on standard electron microscope grids)
 
+Reference
 Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
 
 1998 research Menchaca et al
@@ -53,9 +54,11 @@ More subconversion to VP4 than VP7 by both tests, but titers found higher in VP7
 G1 VP7 responded more to G1 and G3 VP7
 G3 VP7 and P1A VP4 had homotypic responding
 
-
 Reference:
 Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
+
+2013 Department of Health
+
 
 
 ### Timeseries data
