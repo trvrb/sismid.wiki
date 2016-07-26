@@ -5,15 +5,22 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 # Notes
 
 ##HIV background
-Structure
+###Structure
 
--Gag: inner protein coats (capsid, matrix protein)
+-Gag: inner protein coats
+--*matrix protein
+--*capsid
 
--Pol: enzymes (protease, reverse transcriptase, integrase)
+-Pol: enzymes
+--*protease
+--*reverse transcriptase
+--*integrase
 
--Env: binding proteins (gp120 and gp41)
-
+-Env: binding proteins
+--*gp120
+--*gp41
 ![](http://education.expasy.org/images/HIV_virion.png)
+
 
 
 ##Lineages
@@ -42,4 +49,6 @@ Shankarappa 1999 Journal of Virology Paper
 - an intermediate phase lasting an average of 1.8 years, characterized by a continued increase in divergence but with stabilization or decline in diversity
 - and a late phase characterized by a slowdown or stabilization of divergence and continued stability or decline in diversity.
 
+###Within and between host phylogenies
 ![] (https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.29.45%20PM.png?attachauth=ANoY7cogyFwjys5bMDda-DTWaGFPoJ2GVOKgrcujSVdjhGIU9-kuItx5raxKWCKPX2H19jY0516K5PKIhHpDw9chDEKOfPTopJU-sWElNtLhQ_qpnhdGdBQxAGxPcUXx7eBeBsbu65SIHbuBptwp7KNqjSklSjr18XGktUhZdFy45L7S43trkKjclDSowN9G3xtmxkrSGcIMfTXU4hvOcmSPkmFaVQrSJzpOwz2d4lLXlpukZG9o5TJ82DBsHdMCLGLdd3PuDq0F&attredirects=0) 
+
