@@ -12,14 +12,16 @@ Tiger Li, Charlton Callender, Maureen Kessler
 -- Mild fever
 -- Dengue fever
 -- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
-- Estimated 60 million cases and 10,000 deaths per year globally. 
+- Estimated 60 million cases and 10,000 deaths per year globally.
+- No commercial vaccine
 
 ## Phylogenetics
 - Pyke et al. 2016. Five distinct genotypes.
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
 
 ## Serology
-- Four major serotypes. Infection gives lifelong immunity to just the exposure serotype. Antibody against one serotype generally cannot neutralize others.
+- Infection gives lifelong immunity to just the exposure serotype. Antibody against one serotype generally cannot neutralize others.
+- Antibody Dependent Enhancement (ADE) causes more severe disease when infected with a second serotype.  
 - ELISA
 - Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
