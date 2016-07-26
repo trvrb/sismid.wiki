@@ -40,4 +40,6 @@ Population and Within host evolution
 Shankarappa 1999 Journal of Virology Paper
 - an early phase of variable duration during which linear increases ( 1% per year) in both divergence and diversity were observed
 - an intermediate phase lasting an average of 1.8 years, characterized by a continued increase in divergence but with stabilization or decline in diversity
-- and a late phase characterized by a slowdown or stabilization of divergence and continued stability or decline in diversity. 
+- and a late phase characterized by a slowdown or stabilization of divergence and continued stability or decline in diversity.
+
+![] (https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.29.45%20PM.png?attachauth=ANoY7cogyFwjys5bMDda-DTWaGFPoJ2GVOKgrcujSVdjhGIU9-kuItx5raxKWCKPX2H19jY0516K5PKIhHpDw9chDEKOfPTopJU-sWElNtLhQ_qpnhdGdBQxAGxPcUXx7eBeBsbu65SIHbuBptwp7KNqjSklSjr18XGktUhZdFy45L7S43trkKjclDSowN9G3xtmxkrSGcIMfTXU4hvOcmSPkmFaVQrSJzpOwz2d4lLXlpukZG9o5TJ82DBsHdMCLGLdd3PuDq0F&attredirects=0) 
