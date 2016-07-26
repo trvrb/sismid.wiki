@@ -11,6 +11,14 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 
 -Resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
 
+[Chiara]
+- Colonization precedes the development of disease in the individual, and the nasopharynx acts as the main reservoir from which the bacteria are spread between individuals in the community. As high penicillin resistance levels are reported in pneumococci today, modeling trends and evaluating the effect of interventions are of great interest.
+
+- Since prevalence is a composite of both the incidence and the duration of carriage, an understanding of this relationship requires a separation of the two components. Large variations in the duration of nasopharyngeal pneumococcal carriage have been observed. Age has been reported to be an important determinant, with the longest duration of carriage seen in the youngest individuals (7, 19, 25). Previous studies have also shown that serogroups 6, 19, and 23 are carried for longer periods than other serogroups (11, 25).
+
+ref: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829115/
+
+
 
 #Available vaccines 
 -Pneumovax (Pneumococcal polysaccharide, PPV-23) and Prevnar (conjugate vaccine, PCV-13: (1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
