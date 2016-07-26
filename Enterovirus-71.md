@@ -14,4 +14,3 @@ Federica Giardina, Alice Corbella, Juhye Lee
 
 ![](http://jvi.asm.org/content/89/22/11500/F2.large.jpg)
 
-![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.g001)
