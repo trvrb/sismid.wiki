@@ -22,10 +22,14 @@ The second rotavirus vaccine, Rotarix, is made from one type of rotavirus origin
 
 ### Serology
 
-*Use of electron microscope grids
-*Coats of grids with Protein A and Rotavirus Anti-serum
-*Presence of antibodies helps to produce more Rotavirus and increases its visability
-*Protein A and Rotavirus Antiserum increased visibility (71% visability of Rotavirus with vs. 20% on standard electron microscope grids)
+Use of electron microscope grids
+
+Coats of grids with Protein A and Rotavirus Anti-serum
+
+Presence of antibodies helps to produce more Rotavirus and increases its visability
+
+Protein A and Rotavirus Antiserum increased visibility (71% visability of Rotavirus with vs. 20% on standard electron microscope grids)
+
 A Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
 
 ### Timeseries data
