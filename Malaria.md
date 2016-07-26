@@ -22,4 +22,12 @@ Kyle Gustafson, Sean Wu, Thu Tran
           - One of the oldest known diseases.
           - Peak 2003: 232m cases, 1.2m deaths worldwide.
           - 2013: 198m cases, 584k deaths.
-     * Species:
+     * Species in human:
+          - _Plasmodium falciparum_ widely studied
+          - _Plasmodium vivax_
+          - _Plasmodium malariae_
+          - _Plasmodium ovale_
+     * Life cycle
+![P.falciparum life cycle (source: CDC)](https://www.cdc.gov/malaria/images/graphs/life_cycle/malaria_lifecycle.gif)
+
+2. 
