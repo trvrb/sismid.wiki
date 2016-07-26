@@ -22,7 +22,7 @@ Structure
 
 Serology
 Fig 1 in Wrin et al. 1994
-This paper shows a delayed antibody response to the HIV isolates, indicating the HIV dynamics within host can be driven by evasion from host immunity inferred by antibody protection.
+This study used viruses and plasma from 11 patients with chronic infection (no average CD4 count or time from infection given). This paper shows a delayed antibody response to the HIV isolates, indicating the HIV dynamics within host can be driven by evasion from host immunity inferred by antibody protection.
 
 Population and Within host evolution
 [Fraser Science Paper - heritability of virulence](http://dx.doi.org/10.1126/science.1243727)
