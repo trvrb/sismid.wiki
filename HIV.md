@@ -22,15 +22,17 @@ Structure
 ## Determinants of Strain Space
 
 ### Within host immune evasion
-
 Serology Papaers
 Fig 1 in Wrin et al. 1994
 This paper shows a delayed antibody response to the HIV isolates, indicating the HIV dynamics within host can be driven by evasion from host immunity inferred by antibody protection.
+
+Variability in binding proteins (env) enables virus to adapt more quickly than host antibodies
+
+### Virus turnover rate
+[Perelson 2013 BMC Biology paper]
+Modeling plasma virus decay under therapy demonstrated the fast turnover of virus, explaining the potential for generation of mutants and the development of drug resistance. 
 
 ### Virulence
 Population and Within host evolution
 [Fraser Science Paper - heritability of virulence](http://dx.doi.org/10.1126/science.1243727)
 
-### Virus turnover rate
-[Perelson 2013 BMC Biology paper]
-Modeling plasma virus decay under therapy demonstrated the fast turnover of virus, explaining the potential for generation of mutants and the development of drug resistance. 
