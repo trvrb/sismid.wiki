@@ -29,4 +29,4 @@ Tiger Li, Charlton Callender, Maureen Kessler
 
 ## Timeseries
 
-## What limits Prediction?
+## Prediction?
