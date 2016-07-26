@@ -36,6 +36,16 @@ observed diversity.
 ## Serology of Pneumococcus
 More than 90 distinct serotypes have been identified around the world. There are two pneumococcus vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 7 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
 
+## Phylogenetics / Genetics
+
+The genome of Pneumococcus is about 2 million base pairs, with a core genome made up of 1553 genes. There are >200 sequence types that have been identified, however, there are a relatively small number of STs (and serotypes) that have been implicated in causing invasive disease.  One lineage of Pneumococcus, known as PMEN1, has historically been implicated in causing a significant portion of antibiotic resistant pneumococcal infections.  
+
+Pneumococcus is HIGHLY recombinogenic, which makes phylogenetic studies difficult. In a recent study that examined 240 PMEN1 isolates, of the 57,736 SNPs that were identified, 50,720 (88%) were due to recombination events. These recombination events are not equal opportunity. For example, they occur more frequently in genes that regulate capsule biosynthesis, and capsules are important in Pneumococcus pathogenesis. 
+
+![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/331/6016/430/F2.large.jpg)
+
+The plasticity of the Pneumococcus genome has contributed to its continued success in the face of clinical interventions such as vaccination, as described in more detail below. 
+
 
 ## Inferring competition from longitudinal data
 
