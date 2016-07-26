@@ -28,7 +28,7 @@ Federica Giardina, Alice Corbella, Juhye Lee
 # Timeseries
 
 Study of EV-A72 with CV-A16 in HFMD cases.
-![](http://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1001958)
+![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.g001)
 
 ![](https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s508a1f21.gif)
 
