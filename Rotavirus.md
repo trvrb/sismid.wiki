@@ -14,6 +14,9 @@ Enzyme linked immunosorbent assay (ELISA), antibodies and color change detect an
 
 2 vaccines have been created: RotaTeq and Rotarix. 
 
+
+### Phylodynamics
+
 Before the licensing of the RotaTeq and Rotarix vaccines, two new genotypes, G9 and G12, emerged in the human population and were able to spread across the entire globe in a very short time span.
 
 ![](http://mbe.oxfordjournals.org/content/27/10/2431/F1.large.jpg)
