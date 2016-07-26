@@ -26,3 +26,5 @@ This paper shows a delayed antibody response to the HIV isolates, indicating the
 
 Population and Within host evolution
 [Fraser Science Paper - heritability of virulence](http://dx.doi.org/10.1126/science.1243727)
+
+![](https://drive.google.com/file/d/0Bx3fdaaMPLGnWGtyOXNBNFpuTFk/view?usp=sharing)
