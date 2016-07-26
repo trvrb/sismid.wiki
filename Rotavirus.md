@@ -37,7 +37,7 @@ A Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotaviru
 
 ### Genetic data
 
-Before the licensing of the RotaTeq and Rotarix vaccines, two new genotypes, G9 and G12, emerged in the human population and were able to spread across the entire globe in a very short time span.
+Before the licensing of the RotaTeq and Rotarix vaccines, two new genotypes, G9 and G12, emerged in the human population and were able to spread across the entire globe in a very short time span. Based on 356 sequences for G9 and 140 sequences for G12, Matthijnsens et al. (2010) estimated mutation rates (nt substitutions/site/year) of 1.87   10 3 (1.45–2.27   10 3) for G9 and 1.66   10 3 (1.13–2.32   10 3) for G12.
 
 ![](http://mbe.oxfordjournals.org/content/27/10/2431/F1.large.jpg)
 
