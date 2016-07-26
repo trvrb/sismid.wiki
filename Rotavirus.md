@@ -24,7 +24,7 @@ The second rotavirus vaccine, Rotarix, is made from one type of rotavirus origin
 ### Timeseries data
 
 
-### Phylodynamics
+### Genetic data
 
 Before the licensing of the RotaTeq and Rotarix vaccines, two new genotypes, G9 and G12, emerged in the human population and were able to spread across the entire globe in a very short time span.
 
