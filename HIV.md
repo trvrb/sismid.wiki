@@ -32,16 +32,19 @@ Pol: enzymes
 
 ![] (https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.29.45%20PM.png?attachauth=ANoY7cogyFwjys5bMDda-DTWaGFPoJ2GVOKgrcujSVdjhGIU9-kuItx5raxKWCKPX2H19jY0516K5PKIhHpDw9chDEKOfPTopJU-sWElNtLhQ_qpnhdGdBQxAGxPcUXx7eBeBsbu65SIHbuBptwp7KNqjSklSjr18XGktUhZdFy45L7S43trkKjclDSowN9G3xtmxkrSGcIMfTXU4hvOcmSPkmFaVQrSJzpOwz2d4lLXlpukZG9o5TJ82DBsHdMCLGLdd3PuDq0F&attredirects=0) 
 
+###Inter-host Evolution
+-Multiple lineages persist through time  
+-Neutral demographic processes determine phylogenies
 
-### Within host immune evasion
--host immune response results in strong diversifying selection
--Variability in binding proteins (env) enables virus to adapt more quickly than host antibodies 
+### Within Host Immune Evasion
+-Host immune response results in strong diversifying selection  
+-Neutralizing antibody response drives rapid lineage turnover as HIV mutates to escape  
+-Leads to a ladder-like structure
 
 Serology Papaers
 Fig 1 in Wrin et al. 1994
 This paper shows a delayed antibody response to the HIV isolates, indicating the HIV dynamics within host can be driven by evasion from host immunity inferred by antibody protection.
 
- 
 
 ### Virus turnover rate
 [Perelson 2013 BMC Biology paper]
