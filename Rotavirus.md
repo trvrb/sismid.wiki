@@ -15,6 +15,8 @@ Fecal-oral transmission, damages small intestine and gastroproblems
 Enzyme linked immunosorbent assay (ELISA), antibodies and color change detect antigen
 
 2 vaccines have been created: RotaTeq and Rotarix. 
+The first rotavirus vaccine, RotaTeq, is made from a strain of rotavirus that was originally isolated from a calf. Human rotavirus proteins responsible for evoking protective antibodies, but incapable of causing disease, were also added. This combination of a calf rotavirus, which can't cause disease in children, with human rotavirus proteins, which protect against disease, allows babies to develop immunity without getting sick.
+The second rotavirus vaccine, Rotarix, is made from one type of rotavirus originally isolated from a person and weakened in the lab.
 
 ### Serology
 
