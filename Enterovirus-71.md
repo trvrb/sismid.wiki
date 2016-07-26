@@ -2,7 +2,7 @@
 
 Federica Giardina, Alice Corbella, Juhye Lee
 
-# Notes
+# Introduction
 
 ![](http://education.expasy.org/images/Picornaviridae_virion.jpg)
 
@@ -10,7 +10,10 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - Genogroups A-G (B and C responsible for larger outbreaks worldwide)
 - Capsid composed of four polypeptides: VP1, VP2, VP3, and VP4
 
+# Serology
+
 ![](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0080515.g002)
 
 ![](http://jvi.asm.org/content/89/22/11500/F2.large.jpg)
 
+# Timeseries
