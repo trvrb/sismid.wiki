@@ -6,12 +6,15 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 
 #Basic bacteriology
 -gram positive coccus, characteristically seen as a lancet-shaped  diplococcus 
+
 -Has a polysaccharide capsule which is important for virulence and is used for serotyping of the ~94 known serotypes
+
 -resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
 
 
 #Available vaccines 
 -Pneumovax (Pneumococcal polysaccharide, PPV-23) and Prevnar (conjugate vaccine, PCV-13: (1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
+
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: ![](http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)
 
 # Serology of Pneumococcus
