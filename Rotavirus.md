@@ -8,7 +8,9 @@ Double stranded RNA virus, immunity develops with each infection so adults are b
 
 
 
-8 species: 90% is species A, rest are B-H
+8 species: 90% is species A, rest are B-H. 
+
+So far, five groups (A to E) have been defined for RVs, with phylogenetic evidence suggesting the existence of three more (groups F to H). Virus strains belonging to different RV groups appear not to be able to exchange genome segments, i.e., reassort their genomes, during co-infection. In contrast, virus strains belonging to the same group can reassort their genomes, providing a mechanism for the evolution of novel viruses (Muller and Johne, 2007).
 
 Fecal-oral transmission, damages small intestine and gastroproblems
 
