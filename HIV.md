@@ -21,7 +21,7 @@ Structure
 
 ## Determinants of strain space
 
-# Within host immune evasion
+### Within host immune evasion
 
 Serology
 Fig 1 in Wrin et al. 1994
