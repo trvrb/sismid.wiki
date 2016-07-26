@@ -12,6 +12,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 -- Mild fever
 -- Dengue fever
 -- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
+- Estimate 60 million cases and 10,000 deaths per year globally. 
 
 ## Phylogenetics
 - Pyke et al. 2016. Five distinct genotypes.
