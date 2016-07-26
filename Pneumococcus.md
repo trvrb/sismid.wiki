@@ -39,6 +39,6 @@ More than 90 distinct serotypes have been identified around the world. There are
 
 - Models: Event-history models (SIS-CTMC) with competition parameters scaling acquisition and clearance rates
 
-- Inference: ML, Baysian inference by data augmentation, ABC
+- Inference: ML, Bayesian inference by data augmentation, ABC
 
 - References: Melegaro et al. Am. J. Epi (2009), Auranen et al. Am. J. Epi (2009), Hoti et al. BMC (2009), Mehtälä et al. Epidemiol (2013), Numminen et al. Biometry (2013).
