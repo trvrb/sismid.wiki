@@ -3,7 +3,7 @@
 Valerie Cortez, Shannon Banner, Shirleen Soh
 
 # Notes
-Virus characteristics 
+## Virus characteristics 
 * Non-enveloped, Group IV +ssRNA virus
 * 7 genogroups (60% divergence in capsid between genogroups, 20-30% within genogroup) comprised of 32 genotypes are known to infect humans
 ![](http://jcm.asm.org/content/53/2/373/F2.medium.gif)
@@ -11,7 +11,7 @@ Virus characteristics
 * New strains evolve every 2 to 3 years
 * Where do emergent strains come from?*
 
-Immune response & virus evolution
+## Immune response & virus evolution
 * Strain-specific, genotype-specific (ie. Immunity to homologous strain and limited heterologous cross-reactivity ranges 6 months to 2 years) 
 * Why is the antibody response so short-lived?*
 * Strain-specific genetic susceptibility based on histo-blood group antigen expressed on epithelial cells (functional FUT2 gene aka "secretors"), provides attachment factor for virus 
@@ -25,7 +25,7 @@ Laboratory Reports of Norovirus-Positive Specimens in England and Wales, 1991 to
 Season-associated novel antigen variants of GII.4 are highlighted in orange.
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=inline&id=info:doi/10.1371/journal.pmed.0050042.g001)
 
-Challenges
+## Challenges
 * No good animal model, human studies required for vaccine trials/challenge studies (only in adults)
 * Polyvalent vaccine? Updated yearly?*
 * Lack of robust cell culture system 
