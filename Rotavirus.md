@@ -42,3 +42,5 @@ Before the licensing of the RotaTeq and Rotarix vaccines, two new genotypes, G9 
 ![](http://mbe.oxfordjournals.org/content/27/10/2431/F1.large.jpg)
 
 For both the G9 and G12 strains, one particular (sub) lineage was able to disseminate and cause disease across the world. The most recent common ancestors of these particular two lineages were dated back to 1989 (1986–1992) and 1995 (1992–1998) for the G9 and G12 genotypes, respectively. These estimates suggest that a single novel RV (e.g., a vaccine escape mutant) can spread worldwide in little more than a decade (Matthijnssens et al., Mol. Biol. Evol., 2010).
+
+Suggestive evidence that in the mid-1980s, an interspecies transmission might have occurred from a RV from a porcine to a human host. The fact that the diversity inside the porcine subcluster appears to be greater than the diversity inside the human sub-cluster is suggestive for a transmission from a porcine to a human host (Teodoroff et al. 2005).
