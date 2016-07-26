@@ -16,7 +16,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 
 - Since prevalence is a composite of both the incidence and the duration of carriage, an understanding of this relationship requires a separation of the two components. Large variations in the duration of nasopharyngeal pneumococcal carriage have been observed. Age has been reported to be an important determinant, with the longest duration of carriage seen in the youngest individuals (7, 19, 25). Serogroups 6, 19, and 23 are carried for longer periods than other serogroups (11, 25).
 
-![(http://jcm.asm.org/content/45/3/948/F1.large.jpg)]
+![](http://jcm.asm.org/content/45/3/948/F1.large.jpg)
 ref: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829115/
 
 
