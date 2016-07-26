@@ -6,6 +6,7 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 
 Intro:
 -HIV background
+![](http://education.expasy.org/images/HIV_virion.png)
 -Where HIV's genetic diversity comes from
 -Lineages
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/HIV-SIV-phylogenetic-tree_straight.svg)
