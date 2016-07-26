@@ -15,8 +15,8 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 -Has a well conserved core genome, but is able to accept horizontal transfer of genetic elements (via transformation) from other pneumococci (or other bacterial species)—>increased diversity due to recombination events
 
-## Available vaccines 
--Pneumovax (Pneumococcal polysaccharide, PPV-23) and Prevnar (conjugate vaccine, PCV-13: (1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
+# Available vaccines 
+-Pneumovax (Pneumococcal polysaccharide, PPV-23) and Preener (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
 
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
