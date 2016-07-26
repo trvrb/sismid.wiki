@@ -9,6 +9,7 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - Non-enveloped, positive-sense single-stranded RNA virus
 - Genogroups A-G (B and C responsible for larger outbreaks worldwide)
 - Capsid composed of four polypeptides: VP1, VP2, VP3, and VP4
+- Responsible for diarrhea, rashes, and hand, foot and mouth disease
 
 # Genetics
 
