@@ -16,6 +16,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 - ELISA
 - Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
+![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F2.large.jpg?width=800&height=600&carousel=1)
 
 ## Phylogenetics
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
