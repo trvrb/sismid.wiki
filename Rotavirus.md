@@ -75,11 +75,21 @@ Australia Government Department of Health (2013). Rotavirus laboratory case defi
 
 ### Timeseries data
 
-Picture of timeseries data:
+# important point: rotavirus survives for 10-20 days outside of hosts 
 
-![](http://onlinelibrary.wiley.com/store/10.1111/ped.12592/asset/image_n/ped12592-fig-0001.png?v=1&t=ir431suj&s=0a5d6172e5d8424cd34269f2c9f39af49604a995)
-![](http://onlinelibrary.wiley.com/enhanced/figures/doi/10.1111/ped.12592#figure-viewer-ped12592-fig-0001)
+(see Rao et al. "Isolation of enteroviruses from water, suspended solids, and sediments from Galveston Bay: survival of poliovirus and rotavirus adsorbed to sediments." Applied and environmental microbiology 48.2 (1984): 404-409.)
 
+"The seasonal change in rotavirus gastroenteritis frequency is clearly shown."
+
+Now using (Celik et al. "Rotavirus and adenovirus gastroenteritis: time series analysis." Pediatrics International 57.4 (2015): 590-596.)
+
+Cold weather makes people stay indoors, closer to others and contaminated surfaces, but that too cold means people never leave and meet one another
+
+Also though, low temperatures can cause the virus to stay alive for a longer time when the infection is carried to open areas, they find optimal transmission around 9 deg C
+
+Maybe too winter means vitamin D deficiency, which has effects on immune system?
+
+http://dbrvs.weebly.com/hosting.html
 
 ### Genetic data
 
