@@ -22,15 +22,37 @@ The second rotavirus vaccine, Rotarix, is made from one type of rotavirus origin
 
 ### Serology
 
+Outline
+Serological binding and neutralization data
+Antigenic cartography
+Exercise: Antigenic map
+Original antigenic sin
+
+1980 Research by Nicolaieff et al:
+
 Use of electron microscope grids
 
 Coats of grids with Protein A and Rotavirus Anti-serum
 
-Presence of antibodies helps to produce more Rotavirus and increases its visability
+Presence o88f antibodies helps to produce more Rotavirus and increases its visability
 
 Protein A and Rotavirus Antiserum increased visibility (71% visability of Rotavirus with vs. 20% on standard electron microscope grids)
 
-A Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
+Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
+
+1998 research Menchaca et al
+
+70 infants with NtAb titers determined, 37 of which included an epitope blocking assay 
+
+For infants, panels used Rotavirus reassortants with one human Rotavirus surface protein (G1, G4, VP7, P1A, P1B, VP4 serotypes) and one heterologous animal Rotavirus strain
+
+Each surface protein created homotypic and heterotypic NtAbs
+
+More subconversion to VP4 than VP7 by both tests, but titers found higher in VP7 vs VP4
+
+G1 VP7 responded more to G1 and G3 VP7
+G3 VP7 and P1A VP4 had homotypic responding
+
 
 ### Timeseries data
 
