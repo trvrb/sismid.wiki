@@ -8,17 +8,17 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 ###Structure
 
 Gag: inner protein coats  
--*matrix protein  
--*capsid  
+-matrix protein  
+-capsid  
 
 Pol: enzymes  
--*protease  
--*reverse transcriptase  
--*integrase  
+-protease  
+-reverse transcriptase  
+-integrase  
 
 **Env: binding proteins**  
--*gp120  
--*gp41  
+-gp120  
+-gp41  
 
 ![](http://education.expasy.org/images/HIV_virion.png)
 
