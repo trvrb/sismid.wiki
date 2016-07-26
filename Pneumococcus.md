@@ -4,7 +4,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 
 # Notes
 
-#Basic bacteriology
+## Basic bacteriology
 -Gram positive coccus, characteristically seen as a lancet-shaped  diplococcus 
 
 -Has a polysaccharide capsule which is important for virulence and is used for serotyping of the ~94 known serotypes
