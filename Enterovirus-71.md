@@ -10,6 +10,10 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - Genogroups A-G (B and C responsible for larger outbreaks worldwide)
 - Capsid composed of four polypeptides: VP1, VP2, VP3, and VP4
 
+# Genetics
+
+![](http://jvi.asm.org/content/84/7/3339/F2.large.jpg)
+
 # Serology
 (Seroprevalence of Human Enterovirus 71 and Coxsackievirus A16 in Guangdong, China, in Pre- and Post-2010 HFMD Epidemic Period. Li et al. 2013)
 ![](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0080515.g002)
