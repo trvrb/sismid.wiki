@@ -30,4 +30,4 @@ Kyle Gustafson, Sean Wu, Thu Tran
      * Life cycle
 ![P.falciparum life cycle (source: CDC)](https://www.cdc.gov/malaria/images/graphs/life_cycle/malaria_lifecycle.gif)
 
-2. 
+2. Pathology
