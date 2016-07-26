@@ -19,7 +19,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
 
 ## Serology
-- Four major serotypes. Antibody against one serotype generally cannot neutralize others.
+- Four major serotypes. Infection gives lifelong immunity to just the exposure serotype. Antibody against one serotype generally cannot neutralize others.
 - ELISA
 - Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
@@ -28,7 +28,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F2.large.jpg?width=800&height=600&carousel=1)
 
 ## Timeseries
-
+- Recker et al. 2009. Multistrain SIR model.
 ![](http://d10k7sivr61qqr.cloudfront.net/content/royinterface/10/86/20130414/F2.large.jpg?width=800&height=600&carousel=1)
 
 ## Prediction?
