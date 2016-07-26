@@ -13,8 +13,10 @@ Federica Giardina, Alice Corbella, Juhye Lee
 # Serology
 
 ![](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0080515.g002)
+(Seroprevalence of Human Enterovirus 71 and Coxsackievirus A16 in Guangdong, China, in Pre- and Post-2010 HFMD Epidemic Period. Li et al. 2013)
 
 ![](http://jvi.asm.org/content/89/22/11500/F2.large.jpg)
+(Mapping Enterovirus A71 Antigenic Determinants from Viral Evolution. Huang et al. 2015)
 
 # Timeseries
 
