@@ -58,7 +58,7 @@ G3 VP7 and P1A VP4 had homotypic responding
 
 Picture of timeseries data:
 
-![](http://onlinelibrary.wiley.com/store/10.1111/ped.12592/asset/image_n/ped12592-fig-0001.png?v=1&t=ir3pqyn5&s=ad2746c3611effc4d294dd9885af3d8b230bc097)
+![](http://onlinelibrary.wiley.com/store/10.1111/ped.12592/asset/image_n/ped12592-fig-0001.png)
 
 
 ### Genetic data
