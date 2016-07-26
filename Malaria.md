@@ -3,7 +3,7 @@
 Kyle Gustafson, Sean Wu, Thu Tran
 
 # Outline
-1.  Overview of malaria parasite:
+1.  Overview of malaria:
      * Prevalence.
      * The number of _Plasmodium_ species in human.
 
