@@ -12,7 +12,7 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - Responsible for diarrhea, rashes, and hand, foot and mouth disease
 
 # Genetics
-
+(Evolutionary Genetics of Human Enterovirus 71: Origin, Population Dynamics, Natural Selection, and Seasonal Periodicity of the VP1 Gene. Tee et al. 2010)
 ![](http://jvi.asm.org/content/84/7/3339/F2.large.jpg)
 
 # Serology
@@ -28,8 +28,6 @@ Federica Giardina, Alice Corbella, Juhye Lee
 # Timeseries
 
 Study of EV-A72 with CV-A16 in HFMD cases.
-
-
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.g001)
 
 ![](https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s508a1f21.gif)
