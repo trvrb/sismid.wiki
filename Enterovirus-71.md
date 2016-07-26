@@ -18,4 +18,4 @@ Federica Giardina, Alice Corbella, Juhye Lee
 
 # Timeseries
 
-![](https://www.cdc.gov/mmwr/preview/mmwrhtml/ss5508a1.htm#fig21)
+![](https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s508a1f21.gif)
