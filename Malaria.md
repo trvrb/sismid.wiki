@@ -35,4 +35,4 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
      ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
 
-     ![](https://thuontheblog.files.wordpress.com/2016/07/sompob.png)
+     ![](https://thuontheblog.files.wordpress.com/2016/07/sompob1.png)
