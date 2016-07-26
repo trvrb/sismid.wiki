@@ -4,11 +4,14 @@ Tiger Li, Charlton Callender, Maureen Kessler
 
 # Notes
 
-## Virology
-
+## Background
 - s.s. (+) RNA Flavivirius
 - Transmitted by Aedes aegypti and A. albopictus.
-- 
+- Wide spectrum of pathology:
+-- Asymptomatic infection
+-- Mild fever
+-- Dengue fever
+-- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
 
 ## Serology
 
@@ -22,10 +25,3 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ## Phylogenetics
 - Pyke et al. 2016. Five distinct genotypes.
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
-
-## Pathology
-- Wide spectrum of pathology:
--- Asymptomatic infection
--- Mild fever
--- Dengue fever
--- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
