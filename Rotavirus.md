@@ -34,6 +34,10 @@ A Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotaviru
 
 ### Timeseries data
 
+Picture of timeseries data:
+
+![](http://onlinelibrary.wiley.com/store/10.1111/ped.12592/asset/image_n/ped12592-fig-0001.png?v=1&t=ir3pqyn5&s=ad2746c3611effc4d294dd9885af3d8b230bc097)
+
 
 ### Genetic data
 
