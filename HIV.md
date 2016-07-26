@@ -5,8 +5,11 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 # Notes
 
 ##HIV background
+Structure
+*Gag - inner protein coats (capsid, matrix protein)
+*Pol - enzymes (protease, reverse transcriptase, integrase)
+*Env - binding proteins (gp120 and gp41)
 ![](http://education.expasy.org/images/HIV_virion.png)
-
 
 
 ##Lineages
