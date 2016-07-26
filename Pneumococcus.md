@@ -31,3 +31,10 @@ observed diversity.
 
 ## Serology of Pneumococcus
 More than 90 distinct serotypes have been identified around the world. There are two pneumococcus vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 7 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
+
+
+## Inferring competition from longitudinal data
+Commonly used dataset types: Longitudinal data from small social groups (DCC, schools, households)
+Models: Event-history models (SIS-CTMC) with competition parameters scaling acquisition and clearance rates
+Inference: ML, Baysian inference by data augmentation, ABC
+References: Melegaro et al. Am. J. Epi (2009), Auranen et al. Am. J. Epi (2009), Hoti et al. BMC (2009), Mehtälä et al. Epidemiol (2013), Numminen et al. Biometry (2013).
