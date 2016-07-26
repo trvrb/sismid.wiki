@@ -17,7 +17,7 @@ Kyle Gustafson, Sean Wu, Thu Tran
 4. Antigenic switching
      * _var_ gene encoded Erythrocyte Membrane Protein 1 (PfEMP1)
 
-           These proteins are expressed on the surface of the infected red blood cells and are important to both the pathogen and the host's immune system; they control both how well the infected cells adhere to host cells but also the ease at which the host immune system can locate the infected cells.
+           These proteins are expressed on the surface of the infected red blood cells and are important to both the pathogen and the host's immune system; they control both how well the infected cells adhere to host cells but also the ease at which the host immune system can locate the infected cells. Transcriptional switching can occur between the about 60 _var_ genes which controls which PfEMP1 proteins are expressed on the surface to evade antibody response. In addition, these genes are subject to mutually exclusive transcriptional switching.
 
 
 # Idle thoughts
