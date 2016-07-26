@@ -19,4 +19,4 @@ Challenges
 * No good animal model, human studies required for vaccine trials/challenge studies (only in adults)
 * Polyvalent vaccine? Updated yearly?*
 * Lack of robust cell culture system 
-* Serology difficult with such antigenically distinct strains, limited sensitiviy
+* Serology difficult with such antigenically distinct strains, limited sensitivity
