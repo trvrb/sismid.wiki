@@ -19,7 +19,8 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 ![](http://jcm.asm.org/content/45/3/948/F1.large.jpg)
 ref: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829115/
 
-
+It is unclear why some serotypes can persist at all: they are more easily cleared from carriage and compete poorly in vivo. Weak serotype-specific immunity and an acquired response not specific to the capsule can together reproduce
+observed diversity.
 
 ## Available vaccines 
 -Pneumovax (Pneumococcal polysaccharide, PPV-23) and Prevnar (conjugate vaccine, PCV-13: (1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
