@@ -15,6 +15,7 @@ Immune response & virus evolution
 * Why is the antibody response so short-lived?*
 * Strain-specific genetic susceptibility based on histo-blood group antigen expressed on epithelial cells (functional FUT2 gene aka "secretors"), provides attachment factor for virus 
 * Diversity in HBGAs (carbohydrates) allows virus to explore antigenic space to avoid host immunity, evidenced by faster evolution of capsid domain that binds HBGAs
+* Evolution of the GII genogroup is epochal: long periods of stasis followed by bursts of evolution. Therefore, noroviruses appear to be under heavy selective pressure from herd immunity. In particular, the P2 region of the capsid which contains both antigenic sites and carbohydrate binding ligands is evolving at a faster rate than regions not coding for surface residues.
 
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=inline&id=info:doi/10.1371/journal.pmed.0050042.g001)
 
