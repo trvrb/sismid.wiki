@@ -5,11 +5,11 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 # Notes
 
 #Basic bacteriology
--gram positive coccus, characteristically seen as a lancet-shaped  diplococcus 
+-Gram positive coccus, characteristically seen as a lancet-shaped  diplococcus 
 
 -Has a polysaccharide capsule which is important for virulence and is used for serotyping of the ~94 known serotypes
 
--resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
+-Resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
 
 
 #Available vaccines 
