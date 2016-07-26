@@ -57,17 +57,17 @@ G3 VP7 and P1A VP4 had homotypic responding
 Reference:
 Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
 
-2013 Department of Health
+2013 Australia Department of Health, Serology Tests
 
-3.6 Serological tests
-3.6.1 Suitable specimens
+Uses clotted blood and stool samples 7 days after beginning of illness. 
 
-Clotted blood 1 week after illness. Stool at the commencement and one week after illness.
+Serology is not considered high diagnostic tool due to high seropositivity in Group A Rotavirus in children and adults.(why?) 
 
-Rework this!!!! and compare to US government
-3.6.2 Sensitivity and specificity
+Stool can be tested immediately to determine illness where Rotavirus IgM is tested 7 days after illness begins, thus serum is less likely to be used for diagnostics.
 
-These tests have been used for epidemiologic studies of rotavirus but high seropositivity for rotavirus group A in the majority of older children and adults has precluded the use of serology as a diagnostic tool. Rotavirus IgM may be detected in serum about a week after illness commences but this is not useful where stool is available to be tested on presentation. Serum IgA has been the most widely used marker for rotavirus infection in vaccine trials, and is the best serologic indicator of reinfection. There are no commercial kits available to measure rotavirus antibodies. This method will not be discussed further.
+Serum IgA best marker for Rotavirus vaccine studies and indicator for reinfection with serology tests.
+
+In Australia, no kits are available test for Rotavirus antibodies.
 
 Reference
 
