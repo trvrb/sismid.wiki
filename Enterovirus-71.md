@@ -14,6 +14,8 @@ Federica Giardina, Alice Corbella, Juhye Lee
 # Genetics
 (Evolutionary Genetics of Human Enterovirus 71: Origin, Population Dynamics, Natural Selection, and Seasonal Periodicity of the VP1 Gene. Tee et al. 2010)
 ![](http://jvi.asm.org/content/84/7/3339/F2.large.jpg)
+- For subgenogroups, observed low diversity at any one point in time, but high divergence - high turnover
+- Most subgenogroups show low dN/dS ratios (strong purifying selection); however, found specific sites under positive selection
 
 # Serology
 (Seroprevalence of Human Enterovirus 71 and Coxsackievirus A16 in Guangdong, China, in Pre- and Post-2010 HFMD Epidemic Period. Li et al. 2013)
