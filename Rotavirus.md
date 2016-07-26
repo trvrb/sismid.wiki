@@ -59,7 +59,19 @@ Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.
 
 2013 Department of Health
 
+3.6 Serological tests
+3.6.1 Suitable specimens
 
+Clotted blood 1 week after illness. Stool at the commencement and one week after illness.
+
+Rework this!!!! and compare to US government
+3.6.2 Sensitivity and specificity
+
+These tests have been used for epidemiologic studies of rotavirus but high seropositivity for rotavirus group A in the majority of older children and adults has precluded the use of serology as a diagnostic tool. Rotavirus IgM may be detected in serum about a week after illness commences but this is not useful where stool is available to be tested on presentation. Serum IgA has been the most widely used marker for rotavirus infection in vaccine trials, and is the best serologic indicator of reinfection. There are no commercial kits available to measure rotavirus antibodies. This method will not be discussed further.
+
+Reference
+
+Australia Government Department of Health (2013). Rotavirus laboratory case definition (LCD). Retrieved on July 26, 2016 from: http://www.health.gov.au/internet/main/publishing.nsf/Content/cda-phlncd-rotavirus.htm
 
 ### Timeseries data
 
