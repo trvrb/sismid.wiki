@@ -5,6 +5,7 @@ Valerie Cortez, Shannon Banner, Shirleen Soh
 # Notes
 ## Virus characteristics 
 * Non-enveloped, Group IV +ssRNA virus
+* Transmission: Person to person, foodborne, waterborne, and fomites
 * 7 genogroups (60% divergence in capsid between genogroups, 20-30% within genogroup) comprised of 32 genotypes are known to infect humans
 ![](http://jcm.asm.org/content/53/2/373/F2.medium.gif)
 * Humans are the only known reservoir
