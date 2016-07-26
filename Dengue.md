@@ -29,4 +29,6 @@ Tiger Li, Charlton Callender, Maureen Kessler
 
 ## Timeseries
 
+![](http://d10k7sivr61qqr.cloudfront.net/content/royinterface/10/86/20130414/F2.large.jpg?width=800&height=600&carousel=1)
+
 ## Prediction?
