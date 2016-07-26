@@ -7,18 +7,18 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 ##HIV background
 ###Structure
 
--Gag: inner protein coats  
---*matrix protein  
---*capsid  
+Gag: inner protein coats  
+-*matrix protein  
+-*capsid  
 
--Pol: enzymes  
---*protease  
---*reverse transcriptase  
---*integrase  
+Pol: enzymes  
+-*protease  
+-*reverse transcriptase  
+-*integrase  
 
--**Env: binding proteins**  
---*gp120  
---*gp41  
+**Env: binding proteins**  
+-*gp120  
+-*gp41  
 
 ![](http://education.expasy.org/images/HIV_virion.png)
 
