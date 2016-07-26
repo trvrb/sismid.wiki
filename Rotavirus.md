@@ -54,6 +54,10 @@ G1 VP7 responded more to G1 and G3 VP7
 G3 VP7 and P1A VP4 had homotypic responding
 
 
+Reference:
+Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
+
+
 ### Timeseries data
 
 Picture of timeseries data:
