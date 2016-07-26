@@ -5,11 +5,15 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Maroles
 # Notes
 
 ## Basic bacteriology
--Gram positive coccus, characteristically seen as a lancet-shaped  diplococcus 
+-The "Name Game": Streptococcus pneumoniae = S. pneumoniae = Strep pneumo = pneumococcus 
 
--Has a polysaccharide capsule which is important for virulence and is used for serotyping of the ~94 known serotypes
+-Gram positive coccus, characteristically seen clinically as a lancet-shaped  diplococcus 
 
 -Resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
+
+-Has a polysaccharide capsule which is important for virulence and is used for serotyping of the ~94 known serotypes. The polysaccharide capsule facilitates adhesion and invasion of tissues as well as evasion from the host immune cells.
+
+-Has a well conserved core genome, but is able to accept horizontal transfer of genetic elements (via transformation) from other pneumococci (or other bacterial species)—>increased diversity due to recombination events
 
 [Chiara]
 - Colonization precedes the development of disease in the individual, and the nasopharynx acts as the main reservoir from which the bacteria are spread between individuals in the community. As high penicillin resistance levels are reported in pneumococci today, modeling trends and evaluating the effect of interventions are of great interest.
