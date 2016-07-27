@@ -30,6 +30,7 @@ Pol: enzymes
 ###Within and between host phylogenies
 -High mutation rates  
 -Short generation times  
+-Recombination
 
 ![] (https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.29.45%20PM.png?attachauth=ANoY7cogyFwjys5bMDda-DTWaGFPoJ2GVOKgrcujSVdjhGIU9-kuItx5raxKWCKPX2H19jY0516K5PKIhHpDw9chDEKOfPTopJU-sWElNtLhQ_qpnhdGdBQxAGxPcUXx7eBeBsbu65SIHbuBptwp7KNqjSklSjr18XGktUhZdFy45L7S43trkKjclDSowN9G3xtmxkrSGcIMfTXU4hvOcmSPkmFaVQrSJzpOwz2d4lLXlpukZG9o5TJ82DBsHdMCLGLdd3PuDq0F&attredirects=0) 
 
