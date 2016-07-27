@@ -9,7 +9,7 @@ Valerie Cortez, Shannon Banner, Shirleen Soh
 * 7 genogroups (60% divergence in capsid between genogroups, 20-30% within genogroup) comprised of 32 genotypes are known to infect humans
 ![](http://jcm.asm.org/content/53/2/373/F2.medium.gif)
 * Humans are the only known reservoir
-* New strains evolve every 2 to 3 years
+* New strains emerge every 2 to 3 years
 * Where do emergent strains come from?*
 
 ## Immune response & virus evolution
@@ -31,4 +31,4 @@ Season-associated novel antigen variants of GII.4 are highlighted in orange.
 * Serology difficult with such antigenically distinct strains, limited sensitivity
 * No good animal model, human studies required for vaccine trials/challenge studies (only in adults)
 * Polyvalent vaccine? Updated yearly?*
-* Forecasting would be difficult since strains 'hide out' in reservoir populations and can re-emerge
+* Forecasting would be difficult since strains can be maintained at low levels in reservoir populations and then re-emerge
