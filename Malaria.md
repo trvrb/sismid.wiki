@@ -2,13 +2,28 @@
 
 Kyle Gustafson, Sean Wu, Thu Tran
 
-# Outline
+# Contents
 1.  Overview of malaria:
-     * Prevalence.
-     * The number of _Plasmodium_ species in human.
+     * Prevalence:
+          - One of the oldest known diseases.
+          - Peak 2003: 232m cases, 1.2m deaths worldwide.
+          - 2013: 198m cases, 584k deaths.
+
+     * _Plasmodium_ species in human:
+          - _Plasmodium falciparum_ widely studied
+          - _Plasmodium vivax_
+          - _Plasmodium malariae_
+          - _Plasmodium ovale_
+
      * The life cycle of _Plasmodium falciparum_.
+          ![P.falciparum life cycle (source: CDC)](https://www.cdc.gov/malaria/images/graphs/life_cycle/malaria_lifecycle.gif)
+          ![](http://journals.plos.org/plospathogens/article/figure/image?size=large&download=&id=info:doi/10.1371/journal.ppat.1004871.g001)
 
 2. Pathology
+     ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
+
+     ![](https://thuontheblog.files.wordpress.com/2016/07/sompob1.png)
+
      * Innate immunity
      * Adaptive immunity
 
@@ -28,24 +43,3 @@ Kyle Gustafson, Sean Wu, Thu Tran
          The regulatory system was modeled by creating a network from the stochastic matrix where nodes were genes and edges represented the transition probabilities. To try to balance these two competing demands the authors used genetic algorithm to optimize for both average path length (maximize) and robustness of network to removal of individual nodes. Increasing average path length represents the pressure to avoid the host immune system while robustness represents the pressure to easily be able to switch between genes. Optimizing only for average path length gave a circular network while optimizing for robustness led to a fully connected network. Optimizing for both led to a mixed network where there are some nodes with a high out-degree and some nodes with a high in-degree that the authors posit is an evolutionary compromise between the two competing demands.
 
      * Testing Hypotheses by Within-host Model
-
-# Idle thoughts
-1. Overview of malaria:
-     * Prevalence:
-          - One of the oldest known diseases.
-          - Peak 2003: 232m cases, 1.2m deaths worldwide.
-          - 2013: 198m cases, 584k deaths.
-     * Species in human:
-          - _Plasmodium falciparum_ widely studied
-          - _Plasmodium vivax_
-          - _Plasmodium malariae_
-          - _Plasmodium ovale_
-     * Life cycle
-
-     ![P.falciparum life cycle (source: CDC)](https://www.cdc.gov/malaria/images/graphs/life_cycle/malaria_lifecycle.gif)
-
-2. Pathology
-
-     ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
-
-     ![](https://thuontheblog.files.wordpress.com/2016/07/sompob1.png)
