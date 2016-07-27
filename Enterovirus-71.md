@@ -24,7 +24,9 @@ Federica Giardina, Alice Corbella, Juhye Lee
 # Serology
 (Seroprevalence of Human Enterovirus 71 and Coxsackievirus A16 in Guangdong, China, in Pre- and Post-2010 HFMD Epidemic Period. Li et al. 2013)
 ![](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0080515.g002)
-
+- Seroprevalence of neutralizing antibodies to EV71 in Guangdong increased after 2010 HFMD epidemic
+- Before 2010 epidemic, seroprevalence rises steadily with age, except for a dip in 2y age group (decline of maternally-acquired antibodies, 2 y/o children stay at home)
+- EV71 seroprevalence higher after 2010 epidemic in 1-3 y/o age group (infection largely occurred in this age group)
 
 
 (Mapping Enterovirus A71 Antigenic Determinants from Viral Evolution. Huang et al. 2015)
