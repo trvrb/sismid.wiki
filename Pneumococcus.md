@@ -46,6 +46,7 @@ pneumococci, such as the multidrug-resistant serotype 19A.
 
 - Based on evidence frommultilocus sequence typing (MLST) from America (12) and Europe (13), some of these are thought to include capsule switch variants of PMEN1 lineage.
 
+![(http://www.cdc.gov/vaccines/pubs/surv-manual/images/chapt11-fig1.gif)]
 
 ## Phylogenetics / Genetics
 
