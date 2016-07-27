@@ -53,9 +53,8 @@ Wrin et al. 1994
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.49.35%20PM.png?attachauth=ANoY7crMJJul76iB79wGs7hpYe8U1jArKrweOWIoHPJ54NTFf0--6sI1tEF0jPoa_uJBcycyC-NFG0ACOp1UeK5tuA41RL07bDucpK81Bt4h7GWbuPr_O1QhZbnGZCZhaL86mJT58cGYRRdFa0uXKBuJhzWV0Uufu5lV23mLqwYW7JNkW6OZ3WUXjjqWUQyeVCfogPc0AJvexNsB_hdfPGBbP2odYNoy3Fj_ovIF6ew9j_2RyxQiwyT2uYO-HE4rU-kyrC62LZcR&attredirects=0)
 
 
-#### Virulence
-Population and Within host evolution
-[Fraser Science Paper - heritability of virulence](http://dx.doi.org/10.1126/science.1243727)
+#### Virulence and transmission efficency
+Fraser et al, 2014 Science Paper (http://dx.doi.org/10.1126/science.1243727)
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.53.01%20PM.png?attachauth=ANoY7crG3-kmLSJ5uHZjKIvfwntoa8oh-BaIW0S0L3dg7t3PzDWBa-1yX6Tc7FRRGJxAAmTqvWuiJr23MJ5XAUofd0TnxBSYjSaHoY4XQwHVVFdk-YV_s6KLP7AuJl9XN7vFA8NfsP-h1NU3aT6vf33gmG26VB_au1rL0PoNQpnlwfsVJwgxjJOerU6ydpMEMB_j5p50neuBYMCTmKLYepukHOlVuVSXbnM2rEP86c9uhaNaO-erUn_6EGnhTInRPgVjF63g22cU&attredirects=0)
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.53.09%20PM.png?attachauth=ANoY7cq3wyGNoXrP6rBUUuzCrZCm08LZn85iPceDcrdYw5EckybH54I5d7dGaXl6J4J2KN39JrUUOjhJpYrsI3gwKd9grwiQ-mjUyRWVHJ9HeK-TVtU6XOcoxn0s1c6n9zZnrvpTw6oacYII6-oSrStvLaYw19HkA1w9LsxLTD0-keaYYYwgpahRBHkz9dHyen2kiA6kZQjN2nWDrYC3r1kvKhWjaetBFlE-1gZ4W8XSslIjaV9VcQ1GcbiQWuwQ3M63OZyQmrDM&attredirects=0)
 
