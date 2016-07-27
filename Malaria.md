@@ -17,7 +17,9 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
      * The life cycle of _Plasmodium falciparum_.
           ![P.falciparum life cycle (source: CDC)](https://www.cdc.gov/malaria/images/graphs/life_cycle/malaria_lifecycle.gif)
-          ![](http://journals.plos.org/plospathogens/article/figure/image?size=large&download=&id=info:doi/10.1371/journal.ppat.1004871.g001)
+               _Plasmodium falciparum_ life cycle from CDC
+          ![P.falciparum life cycle (source: Nilssons et al. 2015, PLOS Pathogens)](http://journals.plos.org/plospathogens/article/figure/image?size=large&download=&id=info:doi/10.1371/journal.ppat.1004871.g001)
+               _Plasmodium falciparum_ life cycle from Nilssons et al. 2015, PLOS Pathogens
 
 2. Pathology
      ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
