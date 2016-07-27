@@ -41,10 +41,12 @@ Enterovirus A71 (EV-A71) and Coxsackievirus A16 (CV-A16) in HFMD cases (Takahash
 
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.g001)
 
-Dyanamic model for cross related immunity:
+Dynamic model for cross related immunity.
 
-$$X_i$$
+Very heterogenuos results.
 
-![](https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s508a1f21.gif)
+![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.t002)
+
+Simulation of the results from different vaccination policy.
 
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.g003)
