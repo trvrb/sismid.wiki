@@ -18,6 +18,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ## Phylogenetics
 - Pyke et al. 2016.
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f3.jpg)
+![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
 
 ## Serology
 - Infection gives lifelong immunity to just the exposure serotype. Antibody against one serotype generally cannot neutralize others.
