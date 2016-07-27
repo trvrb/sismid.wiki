@@ -6,8 +6,6 @@ Jennifer Coomes, Guy Baele, Daniel Reeves, Raabya Rossenkhan
 
 Double stranded RNA virus, immunity develops with each infection so adults are basically immune.
 
-
-
 8 species: 90% is species A, rest are B-H. 
 
 So far, five groups (A to E) have been defined for RVs, with phylogenetic evidence suggesting the existence of three more (groups F to H). Virus strains belonging to different RV groups appear not to be able to exchange genome segments, i.e., reassort their genomes, during co-infection. In contrast, virus strains belonging to the same group can reassort their genomes, providing a mechanism for the evolution of novel viruses (Muller and Johne, 2007).
@@ -75,19 +73,23 @@ Australia Government Department of Health (2013). Rotavirus laboratory case defi
 
 ### Timeseries data
 
-If I actually had the time, there are some interesting points to be made about the virus. I would probably start with an SIR model. Then:
+If I actually had the time, there are some interesting points to be made about the virus. I would probably start with an SIR model incorporating these facts:
 
-The virus basically only infects 5 year olds. Immune protection is extremely successful so we might allow for 2 susceptible compartments having very different infectivity parameters.
-The virus can live for 10-20 days in the environment, so there is a large reservoir in that sense as well.
-The virus is very seasonal, which appears to both be due to faster viral degradation at higher temperatures, increased contact in colder climates when people are inside and closer to one another, and potentially even immune weakness due to vitamin D deficiency. See Celik et al. 2015 though I can't understand why colder months have higher humidity.
+1. The virus basically only infects 5 year olds. 
+
+2. Immune protection is extremely successful so we might allow for 2 susceptible compartments having very different infectivity parameters.
+
+3. The virus can live for 10-20 days in the environment, so there is a large reservoir in that sense as well.
+
+4. The virus is very seasonal, which appears to both be due to faster viral degradation at higher temperatures, increased contact in colder climates when people are inside and closer to one another, and potentially even immune weakness due to vitamin D deficiency. See Celik et al. 2015 though I can't understand why colder months have higher humidity.
 Perhaps the system might be something like
 
-$\dot{S}_k = \mu - \beta_k(t) S_k I - \alpha $
-$\dot{S}_a = \alpha - \beta_a(t) S_a I $
-$\dot{I}_k = \beta_k(t) S_k I - \gamma R_k  $
-$\dot{I}_a = \beta_a(t) S_a I  - \gamma R_a $
-$\dot{R}_i = \gamma (R_k+R_a) $
-$\dot{V} = \pi I - \delta V $
+$$ \dot{S}_k = \mu - \beta_k(t) S_k I - \alpha $$
+$$ \dot{S}_a = \alpha - \beta_a(t) S_a I $$
+$$ \dot{I}_k = \beta_k(t) S_k I - \gamma R_k  $$
+$$ \dot{I}_a = \beta_a(t) S_a I  - \gamma R_a $$
+$$ \dot{R}_i = \gamma (R_k+R_a) $$
+$$ \dot{V} = \pi I - \delta V $$
 
 given kids subscripted $k$ and adults subscripted $a$. We also have free virus $latex V$ that is produced proportional to the number of infectives and cleared with the rate $latex \delta$. Then the number of infecteds is $latex I=I_k+I_a+\phi V$, the sum of all infecteds and with a conversion rate between free virus. Then we would have that the infectivities obey $latex \beta_k(t) \gg \beta_a(t)$ but are both seasonally forced with some oscillating function of time. We have $latex \mu$ the birth rate, $latex \alpha$ the aging rate, $latex \gamma$, and the recovery rate which we assume to be the same for all.
 
