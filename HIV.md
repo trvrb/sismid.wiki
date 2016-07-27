@@ -53,6 +53,10 @@ Wrin et al. 1994
 Fraser et al, 2014 Science (http://dx.doi.org/10.1126/science.1243727)
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%207.01.46%20PM.png?attachauth=ANoY7cq0onrVN7D4MQQ46G_hlnuO99Z8ls5QLX8LvI9uFp_t6-MTCCUWw4j08PKmOiHIa_Pv28Ijr_U3f04cyM_kZMRDcJXWxvTc9LWaN47fZ5mN9Y0s4pxdU9ovZd0KiJ64bkUKAQ7VMJtcvLBxt7cI3feBzirp-Mq5bpuKmLvc0xphJYxVOIc1uHoLcqN9BuXYTmIn8g-YeX01AgPV8cmHkqphjQN2rUzsw1Z2gKmhiLxvp9Ip-N9YHs5TbAxd518oGegVacGt&attredirects=0)
 
+#### Divergence and diversity depends on found virus group
+Zanini et al. 2015 elife
+![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-27%20at%208.27.26%20AM.png?attachauth=ANoY7coBEoUAEprF24cZbLx4V45LlvAEt2p1MWupRM_rVbJyODBZI3_wYEFIWAwQeaWlGhj9q1p9wi8xrLUIvZD1iOjQAQkGt_P-p2lrxAQXw74nf7Na-xy6fX_MnCsjlxaMTnosX_gEs5u-dPrpQJwECZjbnN8zylaFdqi5a7uPnKAqTIB1G8R5X3eqSh7idpRpU7PskNhXQkZUFycyDBxEDKdbnwbX6FSEzd6PpR0ROLmlpNHPL85Bhi7IiDEwjnAaPL1TuAoM&attredirects=0)
+
 #### Divergence and diversity changes depending on time since seroconversion to the founder virus
 Shankarappa 1999 Journal of Virology Paper
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%206.44.18%20PM.png?attachauth=ANoY7cpM_TbN6UTRL1qAFcVVqsAQMKmg_HQy4nL0qyPmDDLpnlGB8uKg1WzwFE_2SNvhqZ6kRSOQ8GtRlcWo-pHcEJI7TekWrCQdp24wRtyd9YfYiwo_eWZgH4m6zPZo4DyarqJC6lxepXJJACfTNpslrEQ9ebfY-CHLpiZNljXYnGmnjoW-OMP7YyJwq-E1U4bvgrotpLoX8faZzaCwwe75OXRk8UOJ_EqqC2kGWT32Kb0ylVl9vx_wPuoneGQqmLEFiRh92wyw&attredirects=0)
