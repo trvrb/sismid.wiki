@@ -43,7 +43,9 @@ Enterovirus A71 (EV-A71) and Coxsackievirus A16 (CV-A16) in HFMD cases (Takahash
 
 Dyanamic model for cross related immunity:
 
-_E = mc ^2^_
+```math #yourmathlabel
+a + b = c
+```
 
 ![](https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s508a1f21.gif)
 
