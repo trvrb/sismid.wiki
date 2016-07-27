@@ -24,8 +24,10 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
 2. Pathology
      ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
+           Ross and Thomson 1910
 
      ![](https://thuontheblog.files.wordpress.com/2016/07/sompob1.png)
+           Saralamba 2015, PhD Thesis; Data: Collins and Jeffery 1999, AJTMH
 
      * Innate immunity
      * Adaptive immunity
