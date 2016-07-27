@@ -63,3 +63,6 @@ Shankarappa 1999 Journal of Virology Paper
 - and a late phase characterized by a slowdown or stabilization of divergence and continued stability or decline in diversity.
 
 
+##Limitations on Modeling
+- Huge diversity both within and between hosts  
+- Multi-pronged and complex attack on host immune system
