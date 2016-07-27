@@ -60,4 +60,4 @@ The plasticity of the Pneumococcus genome has contributed to its continued succe
 
 - Inference: ML, Bayesian inference by data augmentation, ABC
 
-- References: Melegaro et al. Am. J. Epi (2009), Auranen et al. Am. J. Epi (2009), Hoti et al. BMC (2009), Mehtälä et al. Epidemiol (2013), Numminen et al. Biometry (2013).
+- References: Melegaro et al. Am. J. Epi (2007), Auranen et al. Am. J. Epi (2009), Hoti et al. BMC (2009), Mehtälä et al. Epidemiol (2013), Numminen et al. Biometry (2013).
