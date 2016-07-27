@@ -17,13 +17,17 @@ Kyle Gustafson, Sean Wu, Thu Tran
 4. Antigenic switching
      * _var_ gene encoded Erythrocyte Membrane Protein 1 (PfEMP1)
 
-           These proteins are expressed on the surface of the infected red blood cells and are important to both the pathogen and the host's immune system; they control both how well the infected cells adhere to host cells but also the ease at which the host immune system can locate the infected cells. Transcriptional switching can occur between the about 60 _var_ genes which controls which PfEMP1 proteins are expressed on the surface to evade antibody response. In addition, these genes are subject to mutually exclusive transcriptional switching.
+           These proteins are expressed on the surface of the infected red blood cells and are important to both the pathogen and the host's immune system; they control both how well the infected cells adhere to host cells but also the ease at which the host immune system can locate the infected cells. Transcriptional switching can occur between the about 60 _var_ genes which controls which PfEMP1 proteins are expressed on the surface to evade antibody response. In addition, these genes are subject to mutually exclusive transcriptional switching. This means that _falciparum_ parasites are subject to 2 opposing pressures: if too many proteins are expressed the parasite may easily be detected by the host immune system; if too few proteins are expressed the parasite will not be able to bind enough host cells.
 
      * Mathematical model of _var_ gene transcription profiles
 
           Clones of different genotypes of _Pf_ showed very different patterns of gene transcription. In particular, it was shown that while the phenotypes presented were relatively stable, there were fluctuations in the gene expression. The authors decided to use a model to investigate how these switching profiles developed. This was a stochastic matrix (rows sum to 1), where the element [i,j] described the probability of switching from gene i to gene j, given gene i is "on" in the starting state. 
 
      * Genetic Algorithms for Discrete Optimization Problem
+
+         The regulatory system was modeled by creating a network from the stochastic matrix where nodes were genes and edges represented the transition probabilities. To try to balance these two competing demands the authors used genetic algorithm to optimize for both average path length (maximize) and robustness of network to removal of individual nodes. Increasing average path length represents the pressure to avoid the host immune system while robustness represents the pressure to easily be able to switch between genes. Optimizing only for average path length gave a circular network while optimizing for robustness led to a fully connected network. Optimizing for both led to a mixed network where there are some nodes with a high out-degree and some nodes with a high in-degree that the authors posit is an evolutionary compromise between the two competing demands.
+
+     * Testing Hypotheses by Within-host Model
 
 # Idle thoughts
 1. Overview of malaria:
