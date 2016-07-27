@@ -14,6 +14,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 -- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
 - Estimated 60 million cases and 10,000 deaths per year globally.
 - No commercial vaccine
+![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)
 
 ## Phylogenetics
 - Pyke et al. 2016.
