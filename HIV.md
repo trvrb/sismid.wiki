@@ -6,9 +6,9 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 
 ##HIV background
 ###Structure
-Gag: inner protein coats  
-Pol: enzymes  
-**Env: binding proteins**  
+_gag_: inner protein coats  
+_pol_: enzymes  
+**_env_: binding proteins**  
 
 ![](http://education.expasy.org/images/HIV_virion.png)
 
