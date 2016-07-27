@@ -30,7 +30,8 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F2.large.jpg?width=800&height=600&carousel=1)
 
 ## Timeseries
+- Adams et al. 2006. 
+![](http://www.pnas.org/content/103/38/14234/F1.large.jpg)
+
 - Recker et al. 2009. Multistrain SIR model.
 ![](http://d10k7sivr61qqr.cloudfront.net/content/royinterface/10/86/20130414/F2.large.jpg?width=800&height=600&carousel=1)
-
-## Prediction?
