@@ -9,7 +9,8 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - Non-enveloped, positive-sense single-stranded RNA virus
 - Genogroups A-G (B and C responsible for larger outbreaks worldwide)
 - Capsid composed of four polypeptides: VP1, VP2, VP3, and VP4
-- Responsible for diarrhea, rashes, and hand, foot and mouth disease
+- Responsible for diarrhea, rashes, and hand, foot and mouth disease; fecal-oral or close contact transmission
+- First isolated and characterized from cases in California in 1969; recent outbreaks in Australia, Cambodia, China, and Taiwan
 
 # Genetics
 (Evolutionary Genetics of Human Enterovirus 71: Origin, Population Dynamics, Natural Selection, and Seasonal Periodicity of the VP1 Gene. Tee et al. 2010)
