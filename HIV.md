@@ -47,6 +47,7 @@ Lemey et al. 2006 AIDS Reviews
 -Leads to a ladder-like structure
 
 Wrin et al. 1994
+
 Antigenic changes in HIV virus was more advanced than antibody response -> Immune Pressure, Immune Evasion
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.49.35%20PM.png?attachauth=ANoY7crMJJul76iB79wGs7hpYe8U1jArKrweOWIoHPJ54NTFf0--6sI1tEF0jPoa_uJBcycyC-NFG0ACOp1UeK5tuA41RL07bDucpK81Bt4h7GWbuPr_O1QhZbnGZCZhaL86mJT58cGYRRdFa0uXKBuJhzWV0Uufu5lV23mLqwYW7JNkW6OZ3WUXjjqWUQyeVCfogPc0AJvexNsB_hdfPGBbP2odYNoy3Fj_ovIF6ew9j_2RyxQiwyT2uYO-HE4rU-kyrC62LZcR&attredirects=0)
 
