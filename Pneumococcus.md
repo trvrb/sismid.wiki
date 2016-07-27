@@ -34,18 +34,14 @@ More than 90 distinct serotypes have been identified around the world. There are
 
 ## Ecology
 
-- 1970s: multidrug-resistant clones of pneumococcus emerge. Decreased susceptibility to antibiotics is a big concern.
+- 1970s: multidrug-resistant clones of pneumococcus emerged. Decreased susceptibility to antibiotics started to be big concern. Anti-bacterial vaccination was encouraged to limit the spread of the antibiotic-resistant strains.
 
-- Anti-bacterial vaccination is encouraged to limit the spread of the antibiotic-resistant strains.
-
-- After the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7), IPD decreased in the targeted population.
+- After the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7), IPD decreased (children <5 years old in the time series).
 ![](http://www.cdc.gov/vaccines/pubs/surv-manual/images/chapt11-fig1.gif)
 
-IPD among children <5 years old from 1998 through 2015 in the United States.
-
-- However, this has been accompanied by a rise in disease caused by nonvaccine-serotype pneumococci, such as the multidrug-resistant serotype 19A.
-
+- However, this has been accompanied by a rise in disease caused by nonvaccine-serotype pneumococci.
 ![](http://www.thelancet.com/cms/attachment/2032919183/2049231570/gr1.jpg)
+
 - There is evidence for competition between different strains → the non-vaccine strains benefit from the decline of the vaccine-strains.
 
 - New concern: only the strain composition is altered, but no change is achieved in the prevalence of the carriage of pneumococcal strains.
