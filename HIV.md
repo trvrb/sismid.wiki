@@ -6,7 +6,6 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 
 ##HIV background
 ###Structure
-
 Gag: inner protein coats  
 -matrix protein  
 -capsid  
@@ -21,6 +20,8 @@ Pol: enzymes
 -gp41  
 
 ![](http://education.expasy.org/images/HIV_virion.png)
+
+##HIV's Mechanisms 
 
 ##Diversity of Lineages
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/HIV-SIV-phylogenetic-tree_straight.svg)
@@ -46,15 +47,15 @@ Fig 1 in Wrin et al. 1994
 This paper shows a delayed antibody response to the HIV isolates, indicating the HIV dynamics within host can be driven by evasion from host immunity inferred by antibody protection.
 
 
-### Virus turnover rate
+#### Virus turnover rate
 [Perelson 2013 BMC Biology paper]
 Modeling plasma virus decay under therapy demonstrated the fast turnover of virus, explaining the potential for generation of mutants and the development of drug resistance. 
 
-### Virulence
+#### Virulence
 Population and Within host evolution
 [Fraser Science Paper - heritability of virulence](http://dx.doi.org/10.1126/science.1243727)
 
-### Divergence and diversity changes depending on the time since seroconversion to the founder virus
+#### Divergence and diversity changes depending on the time since seroconversion to the founder virus
 Shankarappa 1999 Journal of Virology Paper
 - an early phase of variable duration during which linear increases ( 1% per year) in both divergence and diversity were observed
 - an intermediate phase lasting an average of 1.8 years, characterized by a continued increase in divergence but with stabilization or decline in diversity
