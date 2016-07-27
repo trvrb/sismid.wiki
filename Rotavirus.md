@@ -26,7 +26,7 @@ Antigenic cartography
 Exercise: Antigenic map
 Original antigenic sin
 
-1980 Research by Nicolaieff et al:
+**1980 Research by Nicolaieff et al:**
 
 * Use of electron microscope grids
 
@@ -36,7 +36,7 @@ Original antigenic sin
 
 * Protein A and Rotavirus Antiserum increased visibility (71% visibility of Rotavirus with vs. 20% on standard electron microscope grids)
 
-1998 research Menchaca et al (SISMID article)
+**1998 research Menchaca et al (SISMID article)**
 
 * 70 infants with NtAb titers determined, 37 of which included an epitope blocking assay 
 
@@ -45,12 +45,14 @@ Original antigenic sin
 * Each surface protein created homotypic and heterotypic NtAbs
 
 * More subconversion to VP4 than VP7 by both tests, but titers found higher in VP7 vs VP4
+
 * G1 VP7 responded more to G1 and G3 VP7
+
 * G3 VP7 and P1A VP4 had homotypic responding
 
-US Department of Health
+**US Department of Health**
 
-2013 Australia Department of Health, Serology Tests
+**2013 Australia Department of Health, Serology Tests**
 
 * Uses clotted blood and stool samples 7 days after beginning of illness. 
 
