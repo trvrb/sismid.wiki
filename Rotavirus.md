@@ -32,14 +32,11 @@ Use of electron microscope grids
 
 Coats of grids with Protein A and Rotavirus Anti-serum
 
-Presence o88f antibodies helps to produce more Rotavirus and increases its visability
+Presence of antibodies helps to produce more Rotavirus and increases its visibility
 
-Protein A and Rotavirus Antiserum increased visibility (71% visability of Rotavirus with vs. 20% on standard electron microscope grids)
+Protein A and Rotavirus Antiserum increased visibility (71% visibility of Rotavirus with vs. 20% on standard electron microscope grids)
 
-Reference
-Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
-
-1998 research Menchaca et al
+1998 research Menchaca et al (SISMID article)
 
 70 infants with NtAb titers determined, 37 of which included an epitope blocking assay 
 
@@ -52,24 +49,27 @@ More subconversion to VP4 than VP7 by both tests, but titers found higher in VP7
 G1 VP7 responded more to G1 and G3 VP7
 G3 VP7 and P1A VP4 had homotypic responding
 
-Reference:
-Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
+US Department of Health
 
 2013 Australia Department of Health, Serology Tests
 
-Uses clotted blood and stool samples 7 days after beginning of illness. 
+* Uses clotted blood and stool samples 7 days after beginning of illness. 
 
-Serology is not considered high diagnostic tool due to high seropositivity in Group A Rotavirus in children and adults.(why?) 
+* Serology is not considered high diagnostic tool due to high seropositivity in Group A Rotavirus in children and adults.
 
-Stool can be tested immediately to determine illness where Rotavirus IgM is tested 7 days after illness begins, thus serum is less likely to be used for diagnostics.
+* Stool can be tested immediately to determine illness where Rotavirus IgM is tested 7 days after illness begins, thus serum is less likely to be used for diagnostics.
 
-Serum IgA best marker for Rotavirus vaccine studies and indicator for reinfection with serology tests.
+* Serum IgA best marker for Rotavirus vaccine studies and indicator for reinfection with serology tests.
 
-In Australia, no kits are available test for Rotavirus antibodies.
+* In Australia, no kits are available test for Rotavirus antibodies.
 
-Reference
+References: 
 
 Australia Government Department of Health (2013). Rotavirus laboratory case definition (LCD). Retrieved on July 26, 2016 from: http://www.health.gov.au/internet/main/publishing.nsf/Content/cda-phlncd-rotavirus.htm
+
+Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
+
+Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
 
 ### Timeseries data
 
