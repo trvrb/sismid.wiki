@@ -52,9 +52,6 @@ Wrin et al. 1994
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.49.35%20PM.png?attachauth=ANoY7crMJJul76iB79wGs7hpYe8U1jArKrweOWIoHPJ54NTFf0--6sI1tEF0jPoa_uJBcycyC-NFG0ACOp1UeK5tuA41RL07bDucpK81Bt4h7GWbuPr_O1QhZbnGZCZhaL86mJT58cGYRRdFa0uXKBuJhzWV0Uufu5lV23mLqwYW7JNkW6OZ3WUXjjqWUQyeVCfogPc0AJvexNsB_hdfPGBbP2odYNoy3Fj_ovIF6ew9j_2RyxQiwyT2uYO-HE4rU-kyrC62LZcR&attredirects=0)
 
 
-#### Virulence and transmission efficency
-Fraser et al, 2014 Science (http://dx.doi.org/10.1126/science.1243727)
-![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%207.01.46%20PM.png?attachauth=ANoY7cq0onrVN7D4MQQ46G_hlnuO99Z8ls5QLX8LvI9uFp_t6-MTCCUWw4j08PKmOiHIa_Pv28Ijr_U3f04cyM_kZMRDcJXWxvTc9LWaN47fZ5mN9Y0s4pxdU9ovZd0KiJ64bkUKAQ7VMJtcvLBxt7cI3feBzirp-Mq5bpuKmLvc0xphJYxVOIc1uHoLcqN9BuXYTmIn8g-YeX01AgPV8cmHkqphjQN2rUzsw1Z2gKmhiLxvp9Ip-N9YHs5TbAxd518oGegVacGt&attredirects=0)
 
 #### Divergence depends on what was the founder virus
 Zanini et al. 2015 elife
@@ -65,6 +62,11 @@ Shankarappa 1999 Journal of Virology Paper
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%206.44.18%20PM.png?attachauth=ANoY7cpM_TbN6UTRL1qAFcVVqsAQMKmg_HQy4nL0qyPmDDLpnlGB8uKg1WzwFE_2SNvhqZ6kRSOQ8GtRlcWo-pHcEJI7TekWrCQdp24wRtyd9YfYiwo_eWZgH4m6zPZo4DyarqJC6lxepXJJACfTNpslrEQ9ebfY-CHLpiZNljXYnGmnjoW-OMP7YyJwq-E1U4bvgrotpLoX8faZzaCwwe75OXRk8UOJ_EqqC2kGWT32Kb0ylVl9vx_wPuoneGQqmLEFiRh92wyw&attredirects=0)
 
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%206.11.09%20PM.png?attachauth=ANoY7cq99m-gfD1x2wyK0-WYR_Rw5JCJgKN6bzDXXK5_NAdrsVLhMrrxuL8KOn9FuNb7Yxsad2Ty3zRflFTXYdZr1oxi2m9GgU_7tA2cfet9xme31HYZKxxUSGbcLGtnTQOoS5la2rMhmH8IxgojCoth519yY2cVBJKZKmj5oNHz9_fpavZeVwMY1CUGtddrLJFck1a3ociKrVv4r_-2puWvS8Sact7Lr2VvON8rNhYpw3aLZsUgS-XFVB4K2U6GO2JA7ndApTw7&attredirects=0)
+
+
+#### Virulence and transmission efficency
+Fraser et al, 2014 Science (http://dx.doi.org/10.1126/science.1243727)
+![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%207.01.46%20PM.png?attachauth=ANoY7cq0onrVN7D4MQQ46G_hlnuO99Z8ls5QLX8LvI9uFp_t6-MTCCUWw4j08PKmOiHIa_Pv28Ijr_U3f04cyM_kZMRDcJXWxvTc9LWaN47fZ5mN9Y0s4pxdU9ovZd0KiJ64bkUKAQ7VMJtcvLBxt7cI3feBzirp-Mq5bpuKmLvc0xphJYxVOIc1uHoLcqN9BuXYTmIn8g-YeX01AgPV8cmHkqphjQN2rUzsw1Z2gKmhiLxvp9Ip-N9YHs5TbAxd518oGegVacGt&attredirects=0)
 
 
 ##Limitations on Modeling
