@@ -45,16 +45,15 @@ More than 90 distinct serotypes have been identified around the world. There are
 - New concern: only the strain composition is altered, but no reduction in the burden of disease is achieved.
 ![](http://www.thelancet.com/cms/attachment/2032919183/2049231570/gr1.jpg)
 
-
 ## Phylogenetics / Genetics
 
-The genome of Pneumococcus is about 2 million base pairs, with a core genome made up of 1553 genes. There are >200 sequence types that have been identified, however, there are a relatively small number of STs (and serotypes) that have been implicated in causing invasive disease.  One lineage of Pneumococcus, known as PMEN1, has historically been implicated in causing a significant portion of antibiotic resistant pneumococcal infections.  
+The genome of Pneumococcus is about 2 million base pairs, with a core genome made up of 1553 genes (https://en.wikipedia.org/wiki/Streptococcus_pneumoniae). There are >200 sequence types that have been identified, however, there are a relatively small number of STs (and serotypes) that have been implicated in causing invasive disease.  One lineage of Pneumococcus, known as PMEN1, has historically been implicated in causing a significant portion of antibiotic resistant pneumococcal infections.  
 
-Pneumococcus is HIGHLY recombinogenic, which makes phylogenetic studies difficult. In a recent study that examined 240 PMEN1 isolates, of the 57,736 SNPs that were identified, 50,720 (88%) were due to recombination events. These recombination events are not equal opportunity. For example, they occur more frequently in genes that regulate capsule biosynthesis, and capsules are important in Pneumococcus pathogenesis. 
+Pneumococcus is HIGHLY recombinogenic, which makes phylogenetic studies difficult. In a recent study that examined 240 PMEN1 isolates, of the 57,736 SNPs that were identified, 50,720 (88%) were due to recombination events (http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3648787/). This recombination makes phylogenetic studies difficult, because only vertically acquire SNPs can be used to build phylogenetic trees. These recombination events are also not equal opportunity. For example, recombination events, as well as insertion/deletion events, occur more frequently in genes that regulate capsule biosynthesis. These capsules are major surface structures and contain surface antigens that are targets of pneumococcal vaccines. 
 
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/331/6016/430/F2.large.jpg)
 
-The plasticity of the Pneumococcus genome has contributed to its continued success in the face of clinical interventions such as vaccination, as described in more detail below. 
+Overall, the plasticity of the Pneumococcus genome has contributed to its continued success in the face of clinical interventions such as vaccination, as described above. 
 
 
 ## Inferring competition from longitudinal data
