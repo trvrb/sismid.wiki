@@ -16,14 +16,13 @@ Valerie Cortez, Shannon Banner, Shirleen Soh
 
 ### Viral genetic diversity
 * Strain-specific, genotype-specific (ie. Immunity to homologous strain and limited heterologous cross-reactivity ranges 6 months to 2 years) 
-
 * Within genogroup evolution: 
 Evolution of the GII genogroup is epochal: long periods of stasis followed by bursts of evolution. Therefore, noroviruses appear to be under heavy selective pressure from herd immunity. In particular, the P2 region of the capsid which contains both antigenic sites and carbohydrate binding ligands is evolving at a faster rate than regions not coding for surface residues.
-Phylogenic Reconstruction of the GII.4 Shell Domain and P1 and P2 Subdomains
-![](http://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=info:doi/10.1371/journal.pmed.0050031.g003)
-
 * Serology difficult with such antigenically distinct strains, limited sensitivity
 * Polyvalent vaccine? Updated yearly?*
+
+Phylogenic Reconstruction of the GII.4 Shell Domain and P1 and P2 Subdomains
+![](http://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=info:doi/10.1371/journal.pmed.0050031.g003)
 
 Laboratory Reports of Norovirus-Positive Specimens in England and Wales, 1991 to 2006
 Season-associated novel antigen variants of GII.4 are highlighted in orange.
