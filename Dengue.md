@@ -28,6 +28,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 - Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
 - Katzelnick et al. 2015. 
+
 ![](https://scontent.xx.fbcdn.net/v/t34.0-12/13866671_1675388956117999_1134236594_n.png?oh=d8091c96d2e1292413f0c24c1b69ffa3&oe=579AD77F)
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F1.large.jpg?width=200&height=150&carousel=1)
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F2.large.jpg?width=800&height=600&carousel=1)
