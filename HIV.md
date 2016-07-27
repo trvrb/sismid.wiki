@@ -60,6 +60,7 @@ Population and Within host evolution
 
 #### Divergence and diversity changes depending on time since seroconversion to the founder virus
 Shankarappa 1999 Journal of Virology Paper
+      
 - an early phase of variable duration during which linear increases ( 1% per year) in both divergence and diversity were observed
 - an intermediate phase lasting an average of 1.8 years, characterized by a continued increase in divergence but with stabilization or decline in diversity
 - and a late phase characterized by a slowdown or stabilization of divergence and continued stability or decline in diversity.
