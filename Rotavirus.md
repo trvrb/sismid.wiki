@@ -30,11 +30,11 @@ Original antigenic sin
 
 Use of electron microscope grids
 
-Coats of grids with Protein A and Rotavirus Anti-serum
+* Coats of grids with Protein A and Rotavirus Anti-serum
 
-Presence of antibodies helps to produce more Rotavirus and increases its visibility
+* Presence of antibodies helps to produce more Rotavirus and increases its visibility
 
-Protein A and Rotavirus Antiserum increased visibility (71% visibility of Rotavirus with vs. 20% on standard electron microscope grids)
+* Protein A and Rotavirus Antiserum increased visibility (71% visibility of Rotavirus with vs. 20% on standard electron microscope grids)
 
 1998 research Menchaca et al (SISMID article)
 
