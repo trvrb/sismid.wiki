@@ -22,7 +22,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 -Has a well conserved core genome, but is able to accept horizontal transfer of genetic elements (via transformation) from other pneumococci (or other bacterial species)—>increased diversity due to recombination events
 
-## Serology
+# Serology
 More than 90 distinct serotypes have been identified around the world. There are two pneumococcus vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 7 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
 
 # Available vaccines 
@@ -32,9 +32,11 @@ More than 90 distinct serotypes have been identified around the world. There are
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 
 [Chiara]
+# Ecology 
 Antibiotic-resistant pneumococcal strains spread over the last decades → encouraging anti-bacterial vaccination to limit antibiotic use → changes in pneumococcal ecology!
 
-Prevalence is a composite of both the incidence and the duration of carriage, large variations in the duration of nasopharyngeal pneumococcal carriage have been observed and age has been reported to be an important determinant, with the longest duration of carriage seen in the youngest individuals (7, 19, 25). Serogroups 6, 19, and 23 are carried for longer periods than other serogroups (11, 25).
+Evidence for strong between-strain competition, as the acquisition of other strains in the already colonized hosts is estimated to have a relative rate of 0.09 (95% credibility interval [0.06, 0.14])
+
 It is unclear why some serotypes can persist at all: they are more easily cleared from carriage and compete poorly in vivo. Weak serotype-specific immunity and an acquired response not specific to the capsule can together reproduce
 observed diversity.
 
