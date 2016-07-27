@@ -27,7 +27,8 @@ Season-associated novel antigen variants of GII.4 are highlighted in orange.
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=inline&id=info:doi/10.1371/journal.pmed.0050042.g001)
 
 ## Challenges
-* No good animal model, human studies required for vaccine trials/challenge studies (only in adults)
-* Polyvalent vaccine? Updated yearly?*
 * Lack of robust cell culture system 
 * Serology difficult with such antigenically distinct strains, limited sensitivity
+* No good animal model, human studies required for vaccine trials/challenge studies (only in adults)
+* Polyvalent vaccine? Updated yearly?*
+* Forecasting would be difficult since strains 'hide out' in reservoir populations and can re-emerge
