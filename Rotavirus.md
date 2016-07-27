@@ -68,7 +68,7 @@ Original antigenic sin
 
 * In Australia, no kits are available test for Rotavirus antibodies.
 
-**References: **
+**References**
 
 Australia Government Department of Health (2013). Rotavirus laboratory case definition (LCD). Retrieved on July 26, 2016 from: http://www.health.gov.au/internet/main/publishing.nsf/Content/cda-phlncd-rotavirus.htm
 
