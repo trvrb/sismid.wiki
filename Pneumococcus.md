@@ -31,7 +31,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 2. Prevnar (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
 
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
-![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
+(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)
 ![(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)]
       
 1. Pediatric recommendations (2016): 
