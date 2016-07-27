@@ -63,6 +63,7 @@ Shankarappa 1999 Journal of Virology Paper
 - an early phase of variable duration during which linear increases ( 1% per year) in both divergence and diversity were observed
 - an intermediate phase lasting an average of 1.8 years, characterized by a continued increase in divergence but with stabilization or decline in diversity
 - and a late phase characterized by a slowdown or stabilization of divergence and continued stability or decline in diversity.
+
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%206.11.09%20PM.png?attachauth=ANoY7cq99m-gfD1x2wyK0-WYR_Rw5JCJgKN6bzDXXK5_NAdrsVLhMrrxuL8KOn9FuNb7Yxsad2Ty3zRflFTXYdZr1oxi2m9GgU_7tA2cfet9xme31HYZKxxUSGbcLGtnTQOoS5la2rMhmH8IxgojCoth519yY2cVBJKZKmj5oNHz9_fpavZeVwMY1CUGtddrLJFck1a3ociKrVv4r_-2puWvS8Sact7Lr2VvON8rNhYpw3aLZsUgS-XFVB4K2U6GO2JA7ndApTw7&attredirects=0)
 
 
