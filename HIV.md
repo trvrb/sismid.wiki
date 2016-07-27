@@ -12,9 +12,10 @@ _env_: binding proteins
 
 ![](http://education.expasy.org/images/HIV_virion.png)
 
-[HIV and host interactions](http://viralzone.expasy.org/all_by_species/5196.html)
+
 
 ##HIV's Mechanisms for evading immunity and surviving
+[Viral Zone: HIV and host interactions](http://viralzone.expasy.org/all_by_species/5196.html)
 - High degree of genetic changes due to error-prone nature of Reverse transcription (RT)
 - HIV quickly makes changes in envelope proteins that dock to target CD4+ T cells (helper) - outruns the Ab response
 - Drug mutations in RT, II, and PI can evade drug pressure 
