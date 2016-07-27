@@ -60,7 +60,7 @@ Due to seroconversions or concomitant responses by antibodies to Rotavirus (Type
 
 * G3 VP7 and P1A VP4 had homotypic responding
 
-**US Department of Health**
+**2014, US Department of Health**
 
 * Serology not used as a first defense for diagnosis, instead Rotavirus antigen is rapidly tested for in stool specimens
 
@@ -68,7 +68,7 @@ Due to seroconversions or concomitant responses by antibodies to Rotavirus (Type
 
 * Vaccine established in 2006 in the following types (1) RotaTeq® (RV5, 2006), ORAL, 3 doses at 2, 4, 6 months, and (2) Rotarix® (RV1, 2008), ORAL, 2 doses at 2 and 4 months
 
-**2013 Australia Department of Health, Serology Tests**
+**2013, Australia Department of Health, Serology Tests**
 
 * Uses clotted blood and stool samples 7 days after beginning of illness. 
 
