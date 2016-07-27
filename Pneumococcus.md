@@ -4,11 +4,12 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 # Notes
 
-- Lindsay: bacteriology + serotypes + vaccine types
+- Lindsay: bacteriology + serology + vaccine types
 - Chiara: replacement in serotypes after vaccination (time series)
 - Arianna: phylogenetics/recombination
 - Solomon: longitudinal models
 
+[Lindsay]
 
 # Basic bacteriology
 -The "Name Game": Streptococcus pneumoniae = S. pneumoniae = Strep pneumo = pneumococcus 
@@ -21,6 +22,9 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 -Has a well conserved core genome, but is able to accept horizontal transfer of genetic elements (via transformation) from other pneumococci (or other bacterial species)—>increased diversity due to recombination events
 
+## Serology
+More than 90 distinct serotypes have been identified around the world. There are two pneumococcus vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 7 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
+
 # Available vaccines 
 -Pneumovax (Pneumococcal polysaccharide, PPV-23) and Preener (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
 
@@ -28,18 +32,12 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 
 [Chiara]
-- Colonization precedes the development of disease in the individual, and the nasopharynx acts as the main reservoir from which the bacteria are spread between individuals in the community. As high penicillin resistance levels are reported in pneumococci today, modeling trends and evaluating the effect of interventions are of great interest.
+Antibiotic-resistant pneumococcal strains spread over the last decades → encouraging anti-bacterial vaccination to limit antibiotic use → changes in pneumococcal ecology!
 
-- Since prevalence is a composite of both the incidence and the duration of carriage, an understanding of this relationship requires a separation of the two components. Large variations in the duration of nasopharyngeal pneumococcal carriage have been observed. Age has been reported to be an important determinant, with the longest duration of carriage seen in the youngest individuals (7, 19, 25). Serogroups 6, 19, and 23 are carried for longer periods than other serogroups (11, 25).
-
-![](http://jcm.asm.org/content/45/3/948/F1.large.jpg)
-ref: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829115/
-
+Prevalence is a composite of both the incidence and the duration of carriage, large variations in the duration of nasopharyngeal pneumococcal carriage have been observed and age has been reported to be an important determinant, with the longest duration of carriage seen in the youngest individuals (7, 19, 25). Serogroups 6, 19, and 23 are carried for longer periods than other serogroups (11, 25).
 It is unclear why some serotypes can persist at all: they are more easily cleared from carriage and compete poorly in vivo. Weak serotype-specific immunity and an acquired response not specific to the capsule can together reproduce
 observed diversity.
 
-## Serology of Pneumococcus
-More than 90 distinct serotypes have been identified around the world. There are two pneumococcus vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 7 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
 
 ## Phylogenetics / Genetics
 
