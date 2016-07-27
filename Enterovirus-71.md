@@ -17,6 +17,9 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - For subgenogroups, observed low diversity at any one point in time, but high divergence - high turnover
 - Most subgenogroups show low dN/dS ratios (strong purifying selection); however, found specific sites under positive selection
 
+(The Association of Recombination Events in the Founding and Emergence of Subgenogroup Evolutionary Lineages of Human Enterovirus 71. Leitch et al. 2011)
+![](http://jvi.asm.org/content/86/5/2676/F4.large.jpg)
+
 # Serology
 (Seroprevalence of Human Enterovirus 71 and Coxsackievirus A16 in Guangdong, China, in Pre- and Post-2010 HFMD Epidemic Period. Li et al. 2013)
 ![](http://journals.plos.org/plosone/article/figure/image?size=large&id=info:doi/10.1371/journal.pone.0080515.g002)
