@@ -20,12 +20,6 @@ The second rotavirus vaccine, Rotarix, is made from one type of rotavirus origin
 
 ### Serology
 
-Outline
-Serological binding and neutralization data
-Antigenic cartography
-Exercise: Antigenic map
-Original antigenic sin
-
 **1980 Research by Nicolaieff et al:**
 
 * Use of electron microscope grids
@@ -38,13 +32,13 @@ Original antigenic sin
 
 **1986 research by Chiba et al (SISMID article)**
 
-44 children (orphans) exposed to Rotavirus Type 3 at least once in Sapporo orphanage
+* 44 children (orphans) exposed to Rotavirus Type 3 at least once in Sapporo orphanage
 
-Neutralizing antibodies against Group A Rotavirus (human, 4 types) were collected by serum before and after outbreak(s). 
+* Neutralizing antibodies against Group A Rotavirus (human, 4 types) were collected by serum before and after outbreak(s). 
 
-Rotavirus protection was serotype specific associated with levels of specific antibodies against the homotypic forms of the virus. A level of 1/128 was needed for protection, though short-lived protection, thus continual outbreaks in same serotype.  
+* Rotavirus protection was serotype specific associated with levels of specific antibodies against the homotypic forms of the virus. A level of 1/128 was needed for protection, though short-lived protection, thus continual outbreaks in same serotype.  
  
-Due to seroconversions or concomitant responses by antibodies to Rotavirus (Type 1 or 4) when children had Rotavirus (Type 3) indicates that a vaccine will help with heterotypic forms of virus. 
+* Due to seroconversions or concomitant responses by antibodies to Rotavirus (Type 1 or 4) when children had Rotavirus (Type 3) indicates that a vaccine will help with heterotypic forms of virus. 
 
 **1998 research by Menchaca et al (SISMID article)**
 
