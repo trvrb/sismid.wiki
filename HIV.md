@@ -27,8 +27,8 @@ Pol: enzymes
 
 ## Determinants of Strain Space
 ###Within and between host phylogenies
-- High mutation rates  
-- Short generation times  
+- High mutation rates: reverse transcription    
+- Short generation times: small genome    
 - Recombination
 
 Lemey et al. 2006 AIDS Reviews
@@ -40,7 +40,8 @@ Lemey et al. 2006 AIDS Reviews
 
 ### Within Host Immune Evasion
 - Host immune response results in strong diversifying selection  
-- Neutralizing antibody response drives rapid lineage turnover as HIV mutates to escape  
+- Neutralizing antibody response drives rapid lineage turnover as HIV mutates to escape 
+-  Glycocylation   
 - Leads to a ladder-like structure
 
 Wrin et al. 1994
