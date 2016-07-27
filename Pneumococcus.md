@@ -22,8 +22,8 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 -Has a polysaccharide capsule which is important for virulence and is used for "serotyping" of the ~94 known serotypes. The polysaccharide capsule facilitates adhesion and invasion into tissues as well as evasion from host immune cells.
 
 ## Serology and vaccines 
--The initial polysaccharide vaccine was developed in 1970s and expanded in 1983 to current 23-valent form
--A 7 valent conjugate vaccine was developed in 2000, which was replaced in 2010 with a 13-valent form
+-The initial polysaccharide vaccine was developed in 1970s and expanded in 1983 to current 23-valent form. A 7 valent conjugate vaccine was developed in 2000, which was replaced in 2010 with a 13-valent form
+
 -2 currently available and recommended vaccines:
       
 1. Pneumovax (Pneumococcal polysaccharide, PPV-23: 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19F, 19A, 20, 22F, 23F and 33F) 
