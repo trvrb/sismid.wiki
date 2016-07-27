@@ -37,9 +37,13 @@ Federica Giardina, Alice Corbella, Juhye Lee
 - Found that the 98K/145Q/164E mutant showed reduced binding by patients' antiserum and increased receptor binding ability - implications for surveillance and vaccine design
 
 # Timeseries
+Enterovirus A71 (EV-A71) and Coxsackievirus A16 (CV-A16) in HFMD cases (Takahashi et al, 2016).
 
-Study of EV-A72 with CV-A16 in HFMD cases.
 ![](http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=info:doi/10.1371/journal.pmed.1001958.g001)
+
+Dyanamic model for cross related immunity:
+
+$$S_i = x$$
 
 ![](https://www.cdc.gov/mmwr/preview/mmwrhtml/figures/s508a1f21.gif)
 
