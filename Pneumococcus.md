@@ -4,6 +4,12 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 # Notes
 
+- Lindsay: bacteriology + serotypes + vaccine types
+- Chiara: replacement in serotypes after vaccination (time series)
+- Arianna: phylogenetics/recombination
+- Solomon: longitudinal models
+
+
 # Basic bacteriology
 -The "Name Game": Streptococcus pneumoniae = S. pneumoniae = Strep pneumo = pneumococcus 
 
