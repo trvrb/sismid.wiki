@@ -31,7 +31,9 @@ Federica Giardina, Alice Corbella, Juhye Lee
 
 (Mapping Enterovirus A71 Antigenic Determinants from Viral Evolution. Huang et al. 2015)
 ![](http://jvi.asm.org/content/89/22/11500/F2.large.jpg)
-
+- Compared sequences of two antigenically diverse strains B4 and B5
+- Identified three substitutions at sites 98, 145, 165 in VP1 as antigenic determinants
+- Found that the 98K/145Q/164E mutant showed reduced binding by patients' antiserum and increased receptor binding ability - implications for surveillance and vaccine design
 
 # Timeseries
 
