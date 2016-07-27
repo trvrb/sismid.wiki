@@ -24,7 +24,7 @@ Pol: enzymes
 ##HIV's Mechanisms 
 
 ##Diversity of Lineages
-![](https://upload.wikimedia.org/wikipedia/commons/f/fb/HIV-SIV-phylogenetic-tree_straight.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/f/fb/HIV-SIV-phylogenetic-tree_straight.svg)  
 
 
 ![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%205.05.41%20PM.png?attachauth=ANoY7crIH90QYR7rriuShM_JcZrQgcNZ4kjjVZzG4tduyPiYiEotFH3pZRO3ranNE8zfZ_tGW7XVStasywiv77sUoqLc-Bke6Bl4GxJ666-a5PTD7gxxQU1lLJoUEVgLSwwx8Ajh9t5rVbdoJNxSsva3scahVhsvYS1HeuhyiXPzKgk3aDn4I0htnKramuJTopxfqo_qxJmnEbcgUgV4s_6OYWh2QktHNtOBekMlZg-XG66I_lRYVASs8d41En-N36F5IxDoGbgP&attredirects=0)
