@@ -14,7 +14,12 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)
 
 ## Phylogenetics
-- Pyke et al. 2016.
+Pyke et al. 2016.
+- Four serotypes; DENV 1, 2, 3, 4.
+- Sylvatic (non-human primate) and Human endemic viruses
+- D1/Brunei/KR919820/2014 highly divergent DENV1 sylvatic strain
+- Implication that sylvatic DENV diversity not characterized well
+
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f3.jpg)
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f2.jpg)
 
