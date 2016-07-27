@@ -19,6 +19,7 @@ Federica Giardina, Alice Corbella, Juhye Lee
 
 (The Association of Recombination Events in the Founding and Emergence of Subgenogroup Evolutionary Lineages of Human Enterovirus 71. Leitch et al. 2011)
 ![](http://jvi.asm.org/content/86/5/2676/F4.large.jpg)
+- Recombination associated with 
 
 # Serology
 (Seroprevalence of Human Enterovirus 71 and Coxsackievirus A16 in Guangdong, China, in Pre- and Post-2010 HFMD Epidemic Period. Li et al. 2013)
