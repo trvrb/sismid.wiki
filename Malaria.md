@@ -47,6 +47,7 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
 ![Network of gene transcription](http://journals.plos.org/plospathogens/article/figure/image?size=large&id=info:doi/10.1371/journal.ppat.1001306.g003)
 
-     * Testing Hypotheses by Within-host Model
+
+      * Testing Hypotheses by Within-host Model
 
        The results from the optimization algorithm to determine the _var_ gene transcription profile was used in a within-host model and compared to data. The discrete time stochastic model took into account both specific and non-specific immune response as well as how parasite loads changed as a result of _var_ gene expression. The model proved to be able to fit data well.
