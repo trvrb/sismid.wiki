@@ -12,7 +12,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 [Lindsay]
 
 # Bacteriology
--The "Name Game": Streptococcus pneumoniae = S. pneumoniae = Strep pneumo = pneumococcus 
+-The "Name Game": _Streptococcus pneumoniae_ = _S. pneumoniae_ = Strep pneumo = pneumococcus 
 
 -Gram positive coccus, characteristically seen clinically as a lancet-shaped  diplococcus 
 
@@ -34,8 +34,8 @@ More than 90 distinct serotypes have been identified around the world. There are
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 ![(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)]
       1. Pediatric recommendations (2016): 
-              PCV13 @ age (months) 2, 4, 6, 12 for all; booster at 4-6yrs for select conditions
-              PPSV23 1yr after PCV13 for select conditions
+              -PCV13 @ age (months) 2, 4, 6, 12 for all; booster at 4-6yrs for select conditions
+              -PPSV23 1yr after PCV13 for select conditions
       2. Adult recommendations (2016):
 
 ## Ecology
