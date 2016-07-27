@@ -52,6 +52,10 @@ Original antigenic sin
 
 **US Department of Health**
 
+* Serology not used as a first defense for diagnosis, instead Rotavirus antigen is rapidly tested for in stool specimens
+
+* Further testing can be done by enzyme immunoassay or by a reverse transcriptase polymerase chain reaction (though not common)
+
 **2013 Australia Department of Health, Serology Tests**
 
 * Uses clotted blood and stool samples 7 days after beginning of illness. 
@@ -64,13 +68,15 @@ Original antigenic sin
 
 * In Australia, no kits are available test for Rotavirus antibodies.
 
-References: 
+**References: **
 
 Australia Government Department of Health (2013). Rotavirus laboratory case definition (LCD). Retrieved on July 26, 2016 from: http://www.health.gov.au/internet/main/publishing.nsf/Content/cda-phlncd-rotavirus.htm
 
 Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
 
 Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
+
+US Department of Health and Human Services (2014). Rotavirus. Retrieved on July 27, 2016 from: https://www.cdc.gov/rotavirus/clinical.html
 
 ### Timeseries data
 
