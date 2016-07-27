@@ -23,14 +23,20 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 -Has a well conserved core genome, but is able to accept horizontal transfer of genetic elements (via transformation) from other pneumococci (or other bacterial species)—>increased diversity due to recombination events
 
 # Serology
-More than 90 distinct serotypes have been identified around the world. There are two pneumococcus vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 7 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
+More than 90 distinct serotypes have been identified around the world. There are two pneumococcal vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 13 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
 
 # Available vaccines 
--Pneumovax (Pneumococcal polysaccharide, PPV-23) and Preener (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
+-2 currently available and recommended vaccines:
+      1. Pneumovax (Pneumococcal polysaccharide, PPV-23) 
+      2. Prevnar (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
 
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
-
+![(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)]
+      1. Pediatric recommendations (2016): 
+              PCV13 @ age (months) 2, 4, 6, 12 for all; booster at 4-6yrs for select conditions
+              PPSV23 1yr after PCV13 for select conditions
+      2. Adult recommendations (2016):
 
 ## Ecology
 
