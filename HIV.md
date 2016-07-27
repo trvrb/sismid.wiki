@@ -55,6 +55,8 @@ Modeling plasma virus decay under therapy demonstrated the fast turnover of viru
 #### Virulence
 Population and Within host evolution
 [Fraser Science Paper - heritability of virulence](http://dx.doi.org/10.1126/science.1243727)
+![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.53.01%20PM.png?attachauth=ANoY7crG3-kmLSJ5uHZjKIvfwntoa8oh-BaIW0S0L3dg7t3PzDWBa-1yX6Tc7FRRGJxAAmTqvWuiJr23MJ5XAUofd0TnxBSYjSaHoY4XQwHVVFdk-YV_s6KLP7AuJl9XN7vFA8NfsP-h1NU3aT6vf33gmG26VB_au1rL0PoNQpnlwfsVJwgxjJOerU6ydpMEMB_j5p50neuBYMCTmKLYepukHOlVuVSXbnM2rEP86c9uhaNaO-erUn_6EGnhTInRPgVjF63g22cU&attredirects=0)
+![](https://5447c29e-a-62cb3a1a-s-sites.googlegroups.com/site/sismid2016/home/Screen%20Shot%202016-07-26%20at%204.53.09%20PM.png?attachauth=ANoY7cq3wyGNoXrP6rBUUuzCrZCm08LZn85iPceDcrdYw5EckybH54I5d7dGaXl6J4J2KN39JrUUOjhJpYrsI3gwKd9grwiQ-mjUyRWVHJ9HeK-TVtU6XOcoxn0s1c6n9zZnrvpTw6oacYII6-oSrStvLaYw19HkA1w9LsxLTD0-keaYYYwgpahRBHkz9dHyen2kiA6kZQjN2nWDrYC3r1kvKhWjaetBFlE-1gZ4W8XSslIjaV9VcQ1GcbiQWuwQ3M63OZyQmrDM&attredirects=0)
 
 #### Divergence and diversity changes depending on the time since seroconversion to the founder virus
 Shankarappa 1999 Journal of Virology Paper
