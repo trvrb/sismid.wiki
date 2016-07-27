@@ -9,8 +9,6 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 - Arianna: phylogenetics/recombination
 - Solomon: longitudinal models
 
-[Lindsay]
-
 ## Bacteriology
 -The "Name Game": _Streptococcus pneumoniae_ = _S. pneumoniae_ = Strep pneumo = pneumococcus 
 
@@ -26,7 +24,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 -The initial polysaccharide vaccine was developed in 1970s and expanded in 1983 to current 23-valent form
 -A 7 valent conjugate vaccine was developed in 2000, which was replaced in 2010 with a 13-valent form
 -2 currently available and recommended vaccines:
-      1. Pneumovax (Pneumococcal polysaccharide, PPV-23) 
+      1. Pneumovax (Pneumococcal polysaccharide, PPV-23: 1, 2, 3, 4, 5, 6B, 7F, 8, 9N, 9V, 10A, 11A, 12F, 14, 15B, 17F, 18C, 19F, 19A, 20, 22F, 23F and 33F) 
       2. Prevnar (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
 
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
