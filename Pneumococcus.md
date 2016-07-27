@@ -34,21 +34,16 @@ More than 90 distinct serotypes have been identified around the world. There are
 
 ## Ecology
 
-- 1970s: multidrug-resistant clones of pneumococcus emerged. Decreased susceptibility to antibiotics started to be big concern. Anti-bacterial vaccination was encouraged to limit the spread of the antibiotic-resistant strains.
+- 1970s: multidrug-resistant clones of pneumococcus emerged. Decreased susceptibility to antibiotics started to be a big concern. Anti-bacterial vaccination was encouraged to limit the spread of the antibiotic-resistant strains.
 
 - After the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7), a decrease in the invasive pneumococcal disease has been observed (children <5 years old in the time serie).
 
 ![](http://www.cdc.gov/vaccines/pubs/surv-manual/images/chapt11-fig1.gif)
 
-- However, this has been accompanied by a rise in disease caused by nonvaccine-serotype pneumococci.
+- Evidence for competition between different strains: the non-vaccine strains benefit from the decline of the vaccine-strains. A PCV13 vaccine was introduced.
+
+- New concern: only the strain composition is altered, but no reduction in the burden of disease is achieved.
 ![](http://www.thelancet.com/cms/attachment/2032919183/2049231570/gr1.jpg)
-
-- There is evidence for competition between different strains → the non-vaccine strains benefit from the decline of the vaccine-strains.
-
-- New concern: only the strain composition is altered, but no change is achieved in the prevalence of the carriage of pneumococcal strains.
-
-- Based on evidence frommultilocus sequence typing (MLST) from America (12) and Europe (13), some of these are thought to include capsule switch variants of PMEN1 lineage.
-
 
 
 ## Phylogenetics / Genetics
