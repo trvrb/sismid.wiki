@@ -11,7 +11,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 [Lindsay]
 
-# Bacteriology
+## Bacteriology
 -The "Name Game": _Streptococcus pneumoniae_ = _S. pneumoniae_ = Strep pneumo = pneumococcus 
 
 -Gram positive coccus, characteristically seen clinically as a lancet-shaped  diplococcus 
@@ -22,9 +22,9 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 -Has a polysaccharide capsule which is important for virulence and is used for "serotyping" of the ~94 known serotypes. The polysaccharide capsule facilitates adhesion and invasion into tissues as well as evasion from host immune cells.
 
-# Serology and vaccines
-More than 90 distinct serotypes have been identified around the world. There are two pneumococcal vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 13 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
-
+## Serology and vaccines 
+-The initial polysaccharide vaccine was developed in 1970s and expanded in 1983 to current 23-valent form
+-A 7 valent conjugate vaccine was developed in 2000, which was replaced in 2010 with a 13-valent form
 -2 currently available and recommended vaccines:
       1. Pneumovax (Pneumococcal polysaccharide, PPV-23) 
       2. Prevnar (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
@@ -33,9 +33,11 @@ More than 90 distinct serotypes have been identified around the world. There are
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 ![(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)]
       1. Pediatric recommendations (2016): 
-              -PCV13 @ age (months) 2, 4, 6, 12 for all; booster at 4-6yrs for select conditions
-              -PPSV23 1yr after PCV13 for select conditions
+              -PCV13 @ age (months): 2, 4, 6, 12 for all; booster at 4-6yrs for select conditions
+              -PPSV23 @ 4-6yrs, given 1yr after PCV13 in select populations
       2. Adult recommendations (2016):
+              - >65 years: PCV13 x1, followed by PPSV23 1yr later and 5 years later
+              - Immunocompromised or chronic illness: same schedule, OR can accelerate to PPSV23 8 weeks after PCV13
 
 ## Ecology
 
