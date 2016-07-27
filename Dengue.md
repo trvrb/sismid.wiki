@@ -7,13 +7,10 @@ Tiger Li, Charlton Callender, Maureen Kessler
 ## Background
 - s.s. (+) RNA Flavivirius
 - Transmitted by Aedes aegypti and A. albopictus.
-- Wide spectrum of pathology:
--- Asymptomatic infection
--- Mild fever
--- Dengue fever
--- Dengue hemorrhagic fever (DHF) / Dengue shock syndrome (DSS)
+- Wide spectrum of pathology: Asymptomatic infection, mild fever, dengue fever, dengue hemorrhagic fever (DHF) / dengue shock syndrome (DSS)
 - Estimated 60 million cases and 10,000 deaths per year globally.
 - No commercial vaccine
+- Antibody Dependent Enhancement (ADE) may cause more severe disease when infected with a second serotype.  
 ![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)
 
 ## Phylogenetics
@@ -23,8 +20,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 
 ## Serology
 - Infection gives lifelong immunity to just the exposure serotype. Antibody against one serotype generally cannot neutralize others.
-- Antibody Dependent Enhancement (ADE) causes more severe disease when infected with a second serotype.  
-- ELISA
+- Enzyme-linked immunosorbent assay (ELISA)
 - Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
 - Katzelnick et al. 2015. 
