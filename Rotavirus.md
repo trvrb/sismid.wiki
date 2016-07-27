@@ -36,7 +36,27 @@ Original antigenic sin
 
 * Protein A and Rotavirus Antiserum increased visibility (71% visibility of Rotavirus with vs. 20% on standard electron microscope grids)
 
-**1998 research Menchaca et al (SISMID article)**
+**1986 research by Chiba et al (SISMID article)**
+
+* The
+subjects were 44 orphans exposed once or twice to
+consecutive outbreaks of gastroenteritis due to type 3
+rotavirus in an orphanage in Sapporo. Sera were collected
+throughout these outbreaks and the serum levels of
+neutralising antibodies against four different serotypes of
+group A human rotavirus were measured before and after
+the outbreaks. Protection against rotavirus gastroenteritis
+seemed to be serotype specific and to be related to levels of
+antibody against homotypic virus. A neutralising antibody
+level of 1/128 or greater seemed to be protective. The
+protective effect was of short duration, which was probably
+the explanation for recurrent attacks of gastroenteritis due to a rotavirus of the same serotype. Seroconversions or
+concomitant antibody responses to type 1 or 4 rotavirus in
+most children with type 3 rotavirus infection suggested that
+immunity to heterotypic virus can be induced by a rotavirus
+vaccine.
+
+**1998 research by Menchaca et al (SISMID article)**
 
 * 70 infants with NtAb titers determined, 37 of which included an epitope blocking assay 
 
@@ -55,6 +75,11 @@ Original antigenic sin
 * Serology not used as a first defense for diagnosis, instead Rotavirus antigen is rapidly tested for in stool specimens
 
 * Further testing can be done by enzyme immunoassay or by a reverse transcriptase polymerase chain reaction (though not common)
+
+*Vaccine established in 2006 in the following types:
+
+RotaTeq® (RV5, 2006), ORAL, 3 doses at 2, 4, 6 months
+Rotarix® (RV1, 2008), ORAL, 2 doses at 2 and 4 months
 
 **2013 Australia Department of Health, Serology Tests**
 
