@@ -22,7 +22,7 @@ Kyle Gustafson, Sean Wu, Thu Tran
           ![P.falciparum life cycle (source: Nilssons et al. 2015, PLOS Pathogens)](http://journals.plos.org/plospathogens/article/figure/image?size=large&download=&id=info:doi/10.1371/journal.ppat.1004871.g001)
                 _Plasmodium falciparum_ life cycle from Nilssons et al. 2015, PLOS Pathogens
 
-2. Pathology
+2. Timeseries
      ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
            Ross and Thomson 1910
 
@@ -32,9 +32,7 @@ Kyle Gustafson, Sean Wu, Thu Tran
      * Innate immunity
      * Adaptive immunity
 
-3. Serology?
-
-4. Antigenic switching
+3. Antigenic switching
      * _var_ gene encoded Erythrocyte Membrane Protein 1 (PfEMP1)
 
            These proteins are expressed on the surface of the infected red blood cells and are important to both the pathogen and the host's immune system; they control both how well the infected cells adhere to host cells but also the ease at which the host immune system can locate the infected cells. Transcriptional switching can occur between the about 60 _var_ genes which controls which PfEMP1 proteins are expressed on the surface to evade antibody response. In addition, these genes are subject to mutually exclusive transcriptional switching. This means that _falciparum_ parasites are subject to 2 opposing pressures: if too many proteins are expressed the parasite may easily be detected by the host immune system; if too few proteins are expressed the parasite will not be able to bind enough host cells.
