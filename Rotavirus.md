@@ -84,6 +84,8 @@ Due to seroconversions or concomitant responses by antibodies to Rotavirus (Type
 
 Australia Government Department of Health (2013). Rotavirus laboratory case definition (LCD). Retrieved on July 26, 2016 from: http://www.health.gov.au/internet/main/publishing.nsf/Content/cda-phlncd-rotavirus.htm
 
+Chiba, S., Nakata, S., Urasawa, T., Urasawa, S., Yokoyama, T., Morita, Y., Taniguchi, K. (1986). Protective effect of naturally aquired homotypic and heterotypic rotavirus antibodies. Retrieved on July 27, 2016 from: http://bedford.io/projects/sismid/lineup/rotavirus/chiba-rotavirus-serology.pdf
+
 Menchaca, G., Padilla-Noriega, L., Méndez-Toss, M., Contreras, J.F., Puerto, F.I., Guiscafré, H., Mota, F., Herrera, I., Cedillo, R., Muñoz, O., Ward, R., Hoshino, Y., López, S., Arias, C.F. (1998). Serotype specificity of the neutralizing-antibody response induced by the individual surface proteins of rotavirus in natural infections of young children.  Retrieved on July 26, 2016 from: http://cvi.asm.org/content/5/3/328.long
 
 Nicolaieff, A., Obert, G., van Regenmortel, M.H. (1980). Detection of rotavirus by serological trapping on antibody-coated electron microscope grids.  Retreived on July 26, 2016 from: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC273529/
