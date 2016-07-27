@@ -18,14 +18,13 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 -Resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
 
--Has a polysaccharide capsule which is important for virulence and is used for serotyping of the ~94 known serotypes. The polysaccharide capsule facilitates adhesion and invasion of tissues as well as evasion from the host immune cells.
-
 -Has a well conserved core genome, but is able to accept horizontal transfer of genetic elements (via transformation) from other pneumococci (or other bacterial species)—>increased diversity due to recombination events
 
-# Serology
+-Has a polysaccharide capsule which is important for virulence and is used for "serotyping" of the ~94 known serotypes. The polysaccharide capsule facilitates adhesion and invasion into tissues as well as evasion from host immune cells.
+
+# Serology and vaccines
 More than 90 distinct serotypes have been identified around the world. There are two pneumococcal vaccines that are currently in use: one vaccine contains 23 serotypes that causes about 90% of invasive disease. Another, a conjugate vaccine, contains 13 serotypes which are thought to cause about 65-80% of invasive disease (http://www.who.int/biologicals/vaccines/pneumococcal/en/). 
 
-# Available vaccines 
 -2 currently available and recommended vaccines:
       1. Pneumovax (Pneumococcal polysaccharide, PPV-23) 
       2. Prevnar (protein-conjugate vaccine, PCV-13: 1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F)
