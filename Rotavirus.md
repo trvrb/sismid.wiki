@@ -76,10 +76,7 @@ vaccine.
 
 * Further testing can be done by enzyme immunoassay or by a reverse transcriptase polymerase chain reaction (though not common)
 
-*Vaccine established in 2006 in the following types:
-
-RotaTeq® (RV5, 2006), ORAL, 3 doses at 2, 4, 6 months
-Rotarix® (RV1, 2008), ORAL, 2 doses at 2 and 4 months
+* Vaccine established in 2006 in the following types (1) RotaTeq® (RV5, 2006), ORAL, 3 doses at 2, 4, 6 months, and (2) Rotarix® (RV1, 2008), ORAL, 2 doses at 2 and 4 months
 
 **2013 Australia Department of Health, Serology Tests**
 
