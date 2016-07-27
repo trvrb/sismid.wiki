@@ -56,7 +56,7 @@ The genome of Pneumococcus is about 2 million base pairs, with a core genome mad
 
 Pneumococcus is HIGHLY recombinogenic, which makes phylogenetic studies difficult. In a recent study that examined 240 PMEN1 isolates, of the 57,736 SNPs that were identified, 50,720 (88%) were due to recombination events (http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3648787/). This recombination makes phylogenetic studies difficult, because only vertically acquire SNPs can be used to build phylogenetic trees. These recombination events are also not equal opportunity. For example, recombination events, as well as insertion/deletion events, occur more frequently in genes that regulate capsule biosynthesis. These capsules are major surface structures and contain surface antigens that are targets of pneumococcal vaccines. 
 
-![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/331/6016/430/F2.large.jpg)
+![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/331/6016/430/F1.large.jpg)
 
 Overall, the plasticity of the Pneumococcus genome has contributed to its continued success in the face of clinical interventions such as vaccination, as described above. 
 
