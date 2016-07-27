@@ -32,7 +32,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
 (http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)
-![(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)]
+(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)
       
 1. Pediatric recommendations (2016): 
 
