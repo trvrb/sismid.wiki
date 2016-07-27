@@ -3,7 +3,7 @@
 Kyle Gustafson, Sean Wu, Thu Tran
 
 # Contents
-1.  Overview of malaria:
+1. Introduction:
      * Prevalence:
           - One of the oldest known diseases.
           - Peak 2003: 232m cases, 1.2m deaths worldwide.
@@ -17,20 +17,22 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
      * The life cycle of _Plasmodium falciparum_.
           ![P.falciparum life cycle (source: CDC)](https://www.cdc.gov/malaria/images/graphs/life_cycle/malaria_lifecycle.gif)
-                _Plasmodium falciparum_ life cycle from CDC
+                  _Plasmodium falciparum_ life cycle from CDC
 
           ![P.falciparum life cycle (source: Nilssons et al. 2015, PLOS Pathogens)](http://journals.plos.org/plospathogens/article/figure/image?size=large&download=&id=info:doi/10.1371/journal.ppat.1004871.g001)
-                _Plasmodium falciparum_ life cycle from Nilssons et al. 2015, PLOS Pathogens
+                  _Plasmodium falciparum_ life cycle from Nilssons et al. 2015, PLOS Pathogens
 
 2. Timeseries
      ![](https://thuontheblog.files.wordpress.com/2016/07/thomson-asexual-sexual-pf.jpg)
-           Ross and Thomson 1910
+            Ross and Thomson 1910
 
      ![](https://thuontheblog.files.wordpress.com/2016/07/sompob1.png)
-           Saralamba 2015, PhD Thesis; Data: Collins and Jeffery 1999, AJTMH
+            Saralamba 2015, PhD Thesis; Data: Collins and Jeffery 1999, AJTMH
 
-     * Innate immunity
-     * Adaptive immunity
+     ![](https://thuontheblog.files.wordpress.com/2016/07/initial_waves-manson.png)
+            Manson's Tropical Diseases, 23rd Edition
+
+      PfEMP1 <--- engage receptors like ICAM1, VCAM1, CD36, E-selectin... ---> adhere to microvascular endothelium ("cytoadherence") ---> removed from cirluation ---> avoid spleen, waves of parasitemia.
 
 3. Antigenic switching
      * _var_ gene encoded Erythrocyte Membrane Protein 1 (PfEMP1)
