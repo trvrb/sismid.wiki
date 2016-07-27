@@ -16,7 +16,7 @@ Tiger Li, Charlton Callender, Maureen Kessler
 - No commercial vaccine
 
 ## Phylogenetics
-- Pyke et al. 2016. Five distinct genotypes.
+- Pyke et al. 2016.
 ![](http://www.nature.com/article-assets/npg/srep/2016/160229/srep22356/images_hires/w926/srep22356-f3.jpg)
 
 ## Serology
