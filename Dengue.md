@@ -20,8 +20,8 @@ Tiger Li, Charlton Callender, Maureen Kessler
 
 ## Serology
 - Infection gives lifelong immunity to just the exposure serotype. Antibody against one serotype generally cannot neutralize others.
-- Enzyme-linked immunosorbent assay (ELISA)
-- Plaque/Focus-reduction neutralization test: Determine the serotiter neutralizing antibody.
+- Enzyme-linked immunosorbent assay (ELISA): Measures the antibodies that can bind to some dengue proteins. e.g., using E protein as the antigen, then the assay measures anti-E antibody, not necessarily neutralization antibody.
+- Plaque / Focus-reduction neutralization test: Determines the serotiter neutralizing antibody.
 - Generally cannot determine the order of infection, despite original antigenic sin.
 - Katzelnick et al. 2015. 
 
