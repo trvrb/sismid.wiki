@@ -36,7 +36,8 @@ More than 90 distinct serotypes have been identified around the world. There are
 
 - 1970s: multidrug-resistant clones of pneumococcus emerged. Decreased susceptibility to antibiotics started to be big concern. Anti-bacterial vaccination was encouraged to limit the spread of the antibiotic-resistant strains.
 
-- After the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7), IPD decreased (children <5 years old in the time series).
+- After the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7), a decrease in the invasive pneumococcal disease has been observed (children <5 years old in the time serie).
+
 ![](http://www.cdc.gov/vaccines/pubs/surv-manual/images/chapt11-fig1.gif)
 
 - However, this has been accompanied by a rise in disease caused by nonvaccine-serotype pneumococci.
