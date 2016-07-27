@@ -11,7 +11,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 
 [Lindsay]
 
-# Basic bacteriology
+# Bacteriology
 -The "Name Game": Streptococcus pneumoniae = S. pneumoniae = Strep pneumo = pneumococcus 
 
 -Gram positive coccus, characteristically seen clinically as a lancet-shaped  diplococcus 
@@ -31,22 +31,28 @@ More than 90 distinct serotypes have been identified around the world. There are
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 
-[Chiara]
 
 ## Ecology
 
-- Since the 1970s, the susceptibility of the pneumococcal population to antibiotics has decreased, largely as a consequence of the emergence and spread of a few multidrug-resistant clones → Encouraging anti-bacterial vaccination.
+- 1970s: multidrug-resistant clones of pneumococcus emerge. Decreased susceptibility to antibiotics is a big concern.
 
-- Following the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7) in many countries since 2000, which includes capsule type 23F as one of its seven antigens, a decrease in the frequency of serotype 23F invasive disease and carriage has been observed. However, this has been accompanied by a rise in disease caused by nonvaccine-serotype
-pneumococci, such as the multidrug-resistant serotype 19A.
+- Anti-bacterial vaccination is encouraged to limit the spread of the antibiotic-resistant strains.
 
+- After the introduction of a heptavalent conjugate polysaccharide vaccine (PCV7), a decrease in the frequency of invasive disease and carriage have been observed.
+
+![](http://www.cdc.gov/vaccines/pubs/surv-manual/images/chapt11-fig1.gif)
+which includes capsule type 23F as one of its seven antigens, a decrease in the frequency of serotype 23F invasive disease and carriage has been observed. 
+
+- However, this has been accompanied by a rise in disease caused by nonvaccine-serotype pneumococci, such as the multidrug-resistant serotype 19A.
+
+![](http://www.thelancet.com/cms/attachment/2032919183/2049231570/gr1.jpg)
 - There is evidence for competition between different strains → the non-vaccine strains benefit from the decline of the vaccine-strains.
 
 - New concern: only the strain composition is altered, but no change is achieved in the prevalence of the carriage of pneumococcal strains.
 
 - Based on evidence frommultilocus sequence typing (MLST) from America (12) and Europe (13), some of these are thought to include capsule switch variants of PMEN1 lineage.
 
-![](http://www.cdc.gov/vaccines/pubs/surv-manual/images/chapt11-fig1.gif)
+
 
 ## Phylogenetics / Genetics
 
