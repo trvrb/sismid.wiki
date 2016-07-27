@@ -8,15 +8,17 @@ Stephanie Stacy, Sophia Ng, Elizabeth Duke
 ###Structure
 _gag_: inner protein coats  
 _pol_: enzymes  
-**_env_: binding proteins**  
+_env_: binding proteins  
 
 ![](http://education.expasy.org/images/HIV_virion.png)
 
-##HIV's Mechanisms 
-- HIVs binding proteins target CD4+ T cells (helper)  
-- Helper T cells as an immune response mediator in the adaptive immune system
-- Integration into host genome  
-- latent reservoirs    
+[HIV and host interactions](http://viralzone.expasy.org/all_by_species/5196.html)
+
+##HIV's Mechanisms for evading immunity and surviving
+- High degree of genetic changes due to error-prone nature of Reverse transcription (RT)
+- HIV quickly makes changes in envelope proteins that dock to target CD4+ T cells (helper) - outruns the Ab response
+- Drug mutations in RT, II, and PI can evade drug pressure 
+- Integration into host genome via integrase enzyme and latency 
 
 ##Diversity of Lineages
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fb/HIV-SIV-phylogenetic-tree_straight.svg)  
