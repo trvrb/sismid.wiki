@@ -45,6 +45,8 @@ Kyle Gustafson, Sean Wu, Thu Tran
 
          The regulatory system was modeled by creating a network from the stochastic matrix where nodes were genes and edges represented the transition probabilities. To try to balance these two competing demands the authors used genetic algorithm to optimize for both average path length (maximize) and robustness of network to removal of individual nodes. Increasing average path length represents the pressure to avoid the host immune system while robustness represents the pressure to easily be able to switch between genes. Optimizing only for average path length gave a circular network while optimizing for robustness led to a fully connected network. Optimizing for both led to a mixed network where there are some nodes with a high out-degree and some nodes with a high in-degree that the authors posit is an evolutionary compromise between the two competing demands.
 
+![Network of gene transcription](http://journals.plos.org/plospathogens/article/figure/image?size=large&id=info:doi/10.1371/journal.ppat.1001306.g003)
+
      * Testing Hypotheses by Within-host Model
 
        The results from the optimization algorithm to determine the _var_ gene transcription profile was used in a within-host model and compared to data. The discrete time stochastic model took into account both specific and non-specific immune response as well as how parasite loads changed as a result of _var_ gene expression. The model proved to be able to fit data well.
