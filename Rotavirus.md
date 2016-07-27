@@ -28,7 +28,7 @@ Original antigenic sin
 
 1980 Research by Nicolaieff et al:
 
-Use of electron microscope grids
+* Use of electron microscope grids
 
 * Coats of grids with Protein A and Rotavirus Anti-serum
 
@@ -38,16 +38,15 @@ Use of electron microscope grids
 
 1998 research Menchaca et al (SISMID article)
 
-70 infants with NtAb titers determined, 37 of which included an epitope blocking assay 
+* 70 infants with NtAb titers determined, 37 of which included an epitope blocking assay 
 
-For infants, panels used Rotavirus reassortants with one human Rotavirus surface protein (G1, G4, VP7, P1A, P1B, VP4 serotypes) and one heterologous animal Rotavirus strain
+* For infants, panels used Rotavirus reassortants with one human Rotavirus surface protein (G1, G4, VP7, P1A, P1B, VP4 serotypes) and one heterologous animal Rotavirus strain
 
-Each surface protein created homotypic and heterotypic NtAbs
+* Each surface protein created homotypic and heterotypic NtAbs
 
-More subconversion to VP4 than VP7 by both tests, but titers found higher in VP7 vs VP4
-
-G1 VP7 responded more to G1 and G3 VP7
-G3 VP7 and P1A VP4 had homotypic responding
+* More subconversion to VP4 than VP7 by both tests, but titers found higher in VP7 vs VP4
+* G1 VP7 responded more to G1 and G3 VP7
+* G3 VP7 and P1A VP4 had homotypic responding
 
 US Department of Health
 
