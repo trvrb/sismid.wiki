@@ -31,10 +31,12 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 -ACIP (Advisory Committee on Immunization Practices) recommended vaccine schedule: 
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 ![(https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html)]
-      1. Pediatric recommendations (2016): 
+      
+1. Pediatric recommendations (2016): 
               -PCV13 @ age (months): 2, 4, 6, 12 for all; booster at 4-6yrs for select conditions
               -PPSV23 @ 4-6yrs, given 1yr after PCV13 in select populations
-      2. Adult recommendations (2016):
+      
+2. Adult recommendations (2016):
               - >65 years: PCV13 x1, followed by PPSV23 1yr later and 5 years later
               - Immunocompromised or chronic illness: same schedule, OR can accelerate to PPSV23 8 weeks after PCV13
 
