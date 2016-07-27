@@ -79,36 +79,14 @@ If I actually had the time, there are some interesting points to be made about t
 
 2. Immune protection is extremely successful so we might allow for 2 susceptible compartments having very different infectivity parameters.
 
-3. The virus can live for 10-20 days in the environment, so there is a large reservoir in that sense as well.
+3. The virus can live for 10-20 days in the environment, so there is a large reservoir in that sense as well. See Rao et al. 1984.
 
 4. The virus is very seasonal, which appears to both be due to faster viral degradation at higher temperatures, increased contact in colder climates when people are inside and closer to one another, and potentially even immune weakness due to vitamin D deficiency. See Celik et al. 2015 though I can't understand why colder months have higher humidity.
 Perhaps the system might be something like
 
-$$ \dot{S}_k = \mu - \beta_k(t) S_k I - \alpha $$
-$$ \dot{S}_a = \alpha - \beta_a(t) S_a I $$
-$$ \dot{I}_k = \beta_k(t) S_k I - \gamma R_k  $$
-$$ \dot{I}_a = \beta_a(t) S_a I  - \gamma R_a $$
-$$ \dot{R}_i = \gamma (R_k+R_a) $$
-$$ \dot{V} = \pi I - \delta V $$
-
-given kids subscripted $k$ and adults subscripted $a$. We also have free virus $latex V$ that is produced proportional to the number of infectives and cleared with the rate $latex \delta$. Then the number of infecteds is $latex I=I_k+I_a+\phi V$, the sum of all infecteds and with a conversion rate between free virus. Then we would have that the infectivities obey $latex \beta_k(t) \gg \beta_a(t)$ but are both seasonally forced with some oscillating function of time. We have $latex \mu$ the birth rate, $latex \alpha$ the aging rate, $latex \gamma$, and the recovery rate which we assume to be the same for all.
-
 I wanted to do some dynamical systems analysis, but actually the dynamics aren't that interesting in the observed data... Maybe I'll get back around to studying this system in more detail.
-### important point: rotavirus survives for 10-20 days outside of hosts 
 
-(see Rao et al. "Isolation of enteroviruses from water, suspended solids, and sediments from Galveston Bay: survival of poliovirus and rotavirus adsorbed to sediments." Applied and environmental microbiology 48.2 (1984): 404-409.)
-
-"The seasonal change in rotavirus gastroenteritis frequency is clearly shown."
-
-Now using (Celik et al. "Rotavirus and adenovirus gastroenteritis: time series analysis." Pediatrics International 57.4 (2015): 590-596.)
-
-Cold weather makes people stay indoors, closer to others and contaminated surfaces, but that too cold means people never leave and meet one another
-
-Also though, low temperatures can cause the virus to stay alive for a longer time when the infection is carried to open areas, they find optimal transmission around 9 deg C
-
-Maybe too winter means vitamin D deficiency, which has effects on immune system?
-
-http://dbrvs.weebly.com/hosting.html
+I made some plots of the seasonality here: http://dbrvs.weebly.com/hosting.html
 
 ### Genetic data
 
