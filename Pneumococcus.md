@@ -13,7 +13,7 @@ Arianna Miles-Jay, Solomon Christopher, Chiara Chiavenna, Lindsay Margoles
 -The "Name Game": _Streptococcus pneumoniae_ = _S. pneumoniae_ = Strep pneumo = pneumococcus 
 
 -Gram positive coccus, characteristically seen clinically as a lancet-shaped  diplococcus 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwjeo7SE_pPOAhVlwYMKHTvEBekQjRwIBw&url=http%3A%2F%2Ftextbookofbacteriology.net%2FS.pneumoniae.html&psig=AFQjCNFkWw75pwrzz0lcIObd8yHjYydWIw&ust=1469720598534572)
+![](http://textbookofbacteriology.net/PHILspbloodGram.jpg)
 
 -Resides in the nasopharynx in asymptomatic “carriers”, but can become invasive resulting in serious infections including: ear infections,  pneumonia, meningitis, septic arthritis, bacteremia (bacteria in the blood stream) resulting in septic shock.
 
