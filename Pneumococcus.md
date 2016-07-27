@@ -32,13 +32,13 @@ More than 90 distinct serotypes have been identified around the world. There are
 ![(http://www.cdc.gov/vaccines/schedules/downloads/adult/adult-combined-schedule.pdf)]
 
 [Chiara]
-# Ecology 
-Antibiotic-resistant pneumococcal strains spread over the last decades → encouraging anti-bacterial vaccination to limit antibiotic use → changes in pneumococcal ecology!
 
-Evidence for strong between-strain competition, as the acquisition of other strains in the already colonized hosts is estimated to have a relative rate of 0.09 (95% credibility interval [0.06, 0.14])
+## Ecology 
+- Antibiotic-resistant pneumococcal strains spread over the last decades → encouraging anti-bacterial vaccination.
 
-It is unclear why some serotypes can persist at all: they are more easily cleared from carriage and compete poorly in vivo. Weak serotype-specific immunity and an acquired response not specific to the capsule can together reproduce
-observed diversity.
+- There is evidence for competition between different strains → the non-vaccine strains benefit from the decline of the vaccine-strains.
+
+- New concern: only the strain composition is altered, but no change is achieved in the prevalence of the carriage of pneumococcal strains.
 
 
 ## Phylogenetics / Genetics
