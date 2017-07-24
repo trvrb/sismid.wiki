@@ -7,6 +7,9 @@ Diana
 Tim
 Nayantara
 
-# Notes
+#Notes
 
-TBD
+Questions:
+Can we predict accurately DENV outbreaks by serotype? 
+Can Zika act antigenically as a DENV serotype?
+How vaccination can shape the evolution of DENV?
