@@ -19,3 +19,5 @@ Immune response to Plasmodium falciparum: https://www.researchgate.net/profile/S
 Crompton, Peter D., et al. "Malaria immunity in man and mosquito: insights into unsolved mysteries of a deadly infectious disease." Annual review of immunology 32 (2014): 157-187.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4075043/
 
+Langhorne, Jean, et al. "Immunity to malaria: more questions than answers." Nature immunology 9.7 (2008): 725-732. https://www.researchgate.net/profile/Anne-Marit_Sponaas/publication/5293780_Immunity_to_Malaria_More_Questions_than_Answers/links/0fcfd5093860ceb540000000/Immunity-to-Malaria-More-Questions-than-Answers.pdf
+
