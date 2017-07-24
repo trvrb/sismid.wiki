@@ -10,6 +10,6 @@ Nayantara
 #Notes
 
 Questions:
-Can we predict accurately DENV outbreaks by serotype? 
-Can Zika act antigenically as a DENV serotype?
-How vaccination can shape the evolution of DENV?
+1. Can we predict accurately DENV outbreaks by serotype? \\
+2. Can Zika act antigenically as a DENV serotype?\\
+3. How vaccination can shape the evolution of DENV?\\
