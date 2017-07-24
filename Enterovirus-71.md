@@ -39,9 +39,10 @@ There are no effective vaccines and specific antiviral therapies available, in p
 
 As infants and young children are most susceptible to infection, immature immunity is suspected to be associated with increased morbidity and mortality. Studies have found depletion of lymphoctyes, CD4 and CD8 T lymphocytes, and decreased cellular immunity in patients with brain stem encephalitis and pulmonary edema.
 
-Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, as a functional receptor for EV71 using an expression cloning method by panning. 
+Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, is a functional receptor for EV71.(3)
 
 
 # References
 1. <http://jvi.asm.org/content/83/13/6477.full>
 2. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099286/>
+3. <https://www.ncbi.nlm.nih.gov/pubmed/19543284>
