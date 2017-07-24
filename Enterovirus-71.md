@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Kurt, Natasha, Natlie
 
 # Notes
 
