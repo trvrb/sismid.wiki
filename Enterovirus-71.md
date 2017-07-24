@@ -1,6 +1,6 @@
 # Group
 
-Kurt Frey, Natasha, Natalie
+Kurt Frey, Natasha Wenzel, Natalie Dean
 
 # Introduction
 
@@ -41,9 +41,13 @@ It has been estimated that EV71 infects millions of children and causes thousand
 
 There are no effective vaccines and specific antiviral therapies available, in part due to the lack of understanding of the viral pathogenesis.
 
+Corticosteroids and intravenous immunoglobulin are mandatory treatments for patients with neurological conditions in Taiwan; these treatments have anti-inflammatory properties.
+
 ## Immunity
 
 As infants and young children are most susceptible to infection, immature immunity is suspected to be associated with increased morbidity and mortality. Studies have found depletion of lymphoctyes, CD4 and CD8 T lymphocytes, and decreased cellular immunity in patients with brain stem encephalitis and pulmonary edema.
+
+However, some clinical studies showed that elevated cellular immunity was linked with unfavorable outcomes, including high levels of white blood cell counts with a predominance of lymphocytes in patients with fatal or severe sequelae.
 
 Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, is a functional receptor for EV71.(3)
 
