@@ -1,6 +1,6 @@
 # Group
 
-Johanny, Matteo, Christine
+Johanny, Matteo, Christine, Diana
 
 # Notes
 
