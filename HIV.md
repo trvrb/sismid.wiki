@@ -6,7 +6,9 @@ Xiuwen
 
 # HIV Information     
 ### Background     
+HIV is a member of the genus Lentivirus,[8] part of the family Retroviridae.[9]
 
+HIV is different in structure from other retroviruses. It is roughly spherical[14] with a diameter of about 120 nm, around 60 times smaller than a red blood cell.[15] It is composed of two copies of positive single-stranded RNA that codes for the virus's nine genes enclosed by a conical capsid composed of 2,000 copies of the viral protein p24.[16] The single-stranded RNA is tightly bound to nucleocapsid proteins, p7, and enzymes needed for the development of the virion such as reverse transcriptase, proteases, ribonuclease and integrase. A matrix composed of the viral protein p17 surrounds the capsid ensuring the integrity of the virion particle.[16]
 ### Mechanism of viral entry
 1. Initial interaction between gp120 and CD4. 2. Conformational change in gp120 allows for secondary interaction with CCR5. 3. The distal tips of gp41 are inserted into the cellular membrane. 4. gp41 undergoes significant conformational change; folding in half and forming coiled-coils. This process pulls the viral and cellular membranes together, fusing them.
 The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.[50][51]
