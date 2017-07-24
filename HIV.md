@@ -22,3 +22,5 @@ HIV differs from many viruses in that it has very high genetic variability. This
 ### Interactions with Immune System    
 HIV can infect dendritic cells (DCs) by this CD4-CCR5 route, but another route using mannose-specific C-type lectin receptors such as DC-SIGN can also be used.[53]
 ### Interactions with Immune System    
+
+### Evidence of Host Pathogen Coevolution based on emergence of Broadly neutralizing antibodies which lag behind the most recent strain (Nourmohammad & Richman papers)
