@@ -14,3 +14,11 @@ Clement
  - Could also be T-cell independent 
  - T cell dependent 13-valent pneumococcal conjugate vaccine (PCV13);
    T-cell independent 23-valent pneumococcal polysaccharide vaccine (PPV23)
+
+2) Serology 
+Exercise: investigate pathogen-specific serological data
+Question: how many "strains" exist for your pathogen? Are there canonical serotypes? Or is it fuzzier?
+
+- There are about 100 serotypes based on literature searching, and up to 13 types were used in vaccine so far. 
+- They are canonical. 
+- 
