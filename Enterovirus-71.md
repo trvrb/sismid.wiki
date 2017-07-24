@@ -1,6 +1,6 @@
 # Group
 
-Kurt, Natasha, Natalie
+Kurt Frey, Natasha, Natalie
 
 # Introduction
 
@@ -29,7 +29,7 @@ Infects humans by the fecal-oral route. Infants and young children are most susc
 
 Outbreaks have been reported periodically throughout the world. In the past decade, the Asia-Pacific region has experienced more frequent and widespread fatal outbreaks. A large and severe outbreak occurred in Taiwan in 1998, and since then, EV71 infection has become endemic in Taiwan.
 
-It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full).
+It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full) [[1|Enterovirus-71#References]].
 
 ## Treatment/Prevention
 
@@ -40,3 +40,8 @@ There are no effective vaccines and specific antiviral therapies available, in p
 As infants and young children are most susceptible to infection, immature immunity is suspected to be associated with increased morbidity and mortality. Studies have found depletion of lymphoctyes, CD4 and CD8 T lymphocytes, and decreased cellular immunity in patients with brain stem encephalitis and pulmonary edema.
 
 Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, as a functional receptor for EV71 using an expression cloning method by panning. 
+
+
+# References
+1. <http://jvi.asm.org/content/83/13/6477.full>
+2. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099286/>
