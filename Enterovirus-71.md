@@ -1,6 +1,6 @@
 # Group
 
-Kurt, Natasha, Natlie
+Kurt, Natasha, Natalie
 
 # Notes
 
