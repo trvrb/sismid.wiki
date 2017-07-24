@@ -38,3 +38,5 @@ There are no effective vaccines and specific antiviral therapies available, in p
 ## Immunity
 
 As infants and young children are most susceptible to infection, immature immunity is suspected to be associated with increased morbidity and mortality. Studies have found depletion of lymphoctyes, CD4 and CD8 T lymphocytes, and decreased cellular immunity in patients with brain stem encephalitis and pulmonary edema.
+
+Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, as a functional receptor for EV71 using an expression cloning method by panning. 
