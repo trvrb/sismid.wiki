@@ -13,3 +13,9 @@ Source: https://en.wikipedia.org/wiki/Antigenic_variation#Plasmodium_falciparum
 
 Immune response to Plasmodium falciparum: https://www.researchgate.net/profile/Salvatore_Musumeci/publication/11231651_The_immune_response_to_Plasmodium_falciparum_malaria/links/0fcfd5101920ef0efc000000.pdf
 
+# Literature
+
+## Immunity
+Crompton, Peter D., et al. "Malaria immunity in man and mosquito: insights into unsolved mysteries of a deadly infectious disease." Annual review of immunology 32 (2014): 157-187.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4075043/
+
