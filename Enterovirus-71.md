@@ -29,7 +29,7 @@ Infects humans by the fecal-oral route. Infants and young children are most susc
 
 Outbreaks have been reported periodically throughout the world. In the past decade, the Asia-Pacific region has experienced more frequent and widespread fatal outbreaks. A large and severe outbreak occurred in Taiwan in 1998, and since then, EV71 infection has become endemic in Taiwan.
 
-It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full) <ref>{{url=http://jvi.asm.org/content/83/13/6477.full}}</ref> .
+It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full) <ref>[http://jvi.asm.org/content/83/13/6477.full]</ref> .
 
 ## Treatment/Prevention
 
