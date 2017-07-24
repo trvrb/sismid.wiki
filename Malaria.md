@@ -7,6 +7,8 @@ Johanny, Matteo, Christine
 Malaria evasion form Immune System
 
 Malaria parasites have evolved refined machinery to evade the immune system based on a range of genetic changes that include allelic variation, biomolecular exposure of proteins, and intracellular replication
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066453/
+
 
 "The parasite is able to evade host defense mechanisms by changing which var allele is used to code the PfEMP1 protein. Like T. brucei, each parasite expresses multiple copies of one identical protein. However, unlike T. brucei, the mechanism by which var switching occurs in P. falciparum is thought to be purely transcriptional. Var switching has been shown to take place soon after invasion of an erythrocyte by a P. falciparum parasite. Fluorescent in situ hybridization analysis has shown that activation of var alleles is linked to altered positioning of the genetic material to distinct “transcriptionally permissive” areas."
 Source: https://en.wikipedia.org/wiki/Antigenic_variation#Plasmodium_falciparum
