@@ -1,6 +1,9 @@
 # Group
 
-TBD
+Kirsten
+Nate
+Xueting
+Clement
 
 # Notes
 
