@@ -29,7 +29,7 @@ Infects humans by the fecal-oral route. Infants and young children are most susc
 
 Outbreaks have been reported periodically throughout the world. In the past decade, the Asia-Pacific region has experienced more frequent and widespread fatal outbreaks. A large and severe outbreak occurred in Taiwan in 1998, and since then, EV71 infection has become endemic in Taiwan.
 
-It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full) [[1|Enterovirus-71#References]].
+It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full) [[[1|Enterovirus-71#References]]].
 
 ## Treatment/Prevention
 
@@ -43,5 +43,5 @@ Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on l
 
 
 # References
-1. <id = "ref01" http://jvi.asm.org/content/83/13/6477.full>
+1. <http://jvi.asm.org/content/83/13/6477.full>
 2. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099286/>
