@@ -7,7 +7,7 @@ Kurt Frey, Natasha, Natalie
 Clinical manifestations of non-polio enteroviruses are usually mild and self limiting, however a severe EV71 outbreak can lead to a diverse array of neurological diseases in children, including permanent paralysis.
 
 First isolated from cases of neurological disease in California in 1969.
-![](http://viralzone.expasy.org/resources/Picornaviridae_virion.jpg)
+
 
 ## Classification
 
@@ -17,6 +17,11 @@ First isolated from cases of neurological disease in California in 1969.
 * Subtype 71
 
 * Group IV (+ sense, ssRNA)
+
+### Viral Structure
+![](http://viralzone.expasy.org/resources/Picornaviridae_virion.jpg)
+
+The capsid consists of a densely-packed icosahedral arrangement consisting of 4 polypeptides: VP1, VP2, VP3 and VP4. VP4 is located on the internal side of the capsid. During replication the capsid undergoes a conformational change and releases VP4 that opens a pore in the host endosomal membrane allowing the viral genomic RNA to penetrate into the host cell's cytoplasm.(http://viralzone.expasy.org/97?outline=all_by_species)
 
 ## Pathology
 
