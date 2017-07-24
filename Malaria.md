@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Johanny, Matteo, Christine
 
 # Notes
 
