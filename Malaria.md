@@ -23,3 +23,17 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4075043/
 
 Langhorne, Jean, et al. "Immunity to malaria: more questions than answers." Nature immunology 9.7 (2008): 725-732. https://www.researchgate.net/profile/Anne-Marit_Sponaas/publication/5293780_Immunity_to_Malaria_More_Questions_than_Answers/links/0fcfd5093860ceb540000000/Immunity-to-Malaria-More-Questions-than-Answers.pdf
 
+
+# Strains
+ There are 5 species:
+
+The species infecting humans are:
+P. falciparum, which is found worldwide in tropical and subtropical areas, and especially in Africa where this species predominates. P. falciparum can cause severe malaria because it multiples rapidly in the blood, and can thus cause severe blood loss (anemia). In addition, the infected parasites can clog small blood vessels. When this occurs in the brain, cerebral malaria results, a complication that can be fatal.
+P. vivax, which is found mostly in Asia, Latin America, and in some parts of Africa. Because of the population densities especially in Asia it is probably the most prevalent human malaria parasite. P. vivax (as well as P. ovale) has dormant liver stages ("hypnozoites") that can activate and invade the blood ("relapse") several months or years after the infecting mosquito bite.
+P. ovale is found mostly in Africa (especially West Africa) and the islands of the western Pacific. It is biologically and morphologically very similar to P. vivax. However, differently from P. vivax, it can infect individuals who are negative for the Duffy blood group, which is the case for many residents of sub-Saharan Africa. This explains the greater prevalence of P. ovale (rather than P. vivax ) in most of Africa.
+P. malariae, found worldwide, is the only human malaria parasite species that has a quartan cycle (three-day cycle). (The three other species have a tertian, two-day cycle.) If untreated, P. malariae causes a long-lasting, chronic infection that in some cases can last a lifetime. In some chronically infected patients P. malariae can cause serious complications such as the nephrotic syndrome.
+P. knowlesi is found throughout Southeast Asia as a natural pathogen of long-tailed and pig-tailed macaques. It has recently been shown to be a significant cause of zoonotic malaria in that region, particularly in Malaysia. P. knowlesi has a 24-hour replication cycle and so can rapidly progress from an uncomplicated to a severe infection; fatal cases have been reported.
+
+https://www.cdc.gov/malaria/about/biology/parasites.html
+
+
