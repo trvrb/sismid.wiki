@@ -1,6 +1,8 @@
 # Groups
 
-TBD
+Raining Wang        
+Sarah Stansfield      
+Josh   
 
 # Notes
 
