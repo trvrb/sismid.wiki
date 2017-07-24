@@ -7,4 +7,4 @@ Clement
 
 # Notes
 
-TBD
+1) reading background information 
