@@ -21,4 +21,3 @@ Question: how many "strains" exist for your pathogen? Are there canonical seroty
 
 - There are about 100 serotypes based on literature searching, and up to 13 types were used in vaccine so far. 
 - They are canonical. 
-- 
