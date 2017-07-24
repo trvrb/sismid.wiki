@@ -4,7 +4,7 @@ Kurt, Natasha, Natalie
 
 # Introduction
 
-Non-polio cause of severe neurological diseases in children, including permanent paralysis.
+Clinical manifestations of non-polio enteroviruses are usually mild and self limiting, however a severe EV71 outbreak can lead to a diverse array of neurological diseases in children, including permanent paralysis.
 
 First isolated from cases of neurological disease in California in 1969.
 
