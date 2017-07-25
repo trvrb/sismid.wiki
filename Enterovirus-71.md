@@ -37,6 +37,10 @@ Outbreaks have been reported periodically throughout the world. In the past deca
 
 It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full)
 
+### Timeseries Incidence
+![](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg)
+(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/)
+
 ## Treatment/Prevention
 
 There are no effective vaccines and specific antiviral therapies available, in part due to the lack of understanding of the viral pathogenesis.
