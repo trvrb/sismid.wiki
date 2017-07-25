@@ -36,6 +36,7 @@ Which parts of the immune system are regulating pathogens populations? How many 
 
 - Antibody response to capsular peptides facilitates phagocytosis and control of bacterial growth 
 - T cell response facilitates the production of antibodies to contain infection
+- Th17 cells recruit neutrophils to the site of infection to phagocytose bacteria.
 - This is a non-sterilizing response
 
 - There are 90+ strains/serotypes of pneumococcus
