@@ -37,9 +37,6 @@ Induces mild symptoms, such as herpangina and hand, foot, and mouth disease.
 
 It can also infect the central nervous system (CNS) and induce fatal neurological manifestations, such as aseptic meningitis, brain stem encephalitis, encephalomyelitis, and acute flaccid paralysis, with cardiopulmonary complications, especially in young children. Survivors of severe cases are often left with long-term neurologic sequelae. (http://jvi.asm.org/content/83/13/6477.full)
 
-## Immunology
-
-
 ## Epidemiology
 
 Infects humans by the fecal-oral route. EV-A71 can be found in an infected person’s feces for several weeks after the onset of symptoms, and possibly remains for days or weeks on materials in domestic and institutional environments.
@@ -72,6 +69,9 @@ However, some clinical studies showed that elevated cellular immunity was linked
 
 Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, is a functional receptor for EV71.(3)
 
+## Unanswered questions
+
+It is not understood why some patients are highly susceptible to EV71 infection and develop fatal or severe neurological symptoms. One potential explanation is that patients with severe/fatal symptoms have lymphopenia and depletion of CD4 and CD8 T cells. A mouse model showed that mice deficient in lymphocytes, especially B cells, are very susceptible to EV71 infection (http://jvi.asm.org/content/83/13/6477.full). A future question of interest proposed by the authors is to assess whether EV71 infected patients with fatal/severe symptoms have any deficit in lymphocyte and antibody responses.
 
 # References
 [1]: http://jvi.asm.org/content/83/13/6477.full
