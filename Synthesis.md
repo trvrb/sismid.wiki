@@ -14,6 +14,6 @@ Each person in the group should address one of the questions. There will be 10 m
 
 * Which parts of the immune system are regulating pathogens populations?
 * How many strains are there?
-* Is the pathogen undergoing purifying, positive or neutral evolution?
+* What explains patterns of genetic diversity and/or what explains population dynamics?
 * What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
