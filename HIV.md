@@ -11,7 +11,7 @@ Clades are geographically isolated, with the most diversity in Central and West 
 
 
 ## HIV Information 
-_from Wikipedia _   
+_from Wikipedia_      
 ### Background     
 HIV is a member of the genus Lentivirus,[8] part of the family Retroviridae.[9]
 
