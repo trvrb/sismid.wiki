@@ -26,7 +26,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4075043/
 Langhorne, Jean, et al. "Immunity to malaria: more questions than answers." Nature immunology 9.7 (2008): 725-732. https://www.researchgate.net/profile/Anne-Marit_Sponaas/publication/5293780_Immunity_to_Malaria_More_Questions_than_Answers/links/0fcfd5093860ceb540000000/Immunity-to-Malaria-More-Questions-than-Answers.pdf
 
 
-# Strains
+## Strains
  There are 5 species:
 
 The species infecting humans are:
@@ -38,4 +38,5 @@ P. knowlesi
 
 https://www.cdc.gov/malaria/about/biology/parasites.html
 
-
+## Time-series
+Noble, Robert, et al. "The antigenic switching network of Plasmodium falciparum and its implications for the immuno-epidemiology of malaria." Elife 2 (2013): e01074.
