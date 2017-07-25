@@ -65,3 +65,4 @@ Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on l
 4. <http://jvi.asm.org/content/89/22/11500.full>
 5. <https://jbiomedsci.biomedcentral.com/articles/10.1186/1423-0127-21-16>
 6. <https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-016-1755-0>
+7. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279337/>
