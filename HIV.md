@@ -32,7 +32,7 @@ The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycopro
 After HIV has bound to the target cell, the HIV RNA and various enzymes, including reverse transcriptase, integrase, ribonuclease, and protease, are injected into the cell.
 
 ### Genetic variability
-HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 1010 virions every day, coupled with a high mutation rate of approximately 3 x 10−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.[81][82][83]
+HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
 
 
 ### Interactions with Immune System    
