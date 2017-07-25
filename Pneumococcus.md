@@ -23,7 +23,11 @@ Question: how many "strains" exist for your pathogen? Are there canonical seroty
 - They are canonical. 
 
 Introduction:
-![](http://bedford.io/projects/sismid/lineup/pneumo/)
+--
+Genetics:
+The genome of S. pneumoniae is a closed, circular DNA structure that contains between 2.0 and 2.1 million base pairs depending on the strain. It has a core set of 1553 genes, plus 154 genes in its virulome, which contribute to virulence and 176 genes that maintain a noninvasive phenotype. Genetic information can vary up to 10% between strains.
+
+
 Presentation: 
 Each person in the group should address one of the questions. There will be 10 minutes total for each group presentation.
 
