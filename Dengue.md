@@ -1,5 +1,3 @@
-![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group
-
 Dengue Group
 
 Kaiyuan
@@ -7,7 +5,22 @@ Diana
 Tim
 Nayantara
 
-#Notes
+Introduction
+
+-Dengue is a flavivirus
+![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group
+
+-Transmitted by Aedes mosquitoes
+-Four serotypes (genetically similar but different antigens)
+
+
+
+Which parts of the immune system are regulating pathogens populations? How many strains are there?
+What explains patterns of genetic diversity?
+What explains population dynamics?
+What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+Contact GitHub API Training Shop Blog About
+
 
 Questions:
 1. Can we predict accurately DENV outbreaks by serotype? (D) \
