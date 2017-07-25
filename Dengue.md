@@ -21,10 +21,10 @@ Antibody Dependent enhancement (ADE)
 ![](https://www.nature.com/nrmicro/journal/v11/n6/images/nrmicro3030-f2.jpg)
 
 What explains patterns of genetic diversity?
--highly mutagentic
--recombination
--migration
--size and density of human population increase
+-highly mutagentic\
+-recombination\
+-migration\
+-size and density of human population increase\
 
 What explains population dynamics?
 
