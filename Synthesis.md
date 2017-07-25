@@ -10,6 +10,8 @@
 
 # Presentations
 
+Each person in the group should address one of the questions. There will be 10 minutes total for each group presentation. 
+
 * Which parts of the immune system are regulating pathogens populations?
 * How many strains are there?
 * Is the pathogen undergoing purifying, positive or neutral evolution?
