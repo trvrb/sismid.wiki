@@ -53,3 +53,8 @@ Malaria incidence in African cities driven by El-nino.
 
 [Indian Ocean Dipole drives malaria resurgence in East African highlands](https://www.nature.com/articles/srep00269)
 ![](https://images.nature.com/w926/nature-assets/srep/2012/120216/srep00269/images/srep00269-f1.jpg)
+
+## Population dynamics
+
+### Ross-Macdonald model
+![](http://journals.plos.org/plospathogens/article/file?type=thumbnail&id=info:doi/10.1371/journal.ppat.1002588.e012)
