@@ -47,7 +47,7 @@ What explains patterns of genetic diversity?
 - Serotypes also have variable capsule sizes due to selection from neutrophils (thicker capsules are harder to phagocytose)
 - Insertion, deletion, and inversion as a result of genome recombination
 - Horizontal Gene Transfer among different strains
-- The presence of accessory genomes for adaptations
+- The presence of accessory genes for adaptations
 
 
 What explains population dynamics?
