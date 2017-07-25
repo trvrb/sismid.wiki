@@ -74,6 +74,10 @@ The simple Ross model did not consider this latency period of the parasite in mo
 #### Anderson-May (1991)
 Anderson and May considered the ~21 days latency period of the parasite in humans, and introduced the Exposed (E h ) class in human population in their model [12]. This divided the host population into three compartments (S h , E h , I h ), along with that in the mosquito population (S m , E m , I m ). This, therefore, is a SEIS model for the human population, and the model consists of four differential equations (Table 4) describing the time evolution of both the exposed and infected classes for humans and mosquitoes (E h , I h , E m , I m ).
 
+#### More Complex Models
+More complex models try to capture additional factors that are relevant to model the dynamics of a malaria epidemic in heterogenous populations.
+For example, some additional factors that need to be included are: (i) Age and immunity, (ii) Host-Pathogen variability and resistant Strains, (iii) Environmental factors, (iv) Social and economic factors, and (v) Migration and visitation.
+
 
 ### Ross-Macdonald model
 ![](http://journals.plos.org/plospathogens/article/file?type=thumbnail&id=info:doi/10.1371/journal.ppat.1002588.e012)
