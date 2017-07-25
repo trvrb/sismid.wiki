@@ -43,3 +43,7 @@ Noble, Robert, et al. "The antigenic switching network of Plasmodium falciparum 
 * Antigenic variation in the human malaria parasite Plasmodium falciparum involves sequential and mutually exclusive expression of members of the var multi-gene family and appears to follow a non-random pattern...The parasite cultures initially expressed a variety of dominant ‘starter genes’, which switched off at notably different rates. Nevertheless, most cultures converged towards high level transcription of two centrally located genes var27 and var29 (red and blue lines, respectively), whereas most other gene transcripts (grey lines) remained at relatively low levels.
 
 
+Development of temporal modelling for forecasting and prediction of malaria infections using time-series and ARIMAX analyses: A case study in endemic districts of Bhutan
+https://malariajournal.biomedcentral.com/articles/10.1186/1475-2875-9-251
+
+
