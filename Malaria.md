@@ -26,7 +26,7 @@ Langhorne, Jean, et al. "Immunity to malaria: more questions than answers." Natu
 Bull, Peter C., et al. "Antibody recognition of Plasmodium falciparum erythrocyte surface antigens in Kenya: evidence for rare and prevalent variants." Infection and Immunity 67.2 (1999): 733-739. http://iai.asm.org/content/67/2/733.long#cited-by
 * Surveys of agglutination antibody responses to natural P. falciparum populations in Pakistan (16), The Gambia (20), and Papua New Guinea (11, 27) indicate that PfEMP1 antigens are very diverse since antibodies induced following an infection generally agglutinate only the homologous parasite isolate that caused that particular infection. This diversity together with their surface location and functional importance indicates that these molecules may be important targets for naturally acquired immunity, an idea supported by recent epidemiological data demonstrating that anti-PfEMP1 antibodies provide variant-specific protection against malarial disease (8).
 
-# Strains
+## Strains
  There are 5 species:
 
 The species infecting humans are:
@@ -37,5 +37,9 @@ P. malariae
 P. knowlesi 
 
 https://www.cdc.gov/malaria/about/biology/parasites.html
+
+## Time-series
+Noble, Robert, et al. "The antigenic switching network of Plasmodium falciparum and its implications for the immuno-epidemiology of malaria." Elife 2 (2013): e01074. https://elifesciences.org/articles/01074
+* Antigenic variation in the human malaria parasite Plasmodium falciparum involves sequential and mutually exclusive expression of members of the var multi-gene family and appears to follow a non-random pattern...The parasite cultures initially expressed a variety of dominant ‘starter genes’, which switched off at notably different rates. Nevertheless, most cultures converged towards high level transcription of two centrally located genes var27 and var29 (red and blue lines, respectively), whereas most other gene transcripts (grey lines) remained at relatively low levels.
 
 
