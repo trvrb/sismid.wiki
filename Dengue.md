@@ -15,6 +15,7 @@ Introduction
 -Four serotypes (genetically similar but different antigens) 
 
 Immune system\
+Antibody Dependent enhancement (ADE)
 ![](https://www.nature.com/nrmicro/journal/v11/n6/images/nrmicro3030-f2.jpg)
 
 What explains patterns of genetic diversity?
