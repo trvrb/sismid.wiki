@@ -49,6 +49,8 @@ It has been estimated that EV71 infects millions of children and causes thousand
 (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/) The number of clinical diagnosis cases and the pathogens hospitalized with hand-foot-mouth disease (HFMD) in Zhengzhou, China from 2008 to 2012.
 The 3 most frequent pathogens leading to hospitalized children with HFMD in Zhengzhou from 2008 to 2012 were, in order, other enterovirus (other EV), Human enterovirus 71 (HEV71) and CoxsackievirusA16 (CoxA16).
 
+In several Asian countries, epidemics of hand, foot, mouth disease (HFMD) usually peak in the late spring/early summer, with a second small peak in late autumn/early winter. Previous studies found that HFMD is primarily reported in Taiwan when the temperature ranges between 13-26C (55-79F). A time series analysis of HFMD data from 2010-2013 in Wuhan, China suggest that EV71 outbreaks are most likely when the temperature is 20-25C (68-77F), thus public health authories should prepare to respond to an epidemic of HFMD when temperature is 15-25C (59-77F). (https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-015-1233-0)
+
 ## Treatment/Prevention
 
 There are no effective vaccines and specific antiviral therapies available, in part due to the lack of understanding of the viral pathogenesis.
