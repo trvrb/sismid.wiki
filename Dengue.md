@@ -7,14 +7,14 @@ Nayantara
 
 Introduction
 
--Dengue is a flavivirus\
+-Dengue is a flavivirus \
 
 ![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group
 
--Transmitted by Aedes mosquitoes\
--Four serotypes (genetically similar but different antigens)\
+-Transmitted by Aedes mosquitoes \
+-Four serotypes (genetically similar but different antigens) \
 
-Immune system
+Immune system\
 ![](https://www.nature.com/nrmicro/journal/v11/n6/carousel/nrmicro3030-f2.jpg)
 
 What explains patterns of genetic diversity?
