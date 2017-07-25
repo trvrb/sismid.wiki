@@ -4,6 +4,11 @@ Raining
 Josh   
 Xiuwen   
 
+## Outstanding Questions    
+**Clade diversity for vaccines**     
+Covering global diversity of circulating clades is difficult-- may only cover some clades which would not be effective globally    
+Clades are geographically isolated, with the most diversity in Central and West Africa: more diversity and recombinant viruses. Southern Africa has mainly Clade C, the developed world Clade B.    
+
 # HIV Information     
 ### Background     
 HIV is a member of the genus Lentivirus,[8] part of the family Retroviridae.[9]
