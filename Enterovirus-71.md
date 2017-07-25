@@ -39,7 +39,8 @@ It has been estimated that EV71 infects millions of children and causes thousand
 
 ### Timeseries Incidence
 ![](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg)
-(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/)
+(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/) The number of clinical diagnosis cases and the pathogens hospitalized with hand-foot-mouth disease (HFMD) in Zhengzhou, China from 2008 to 2012.
+The 3 most frequent pathogens leading to hospitalized children with HFMD in Zhengzhou from 2008 to 2012 were, in order, other enterovirus (other EV), Human enterovirus 71 (HEV71) and CoxsackievirusA16 (CoxA16).
 
 ## Treatment/Prevention
 
