@@ -58,6 +58,7 @@ Malaria incidence in African cities driven by El-nino.
 
 ## Genetic diversity
 
+![Plasmodium falciparum genome](http://ars.els-cdn.com/content/image/1-s2.0-S0166685109001170-gr1.jpg)
 
 ## Population dynamics
 
