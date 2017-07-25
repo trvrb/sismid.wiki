@@ -4,7 +4,7 @@ Johanny, Matteo, Christine, Diana
 
 # Notes
 
-Malaria evasion form Immune System
+Malaria evasion from Immune System
 
 Malaria parasites have evolved refined machinery to evade the immune system based on a range of genetic changes that include allelic variation, biomolecular exposure of proteins, and intracellular replication
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066453/
@@ -49,4 +49,7 @@ Malaria infection is related to weather conditions, with higher incidence during
 
 ![Malaria incidence in Afganistan](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12936-016-1602-1/MediaObjects/12936_2016_1602_Fig2_HTML.gif)
 
+Malaria incidence in African cities driven by El-nino. 
+
+[Indian Ocean Dipole drives malaria resurgence in East African highlands](https://www.nature.com/articles/srep00269)
 ![](https://images.nature.com/w926/nature-assets/srep/2012/120216/srep00269/images/srep00269-f1.jpg)
