@@ -5,10 +5,13 @@ Josh
 Xiuwen   
 
 ## Immune System Regulation    
-transmission bottleneck in reducing the genetic diversity. In sexual transmission, it is commonly believed that one virus is affecting one cell. 
+transmission bottleneck in reducing the genetic diversity. In sexual transmission, it is commonly believed that one virus is infecting one cell.   
+
 ## Genetic Diversity   
+Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
 
 ## Population Dynamics    
+This 
 
 ## Outstanding Questions    
 **Clade diversity for vaccines**     
