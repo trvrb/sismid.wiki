@@ -33,11 +33,17 @@ Presentation:
 Each person in the group should address one of the questions. There will be 10 minutes total for each group presentation.
 
 Which parts of the immune system are regulating pathogens populations? How many strains are there?
-- antibody 
-- capsular polysaccharide 
+
+- Antibody response to capsular peptides facilitates phagocytosis and control of bacterial growth 
+- T cell response facilitates the production of antibodies to contain infection
+- This is a non-sterilizing response
+
+- There are 90+ strains/serotypes of pneumococcus
 
 What explains patterns of genetic diversity?
 
+- Serotypes have variable B cell epitopes (though not T cell epitopes) due to selection from antibodies
+- Serotypes also have variable capsule sizes due to selection from neutrophils (thicker capsules are harder to phagocytose)
 
 What explains population dynamics?
 
