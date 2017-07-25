@@ -48,3 +48,5 @@ Malaria infection is related to weather conditions, with higher incidence during
 ![Malaria dependence on climate conditions](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12936-016-1602-1/MediaObjects/12936_2016_1602_Fig1_HTML.gif)
 
 ![Malaria incidence in Afganistan](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs12936-016-1602-1/MediaObjects/12936_2016_1602_Fig2_HTML.gif)
+
+![](https://www.nature.com/articles/srep00269/figures/1)
