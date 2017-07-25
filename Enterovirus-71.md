@@ -38,7 +38,7 @@ Outbreaks have been reported periodically throughout the world. In the past deca
 It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full)
 
 ### Timeseries Incidence
-<img src="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg" align="left" height="448">
+!<img src="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg" align="left" height="448">
 (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/) The number of clinical diagnosis cases and the pathogens hospitalized with hand-foot-mouth disease (HFMD) in Zhengzhou, China from 2008 to 2012.
 The 3 most frequent pathogens leading to hospitalized children with HFMD in Zhengzhou from 2008 to 2012 were, in order, other enterovirus (other EV), Human enterovirus 71 (HEV71) and CoxsackievirusA16 (CoxA16).
 
