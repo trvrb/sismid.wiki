@@ -39,4 +39,5 @@ P. knowlesi
 https://www.cdc.gov/malaria/about/biology/parasites.html
 
 ## Time-series
-Noble, Robert, et al. "The antigenic switching network of Plasmodium falciparum and its implications for the immuno-epidemiology of malaria." Elife 2 (2013): e01074.
+Noble, Robert, et al. "The antigenic switching network of Plasmodium falciparum and its implications for the immuno-epidemiology of malaria." Elife 2 (2013): e01074. https://elifesciences.org/articles/01074
+* The parasite cultures initially expressed a variety of dominant ‘starter genes’, which switched off at notably different rates. Nevertheless, most cultures converged towards high level transcription of two centrally located genes var27 and var29 (red and blue lines, respectively), whereas most other gene transcripts (grey lines) remained at relatively low levels.
