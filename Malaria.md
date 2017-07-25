@@ -61,6 +61,19 @@ Malaria incidence in African cities driven by El-nino.
 
 ## Population dynamics
 
+### Models proposed in the literature
+![](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2F1475-2875-10-202/MediaObjects/12936_2010_Article_1790_Fig2_HTML.jpg)
+
+#### Ross Model (1911)
+Ross introduced the first deterministic differential equation model of malaria by dividing the human population into susceptible ($S_h$) and infected ($I_h$) compartments, with the infected class returning to susceptible class again leading to the SIS structure. The mosquito population also has only two compartments ($S_m$ , $I_m$ ), but they do not recover from infection due to their short life span, and thereby follow the SI structure.
+
+#### Macdonald Model (1957)
+The simple Ross model did not consider this latency period of the parasite in mosquitoes and their survival during that period. This resulted in the model predicting a rapid progress of the epidemic in human, and a higher equilibrium prevalence of infectious mosquitoes. Macdonald considered this latency period (t m ), and introduced the Exposed (E m ) class in the mosquitoes [40]. Therefore, in this model (Table 4), the mosquito population is divided into three compartments (SEI), and the model studies the time evolution of the exposed (E m ) and infected (I m ) classes in mosquito. The R 0 for this model is consequently scaled down with increasing latency period.
+
+#### Anderson-May (1991)
+Anderson and May considered the ~21 days latency period of the parasite in humans, and introduced the Exposed (E h ) class in human population in their model [12]. This divided the host population into three compartments (S h , E h , I h ), along with that in the mosquito population (S m , E m , I m ). This, therefore, is a SEIS model for the human population, and the model consists of four differential equations (Table 4) describing the time evolution of both the exposed and infected classes for humans and mosquitoes (E h , I h , E m , I m ).
+
+
 ### Ross-Macdonald model
 ![](http://journals.plos.org/plospathogens/article/file?type=thumbnail&id=info:doi/10.1371/journal.ppat.1002588.e012)
 
