@@ -17,6 +17,8 @@ Immune response to Plasmodium falciparum: https://www.researchgate.net/profile/S
 
 ## Var gene family expression
 
+http://rsif.royalsocietypublishing.org/content/12/113/20150848
+
 # Literature
 
 ## Immunity
