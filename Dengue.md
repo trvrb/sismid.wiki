@@ -1,4 +1,4 @@
-# Group
+![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group
 
 Dengue Group
 
