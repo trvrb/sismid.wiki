@@ -58,3 +58,11 @@ Malaria incidence in African cities driven by El-nino.
 
 ### Ross-Macdonald model
 ![](http://journals.plos.org/plospathogens/article/file?type=thumbnail&id=info:doi/10.1371/journal.ppat.1002588.e012)
+
+* m = the ratio of mosquitoes to humans
+* a = the human blood feeding rate, the proportion of mosquitoes that feed on humans each day
+* b = the proportion of bites by infectious mosquitoes that infect a human
+* c = the proportion of infected humans that are infectious, or alternatively, the probability a mosquito becomes infected after biting an infected human
+* g = the instantaneous mosquito death rate
+* r = the daily rate each human recovers from infection
+* v = the pathogen's mosquito latent period, often called the “extrinsic incubation period”, the number of days from infection to infectiousness in the mosquito
