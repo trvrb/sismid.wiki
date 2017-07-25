@@ -25,7 +25,7 @@ The capsid consists of a densely-packed icosahedral arrangement consisting of 4 
 
 ### Genetic Diversity
 
-"On the basis of the molecular characterization of VP1, EV71 can be phylogenetically classified into three genotypes (A, B, and C). Genotypes B and C can be further divided into subgenotypes B1-B5 and C1-C4, respectively. Genotypes B and C are distributed worldwide and exhibit distinct evolutionary characteristics, while genotype A is much less common." [Number](EnteroVirus-71#References)
+"On the basis of the molecular characterization of VP1, EV71 can be phylogenetically classified into three genotypes (A, B, and C). Genotypes B and C can be further divided into subgenotypes B1-B5 and C1-C4, respectively. Genotypes B and C are distributed worldwide and exhibit distinct evolutionary characteristics, while genotype A is much less common." [6]
 
 ## Pathology
 
