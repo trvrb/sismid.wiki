@@ -25,7 +25,7 @@ This viral capsid encloses single strand positive sense RNA that is approximatel
 7.4 kb in size. The capsid consists of a densely-packed icosahedral arrangement consisting of 4 polypeptides: VP1, VP2, VP3 and VP4. VP4 is located on the internal side of the capsid. During replication the capsid undergoes a conformational change and releases VP4 that opens a pore in the host endosomal membrane allowing the viral genomic RNA to penetrate into the host cell's cytoplasm.
 (http://viralzone.expasy.org/97?outline=all_by_species)
 
-Viral RNAs then initiate protein translation, polyprotein processing, and RNA replication for the production of new virions. The newly synthesized single viral polyprotein is cleaved by the viral 2Apro and 3Cpro into four structural (VP1, VP2, VP3, VP4) and seven non-structural (2A, 2B, 2C, 3A, 3C, and 3B, 3D) proteins. During cleavage, it produces several viral precursors in addition to mature products, both of which are are actively involved in defense against host innate immunity
+Viral RNAs then initiate protein translation, polyprotein processing, and RNA replication for the production of new virions. The newly synthesized single viral polyprotein is cleaved by the viral 2Apro and 3Cpro into four structural (VP1, VP2, VP3, VP4) and seven non-structural (2A, 2B, 2C, 3A, 3C, and 3B, 3D) proteins. During cleavage, it produces several viral precursors in addition to mature products, both of which are are actively involved in defense against host innate immunity. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4690884/pdf/viruses-07-02961.pdf)
 
 ### Genetic Diversity
 
