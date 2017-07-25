@@ -23,6 +23,10 @@ First isolated from cases of neurological disease in California in 1969.
 
 The capsid consists of a densely-packed icosahedral arrangement consisting of 4 polypeptides: VP1, VP2, VP3 and VP4. VP4 is located on the internal side of the capsid. During replication the capsid undergoes a conformational change and releases VP4 that opens a pore in the host endosomal membrane allowing the viral genomic RNA to penetrate into the host cell's cytoplasm.(http://viralzone.expasy.org/97?outline=all_by_species)
 
+### Genetic Diversity
+
+"On the basis of the molecular characterization of VP1, EV71 can be phylogenetically classified into three genotypes (A, B, and C). Genotypes B and C can be further divided into subgenotypes B1-B5 and C1-C4, respectively. Genotypes B and C are distributed worldwide and exhibit distinct evolutionary characteristics, while genotype A is much less common." [Number](EnteroVirus-71#References)
+
 ## Pathology
 
 Induces mild symptoms, such as herpangina and hand, foot, and mouth disease.
