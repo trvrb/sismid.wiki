@@ -22,6 +22,8 @@ Question: how many "strains" exist for your pathogen? Are there canonical seroty
 - There are more than 90 serotypes based on literature searching, and some of these types were used in vaccine so far. 
 - They are canonical. 
 
+Introduction:
+![](http://bedford.io/projects/sismid/lineup/pneumo/)
 Presentation: 
 Each person in the group should address one of the questions. There will be 10 minutes total for each group presentation.
 
@@ -36,3 +38,5 @@ What explains population dynamics?
 
 
 What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+
+
