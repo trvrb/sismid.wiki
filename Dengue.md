@@ -14,11 +14,14 @@ Introduction
 -Transmitted by Aedes mosquitoes\
 -Four serotypes (genetically similar but different antigens)\
 
+Immune system
+![](https://www.nature.com/nrmicro/journal/v11/n6/carousel/nrmicro3030-f2.jpg)
 
-
-Which parts of the immune system are regulating pathogens populations? How many strains are there?
 What explains patterns of genetic diversity?
+
 What explains population dynamics?
+
+
 What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 Contact GitHub API Training Shop Blog About
 
