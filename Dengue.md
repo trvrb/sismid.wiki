@@ -11,7 +11,9 @@ Introduction
 
 ![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group
 
--Transmitted by Aedes mosquitoes 
+-Transmitted by Aedes mosquitoes \
+
+![](https://www.nature.com/scitable/content/ne0000/ne0000/ne0000/ne0000/22401317/F1_dengue_1_2.jpg)
 -Four serotypes (genetically similar but different antigens) 
 
 Immune system\
