@@ -5,7 +5,7 @@ Josh
 Xiuwen   
 
 ## Immune System Regulation    
-
+transmission bottleneck in reducing the genetic diversity. In sexual transmission, it is commonly believed that one virus is affecting one cell. 
 ## Genetic Diversity   
 
 ## Population Dynamics    
