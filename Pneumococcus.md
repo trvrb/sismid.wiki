@@ -55,6 +55,7 @@ What explains population dynamics?
 - In 2010, following implementation of pneumococcal conjugate vaccine PCV13 (source CDC), changes in disease-causing serotypes included a significant reduction in PCV13 serotypes 1, 6A, 7F and 19A, followed by a substantial increase in non-vaccine serotypes 8, 12F, 15A, 15B/C, 22F, 23B and 24F observed in 2013/14 in children under 5 years of age when compared with 2012/13.
 
 - Influenza infection facilitates pneumococcal colonization of the lungs, making pneumonia common during flu season.
+- Neutrophils recruited in response to Haemophilus influenzae in the nasopharynx adversely impact pneumococcal colonization (apparent competition).
 
 What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
