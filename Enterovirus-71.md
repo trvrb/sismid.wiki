@@ -31,7 +31,7 @@ It can also infect the central nervous system (CNS) and induce fatal neurologica
 
 ## Epidemiology
 
-Infects humans by the fecal-oral route. EV71 can be found in an infected person's feces for several weeks after the onset of symptoms, and possibly remains for days or weeks on materials in domestic and institutional environments. High population density could increase the disease transmission rate and likelihood of outbreaks (https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-015-1233-0) Infants and young children are most susceptible to EV71 infection.
+Infects humans by the fecal-oral route. Infants and young children are most susceptible to EV71 infection.
 
 Outbreaks have been reported periodically throughout the world. In the past decade, the Asia-Pacific region has experienced more frequent and widespread fatal outbreaks. A large and severe outbreak occurred in Taiwan in 1998, and since then, EV71 infection has become endemic in Taiwan.
 
@@ -62,3 +62,4 @@ Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on l
 2. <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099286/>
 3. <https://www.ncbi.nlm.nih.gov/pubmed/19543284>
 4. <http://jvi.asm.org/content/89/22/11500.full>
+5. <https://jbiomedsci.biomedcentral.com/articles/10.1186/1423-0127-21-16>
