@@ -21,7 +21,11 @@ First isolated from cases of neurological disease in California in 1969.
 ### Viral Structure
 ![](http://viralzone.expasy.org/resources/Picornaviridae_virion.jpg)
 
-The capsid consists of a densely-packed icosahedral arrangement consisting of 4 polypeptides: VP1, VP2, VP3 and VP4. VP4 is located on the internal side of the capsid. During replication the capsid undergoes a conformational change and releases VP4 that opens a pore in the host endosomal membrane allowing the viral genomic RNA to penetrate into the host cell's cytoplasm.(http://viralzone.expasy.org/97?outline=all_by_species)
+This viral capsid encloses single strand positive sense RNA that is approximately
+7.4 kb in size. The capsid consists of a densely-packed icosahedral arrangement consisting of 4 polypeptides: VP1, VP2, VP3 and VP4. VP4 is located on the internal side of the capsid. During replication the capsid undergoes a conformational change and releases VP4 that opens a pore in the host endosomal membrane allowing the viral genomic RNA to penetrate into the host cell's cytoplasm.
+(http://viralzone.expasy.org/97?outline=all_by_species)
+
+Viral RNAs then initiate protein translation, polyprotein processing, and RNA replication for the production of new virions. The newly synthesized single viral polyprotein is cleaved by the viral 2Apro and 3Cpro into four structural (VP1, VP2, VP3, VP4) and seven non-structural (2A, 2B, 2C, 3A, 3C, and 3B, 3D) proteins. During cleavage, it produces several viral precursors in addition to mature products, both of which are are actively involved in defense against host innate immunity
 
 ### Genetic Diversity
 
@@ -32,6 +36,9 @@ The capsid consists of a densely-packed icosahedral arrangement consisting of 4 
 Induces mild symptoms, such as herpangina and hand, foot, and mouth disease.
 
 It can also infect the central nervous system (CNS) and induce fatal neurological manifestations, such as aseptic meningitis, brain stem encephalitis, encephalomyelitis, and acute flaccid paralysis, with cardiopulmonary complications, especially in young children. Survivors of severe cases are often left with long-term neurologic sequelae. (http://jvi.asm.org/content/83/13/6477.full)
+
+## Immunology
+
 
 ## Epidemiology
 
