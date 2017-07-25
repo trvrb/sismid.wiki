@@ -7,14 +7,15 @@ Nayantara
 
 Introduction
 
--Dengue is a flavivirus 
+-The Dengue virus (DENVs) are single stranded, positive sense RNA viruses. 
+-Four antigenically distinct serotypes (DENV-1, 2, 3 and 4) belonging to the Flavivirus genus within the family Flaviviridae.
 
 ![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group
 
 -Transmitted by Aedes mosquitoes \
 
 ![](https://www.nature.com/scitable/content/ne0000/ne0000/ne0000/ne0000/22401317/F1_dengue_1_2.jpg)\
--Four serotypes (genetically similar but different antigens) 
+
 
 Immune system\
 Antibody Dependent enhancement (ADE)
