@@ -66,3 +66,7 @@ Malaria incidence in African cities driven by El-nino.
 * g = the instantaneous mosquito death rate
 * r = the daily rate each human recovers from infection
 * v = the pathogen's mosquito latent period, often called the “extrinsic incubation period”, the number of days from infection to infectiousness in the mosquito
+
+
+
+http://rsif.royalsocietypublishing.org/content/12/113/20150848
