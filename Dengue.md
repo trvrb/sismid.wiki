@@ -26,7 +26,8 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
 
 ## **What explains patterns of genetic diversity?**
 
--four distinct serotype with high genotype divergency
+-four distinct(or not?) serotypes with high genotype divergence\
+
 -highly mutagentic\
 -recombination\
 -migration\
