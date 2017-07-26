@@ -182,6 +182,9 @@ Anderson and May considered the ~21 days latency period of the parasite in human
 More complex models try to capture additional factors that are relevant to model the dynamics of a malaria epidemic in heterogenous populations.
 For example, some additional factors that need to be included are: (i) Age and immunity, (ii) Host-Pathogen variability and resistant Strains, (iii) Environmental factors, (iv) Social and economic factors, and (v) Migration and visitation.
 
+### Vectors
+![](https://www.cdc.gov/malaria/images/graphs/map_950pxwide.gif)
+
 
 ### Ross-Macdonald model
 ![](http://journals.plos.org/plospathogens/article/file?type=thumbnail&id=info:doi/10.1371/journal.ppat.1002588.e012)
