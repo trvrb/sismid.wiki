@@ -28,6 +28,7 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
 
 -four distinct(or not?) serotypes with high genotype divergence\
 ![](http://ars.els-cdn.com/content/image/1-s2.0-S1567134803000042-gr2.gif)
+![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F4.large.jpg?width=800&height=600&carousel=1)
 -highly mutagentic\
 -recombination\
 -migration\
