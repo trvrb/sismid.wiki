@@ -50,6 +50,9 @@ Outbreaks have been reported periodically throughout the world. In the past deca
 It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full)
 
 ### Timeseries Incidence
+
+Each EV season in a region is dominated by only a few serotypes. The predominant serotypes cycle with varying periodicity. In the United States, the 15 most commonly occuring EVs account for more than 80% of all US EV isolates.
+
 <p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg"><img src="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg" align="left" height="448"></a></p>
 
 (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/) The number of clinical diagnosis cases and the pathogens hospitalized with hand-foot-mouth disease (HFMD) in Zhengzhou, China from 2008 to 2012.
@@ -74,6 +77,8 @@ Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on l
 ## Unanswered questions
 
 It is not understood why some patients are highly susceptible to EV71 infection and develop fatal or severe neurological symptoms. One potential explanation is that patients with severe/fatal symptoms have lymphopenia and depletion of CD4 and CD8 T cells. A mouse model showed that mice deficient in lymphocytes, especially B cells, are very susceptible to EV71 infection (http://jvi.asm.org/content/83/13/6477.full). A future question of interest proposed by the authors is to assess whether EV71 infected patients with fatal/severe symptoms have any deficit in lymphocyte and antibody responses.
+
+
 
 # References
 1. http://jvi.asm.org/content/83/13/6477.full
