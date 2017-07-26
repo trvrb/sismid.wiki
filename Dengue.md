@@ -24,8 +24,9 @@ Antibody Dependent enhancement (ADE)
 
 ADE is a phenomenon in which viral replication is increased rather than decreased by immune sera, has been observed for a large number of viruses. The most striking in vivo example of ADE in humans is dengue in which ADE is thought to increase the severity of clinical manifestations of dengue virus infection by increasing virus replication.
 
-What explains patterns of genetic diversity?\
+What explains patterns of genetic diversity?
 
+-four distinct serotype with high genotype divergency
 -highly mutagentic\
 -recombination\
 -migration\
