@@ -6,19 +6,22 @@ Xiuwen
 
 ## Immune System Regulation 
 HIV infects vital cells in the human immune system such as helper T cells (specifically CD4+ T cells), macrophages, and dendritic cells.[4] 
-
+Target and kill CD4+ cells: 
 The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.[50][51]
 ![](http://www.pipelinedrugs.com/biotechnology_encyclopedia/500px-Hiv-timecourse.png)
 
-### Mechanism of viral entry
-1. Initial interaction between gp120 and CD4. 2. Conformational change in gp120 allows for secondary interaction with CCR5. 3. The distal tips of gp41 are inserted into the cellular membrane. 4. gp41 undergoes significant conformational change; folding in half and forming coiled-coils. This process pulls the viral and cellular membranes together, fusing them.
-
-
-After HIV has bound to the target cell, the HIV RNA and various enzymes, including reverse transcriptase, integrase, ribonuclease, and protease, are injected into the cell.   
-transmission bottleneck in reducing the genetic diversity. In sexual transmission, it is commonly believed that one virus is infecting one cell.   
+  
+Transmission bottleneck in reducing the genetic diversity. In sexual transmission, it is commonly believed that one virus is infecting one cell.   
 
 ## Genetic Diversity   
+HIV has a high level of genetic variability and accumulates genetic diversity. In General, there are two types of HIV:
+HIV-1: responsible to the worldwide AIDS epidemic, and the immunologically distinct HIV-2
+HIV-2: much less common and less virulent 
+![](http://ars.els-cdn.com/content/image/1-s2.0-S1471491411002103-gr2.jpg)
+ 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
+
+
 
 ## Population Dynamics    
 The effective population size for HIV1 subtypes A and B has been estimated to be fairly small, with current effective population size estimated as ~10^5 for subtype A and ~10^2 for subtype B (Grassley et al. 1998). Generation time is difficult to calculate for these models, as it depends on sexual partner change or needle sharing data. Transmission dynamics and natural selection both contribute to the small effective population size.    
