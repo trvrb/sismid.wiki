@@ -191,6 +191,8 @@ Malaria is transmitted among humans by female mosquitoes of the genus Anopheles.
 
 ![](https://www.cdc.gov/malaria/images/graphs/map_950pxwide.gif)
 
+Both Anopheles and Plasmodium are sensitive to temperature. Because mosquitoes are ectotherms, each life stage is dependent on temperature in the developmental and mortality rates. The blood meal-egg laying cycle, known as the gonotrophic cycle, in adult females is also dependent on temperature. Interestingly, the temperature-dependencies are not the same among the stages, leading to nonlinearities in population responses to temperature. Additionally, the optimum temperature for parasite growth does not necessarily correspond to the vector optimum. The effects of temperature on mosquito life history and parasite development have been acknowledged for many years; however, these are rarely included in models used to predict malaria transmission.
+
 
 ### Ross-Macdonald model
 ![](http://journals.plos.org/plospathogens/article/file?type=thumbnail&id=info:doi/10.1371/journal.ppat.1002588.e012)
