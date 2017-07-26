@@ -89,7 +89,7 @@ How many strains are there?
 New World (SL and 7G8) 
 Asia (Indo3)  
 Africa (3D7, GB4, LE5 and NF54) 
-![](http://ibb.co/f3YdkQ)
+
 http://www.uniprot.org/taxonomy/5833
 
 
@@ -104,7 +104,7 @@ www.uniprot.org
 
 ## Genetic diversity
 
- ![](http://journals.plos.org/plospathogens/article/figure/image?size=large&download=&id=info:doi/10.1371/journal.ppat.1001283.g001)
+ ![](http://journals.plos.org/plospathogens/article/figure/imagesize=large&download=&id=info:doi/10.1371/journal.ppat.1001283.g001)
 
 ![Plasmodium falciparum genome](http://ars.els-cdn.com/content/image/1-s2.0-S0166685109001170-gr1.jpg)
 
