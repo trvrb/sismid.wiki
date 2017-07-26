@@ -42,6 +42,10 @@ From a genetic analysis of n=628 global VP1 capsid sequences collected over 4 de
 
 The analysis shows a complex spatial structure within well-sampled subgenogroups. Subgenogroups are likely endemic with occasional lineage migration among locations. Past HFMD epidemics are unlikely to be linked to continuous transmission of a single strain of virus. Rises in genetic diversity are correlated with the onset of epidemics and the emergence of novel subgenogroups. Researchers observed temporal strain replacement through time and investigated evidence for positive selection at VP1 immunogenic sites. (http://jvi.asm.org/content/84/7/3339.full.pdf+html)
 
+![](http://jvi.asm.org/content/84/7/3339/F1.large.jpg)
+
+![](http://jvi.asm.org/content/84/7/3339/F3.large.jpg)
+
 ## Pathology
 
 Asymptomatic or induces mild symptoms, such as herpangina and hand, foot, and mouth disease.
