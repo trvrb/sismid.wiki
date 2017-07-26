@@ -44,7 +44,7 @@ Two general mechanisms generate the observed high level of genetic variability, 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
 From the population perspectives, transmission bottleneck maybe an explanation to the geographic-dependent genetic distribution pattern:
 
-![](http://ars.els-cdn.com/content/image/1-s2.0-S1471491411002103-gr2.jpg)
+
  
 
 
