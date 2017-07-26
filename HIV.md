@@ -24,7 +24,7 @@ Two types of HIV:
 * HIV-2: much less common and less virulent 
 
 ![](http://www.nature.com/nrmicro/journal/v5/n2/images/nrmicro1594-f1.jpg)
-(Ariën et al, 2007)
+Phylogenetic tree of HIV (Ariën et al, 2007)
 
 Two general mechanisms generate the observed high level of genetic variability, thus lead to accumulation of genetic diversity.  
 
