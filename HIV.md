@@ -45,7 +45,7 @@ HIV differs from many viruses in that it has very high genetic variability. This
 Two general mechanisms generate the observed high level of genetic variability, thus lead to accumulation of genetic diversity.  
 
 1. Mutations by the error prone viral reverse transcriptase and through the actions of host cellular factors, such as the APOBEC family of nucleic acid editing enzymes. 
-2. Retroviral recombination-- The HIV reverse transcriptase can utilize both copies of the co-packaged viral genome. This process can lead to the shuffling of mutations between viral genomes (Smyth et al, 2012). 
+2. Retroviral recombination -- the HIV reverse transcriptase can utilize both copies of the co-packaged viral genome. This process can lead to the shuffling of mutations between viral genomes (Smyth et al, 2012). 
 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
 From the population perspectives, transmission bottleneck maybe an explanation to the geographic-dependent genetic distribution pattern:
