@@ -10,7 +10,7 @@ HIV infects vital cells in the human immune system such as helper T cells (speci
 Target and kill CD4+ cells: 
 The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.
 
-Factors such as [inflammation in the genital tract](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3244362/)at the time of infection may lead to faster disease progression, CCR5delta32 genetic status, age, and other host factors also play a role in determining the set point viral load of an individual. This is the more stable viral load present in early chronic infection and is an important marker of disease virulence. Individuals with high set point viral load will also have faster disease progression and a higher risk of transmission.
+Factors such as [inflammation in the genital tract](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3244362/) at the time of infection, CCR5delta32 genetic status, age, and other host factors also play a role in determining the set point viral load of an individual. This is the more stable viral load present in early chronic infection and is an important marker of disease virulence. Individuals with high set point viral load will also have faster disease progression and a higher risk of transmission.
 
 ![](http://www.pipelinedrugs.com/biotechnology_encyclopedia/500px-Hiv-timecourse.png)
 
