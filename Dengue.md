@@ -12,6 +12,7 @@ Introduction
 
 -Four antigenically distinct serotypes (DENV-1, 2, 3 and 4) belonging to the Flavivirus genus within the family Flaviviridae.\
 -Serotype 5???
+The fifth variant DENV-5 has been isolated in October 2013 in Malaysia. This serotype follows the sylvatic cycle unlike the other four serotypes which follow the human cycle.
 -Transmitted by Aedes mosquitoes \
 
 ![](https://www.nature.com/scitable/content/ne0000/ne0000/ne0000/ne0000/22401317/F1_dengue_1_2.jpg)\
