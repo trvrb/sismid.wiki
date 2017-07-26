@@ -13,6 +13,7 @@ Nayantara
 -Four antigenically distinct serotypes (DENV-1, 2, 3 and 4) belonging to the Flavivirus genus within the family Flaviviridae.\
 
 -There was news of a 5th Serotype? The fifth variant DENV-5 was isolated in October 2013 in Malaysia. This serotype follows the sylvatic cycle unlike the other four serotypes which follow the human cycle.
+
 -DENV is transmitted by Aedes mosquitoes, primarily Aedes aegypti. \
 
 ![](https://www.nature.com/scitable/content/ne0000/ne0000/ne0000/ne0000/22401317/F1_dengue_1_2.jpg)\
@@ -26,7 +27,7 @@ To fight the infection, the immune system produces antibodies to neutralize th
 
 A primary infection from each serotype confers homotypic immunity against its type, but not against the others, so one can have multiple infections. In addition, a secondary dengue infection can increase the risk of developing severe disease.
 
-Antibody Dependent enhancement (ADE)\
+**Antibody Dependent enhancement (ADE)\**
 ADE is a phenomenon in which viral replication is increased rather than decreased by immune sera, has been observed for a large number of viruses. The most striking in vivo example of ADE in humans is dengue in which ADE is thought to increase the severity of clinical manifestations of dengue virus infection by increasing virus replication.\
 
 A dengue vaccine is available -CYD-TDV- Dengvaxia® a recombinant live attenuated tetravalent vaccine was licensed in 17 endemic countries, and can only be used where prevalence >=70%.\
