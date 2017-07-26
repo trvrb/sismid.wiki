@@ -30,7 +30,11 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
 ![](http://ars.els-cdn.com/content/image/1-s2.0-S1567134803000042-gr2.gif)
 ![](https://d2ufo47lrtsv5s.cloudfront.net/content/sci/349/6254/1338/F4.large.jpg?width=800&height=600&carousel=1)
 
-* Two hypothesis: ADE or 
+* Two hypothesis: ADE or **geographic/ecologic partition**
+** common ansestry 1000 years ago
+** 300 years ago spill over from primate to human 
+** 100 years ago start establishing urban cycle
+
 highly mutagentic\
 -recombination\
 -migration\
