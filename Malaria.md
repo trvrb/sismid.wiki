@@ -56,6 +56,27 @@ Malaria incidence in African cities driven by El-nino.
 [Indian Ocean Dipole drives malaria resurgence in East African highlands](https://www.nature.com/articles/srep00269)
 ![](https://images.nature.com/w926/nature-assets/srep/2012/120216/srep00269/images/srep00269-f1.jpg)
 
+
+## Immune System regulating pathogen populations
+
+Which parts of the immune system are regulating pathogens populations? 
+-	In the skin:
+Innate immunity kills most of the sporozoites that enters the skin. 
+Dendritic cells will destroy esporozoites that enter the lymphatic system 
+Parasite defense: evasion by motility mechanisms and cell transversal including immune cells using SPECT-1 and SPECT-2 to inactivate the immune system
+-	In the liver: 
+Natural Killer and Natural Killer T cells (NK, NKT), and γδT cells: inhibiting parasite growth mainly exoerythrocytic forms through secretion of interferon type I and IFN-γ 
+*Despite this activation of the immune system in the liver it is not strong enough to not allow the parasite invade the erythrocytes. 
+Parasite defense: sporozoites can go through Kupfer Cells and modulate their cytokine profile, leading to the down-regulation of Th1 cytokines (TNF-α, IL-6, and MCP-1) and the upregulation of Th2 cytokines (IL-10) for ensuring safe passage and prevents the formation of reactive oxygen species. 
+Sporozoites are enclosed in a vacuole avoiding degradation by the endocytic/lysosome system. 
+Merozoites avoid being killed by liver phagocytes by covering themselves in membranes derived from the host known as merosomes
+
+-	In the blood cell:
+Antibodies: by binding to infected erythrocytes and mediating their phagocytosis (opsonization) by circulating macrophages. 
+Complement: lysing extracellular merozoites preventing invasion of RBC.
+T-cells: producing of pro-inflammatory cytokines such as IFN-γ and TNF-α and activating specific B-cell clones that will produce anti-parasite 
+
+
 ## Genetic diversity
 
 ![Plasmodium falciparum genome](http://ars.els-cdn.com/content/image/1-s2.0-S0166685109001170-gr1.jpg)
