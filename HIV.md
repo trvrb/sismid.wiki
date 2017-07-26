@@ -14,7 +14,7 @@ Many factors affect the virulence and life history of transmitted viruses.  Whil
 The effective population size for HIV1 subtypes A and B has been estimated to be fairly small, with current effective population size estimated as ~10^5 for subtype A and ~10^2 for subtype B (Grassley et al. 1998). Generation time is difficult to calculate for these models, as it depends on sexual partner change or needle sharing data. Transmission dynamics and natural selection both contribute to the small effective population size.    
 Demographic models must also account for dynamic interactions such HIV's negative impacts on fertility and these impacts on population size through time (Heuveline 2003).    
 Genetic diversity is also very impacted by the transmission bottleneck (Vracken et al. 2014).  This causes a large loss in genetic diversity in each transmission event.
-![viral lineages](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003505#pcbi-1003505-g002)
+![viral lineages](http://journals.plos.org/ploscompbiol/article/figure?id=10.1371/journal.pcbi.1003505.g002)
 
 ## Outstanding Questions    
 **Clade diversity for vaccines**     
