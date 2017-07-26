@@ -25,13 +25,16 @@ This viral capsid encloses single strand positive sense RNA that is approximatel
 7.4 kb in size. The capsid consists of a densely-packed icosahedral arrangement consisting of 4 polypeptides: VP1, VP2, VP3 and VP4. VP4 is located on the internal side of the capsid. During replication the capsid undergoes a conformational change and releases VP4 that opens a pore in the host endosomal membrane allowing the viral genomic RNA to penetrate into the host cell's cytoplasm.
 (http://viralzone.expasy.org/97?outline=all_by_species)
 
-Viral RNAs then initiate protein translation, polyprotein processing, and RNA replication for the production of new virions. The newly synthesized single viral polyprotein is cleaved by the viral 2Apro and 3Cpro into four structural (VP1, VP2, VP3, VP4) and seven non-structural (2A, 2B, 2C, 3A, 3C, and 3B, 3D) proteins. During cleavage, it produces several viral precursors in addition to mature products, both of which are are actively involved in defense against host innate immunity. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4690884/pdf/viruses-07-02961.pdf)
+
 
 ### Immunology
-EV17 contains specific proteases (3c and 1a) which are the main agonists to Type I IFN generation by the innate immune system. Specifically these proteases are involved in down-regulation of type I IFN, pro-inflammatory
-cytokines and interferon gene stimulations at different stages.
+Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, is a functional receptor for EV71. Viral RNAs then initiate protein translation, polyprotein processing, and RNA replication for the production of new virions. The newly synthesized single viral polyprotein is cleaved by the viral 2Apro and 3Cpro into four structural (VP1, VP2, VP3, VP4) and seven non-structural (2A, 2B, 2C, 3A, 3C, and 3B, 3D) proteins. During cleavage, it produces several viral precursors in addition to mature products, both of which are are actively involved in defense against host innate immunity. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4690884/pdf/viruses-07-02961.pdf)
+
+After penetrating the cell, EV17 contains specific proteases (3c and 2a) which are the main agonists to Type I IFN generation by the innate immune system. Specifically these proteases are involved in down-regulation of type I IFN, pro-inflammatory cytokines and interferon gene stimulations at different stages.
 
 An investigation exploring which IFN subtypes display potent anti-EV71 activities, identified 4 Type 1 IFNs (IFN-α4, IFN-α6, IFN-α14 and IFN-α16) which displayed potent antiviral activity.(https://www.ncbi.nlm.nih.gov/pubmed/21311108). 
+
+As infants and young children are most susceptible to infection, immature immunity is suspected to be associated with increased morbidity and mortality. Studies have found depletion of lymphoctyes, CD4 and CD8 T lymphocytes, and decreased cellular immunity in patients with brain stem encephalitis and pulmonary edema. However, some clinical studies showed that elevated cellular immunity was linked with unfavorable outcomes, including high levels of white blood cell counts with a predominance of lymphocytes in patients with fatal or severe sequelae.
 
 ### Genetic Diversity
 
@@ -55,11 +58,11 @@ Outbreaks have been reported periodically throughout the world. In the past deca
 
 It has been estimated that EV71 infects millions of children and causes thousands of neurological sequelae and >200 deaths in the past decade (http://jvi.asm.org/content/83/13/6477.full)
 
-### Timeseries Incidence
+### Incidence in time
 
-Each EV season in a region is dominated by only a few serotypes. The predominant serotypes cycle with varying periodicity. In the United States, the 15 most commonly occuring EVs account for more than 80% of all US EV isolates.
+Each EV season in a region is dominated by only a few serotypes. The predominant serotypes cycle with varying periodicity. In the United States, the 15 most commonly occurring EVs account for more than 80% of all US EV isolates.
 
-<p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg"><img src="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/bin/pone.0087916.g001.jpg" align="left" height="448"></a></p>
+![](http://jvi.asm.org/content/84/7/3339/F5.large.jpg)
 
 (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909295/) The number of clinical diagnosis cases and the pathogens hospitalized with hand-foot-mouth disease (HFMD) in Zhengzhou, China from 2008 to 2012.
 The 3 most frequent pathogens leading to hospitalized children with HFMD in Zhengzhou from 2008 to 2012 were, in order, other enterovirus (other EV), Human enterovirus 71 (HEV71) and CoxsackievirusA16 (CoxA16).
@@ -71,14 +74,6 @@ In several Asian countries, epidemics of hand, foot, mouth disease (HFMD) usuall
 An EV71 vaccine (inactivated whole virus; C4 genotype) was approved by the China Food and Drug Administration (CFDA) in December of 2015. This vaccine has not progressed through clinical trials outside of China. It provides cross-neutralizing antibody responses against B sub-genotypes of EV71, but not against Coxsackievirus A (CA). (http://www.tandfonline.com/doi/abs/10.1586/14760584.2016.1138862)
 
 Corticosteroids and intravenous immunoglobulin are mandatory treatments for patients with neurological conditions in Taiwan; these treatments have anti-inflammatory properties.
-
-## Immunity
-
-As infants and young children are most susceptible to infection, immature immunity is suspected to be associated with increased morbidity and mortality. Studies have found depletion of lymphoctyes, CD4 and CD8 T lymphocytes, and decreased cellular immunity in patients with brain stem encephalitis and pulmonary edema.
-
-However, some clinical studies showed that elevated cellular immunity was linked with unfavorable outcomes, including high levels of white blood cell counts with a predominance of lymphocytes in patients with fatal or severe sequelae.
-
-Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on leukocytes that has a major role in early stages of inflammation, is a functional receptor for EV71.(3)
 
 ## Unanswered questions
 
