@@ -27,6 +27,12 @@ This viral capsid encloses single strand positive sense RNA that is approximatel
 
 Viral RNAs then initiate protein translation, polyprotein processing, and RNA replication for the production of new virions. The newly synthesized single viral polyprotein is cleaved by the viral 2Apro and 3Cpro into four structural (VP1, VP2, VP3, VP4) and seven non-structural (2A, 2B, 2C, 3A, 3C, and 3B, 3D) proteins. During cleavage, it produces several viral precursors in addition to mature products, both of which are are actively involved in defense against host innate immunity. (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4690884/pdf/viruses-07-02961.pdf)
 
+### Immunology
+EV17 contains specific proteases (3c and 1a) which are the main agonists to Type I IFN generation by the innate immune system. Specifically these proteases are involved in down-regulation of type I IFN, pro-inflammatory
+cytokines and interferon gene stimulations at different stages.
+
+An investigation exploring which IFN subtypes display potent anti-EV71 activities, identified 4 Type 1 IFNs (IFN-α4, IFN-α6, IFN-α14 and IFN-α16) which displayed potent antiviral activity.(https://www.ncbi.nlm.nih.gov/pubmed/21311108). 
+
 ### Genetic Diversity
 
 From a genetic analysis of n=628 global VP1 capsid sequences collected over 4 decades, the common ancestor of EV-71 is believed to have emerged around 1941 (95% CI: 1929 - 1952). EV71 then diverged into three genogroups (A, B, C). A is now extinct. Genogroups B and C have diverse sublineages (B1-B5 ad C1-C5). (http://jvi.asm.org/content/84/7/3339.full.pdf+html)
