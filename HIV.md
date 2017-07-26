@@ -6,6 +6,7 @@ Xiuwen
 
 ## Immune System Regulation 
 HIV infects vital cells in the human immune system such as helper T cells (specifically CD4+ T cells), macrophages, and dendritic cells. 
+
 Target and kill CD4+ cells: 
 The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.
 
@@ -28,7 +29,7 @@ Two general mechanisms generate the observed high level of genetic variability, 
 
 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
-On the population level, 
+From the population perspectives, transmission bottleneck maybe an explanation to the geographic-dependent genetic distribution pattern:
 
 ![](http://ars.els-cdn.com/content/image/1-s2.0-S1471491411002103-gr2.jpg)
  
