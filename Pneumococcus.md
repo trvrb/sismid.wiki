@@ -42,6 +42,9 @@ Issue: Primarily developed for the U.S. and European epidemiological situation, 
 
 Q1: Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
+![](https://www.google.com/search?q=immune+response+for+pneumococcus&newwindow=1&rlz=1C5CHFA_enUS701US701&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjz2dzykafVAhXDwVQKHRxIA1UQ_AUICigB&biw=1281&bih=662#imgrc=PWe8RSFWuXEYBM:)
+
+
 - Antibody response to capsular peptides facilitates phagocytosis and control of bacterial growth 
 - T cell response facilitates the production of antibodies to contain infection
 - Th17 cells recruit neutrophils to the site of infection to phagocytose bacteria.
