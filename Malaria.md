@@ -156,7 +156,7 @@ This pattern of antibody recognition may favor immune evasion of malaria parasit
 
 ### Phylogenetic Tree of Plasmodium Species
 ![](https://preview.ibb.co/nuTiKk/Screen_Shot_2017_07_26_at_8_43_09_AM.png)
-
+![](https://preview.ibb.co/eMwCek/Screen_Shot_2017_07_26_at_8_47_01_AM.png)
 
 ### References
 [1] Ferreira, Marcelo U., Martine Zilversmit, and Gerhard Wunderlich. "Origins and evolution of antigenic diversity in malaria parasites." Current molecular medicine 7.6 (2007): 588-602.
