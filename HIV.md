@@ -48,7 +48,7 @@ Two general mechanisms generate the observed high level of genetic variability, 
 2. Retroviral recombination -- the HIV reverse transcriptase can utilize both copies of the co-packaged viral genome. This process can lead to the shuffling of mutations between viral genomes (Smyth et al, 2012). 
 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
-From the population perspectives, transmission bottleneck maybe an explanation to the geographic-dependent genetic distribution pattern:
+From the population perspectives, transmission bottleneck maybe an explanation to the geographic-dependent genetic distribution pattern.
 
 
  
