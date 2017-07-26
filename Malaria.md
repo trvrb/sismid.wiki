@@ -107,7 +107,7 @@ www.uniprot.org
 
 ## Genetic diversity
 
- ![](http://journals.plos.org/plospathogens/article/figure/image?size=original&download=&id=info:doi/10.1371/journal.ppat.1001283.g001)
+ ![](https://images.nature.com/w926/nature-assets/ncomms/2015/151012/ncomms9368/images/ncomms9368-f1.jpg)
 
 ![Plasmodium falciparum genome](http://ars.els-cdn.com/content/image/1-s2.0-S0166685109001170-gr1.jpg)
 
