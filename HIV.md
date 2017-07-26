@@ -16,6 +16,9 @@ Factors such as [inflammation in the genital tract](https://www.ncbi.nlm.nih.gov
 
 
 ## Genetic Diversity   
+
+HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
+
 Two types of HIV:
 * HIV-1: responsible to the worldwide AIDS epidemic, and the immunologically distinct HIV-2
 * HIV-2: much less common and less virulent 
@@ -58,10 +61,6 @@ _from Wikipedia_
 HIV is a member of the genus Lentivirus,[8] part of the family Retroviridae.[9]
 
 HIV is different in structure from other retroviruses. It is roughly spherical[14] with a diameter of about 120 nm, around 60 times smaller than a red blood cell.[15] It is composed of two copies of positive single-stranded RNA that codes for the virus's nine genes enclosed by a conical capsid composed of 2,000 copies of the viral protein p24.[16] The single-stranded RNA is tightly bound to nucleocapsid proteins, p7, and enzymes needed for the development of the virion such as reverse transcriptase, proteases, ribonuclease and integrase. A matrix composed of the viral protein p17 surrounds the capsid ensuring the integrity of the virion particle.[16]
-
-
-### Genetic variability
-HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
 
 
 ### Interactions with Immune System    
