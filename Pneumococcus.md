@@ -6,9 +6,9 @@ Xueting
 Clement
 
 # Notes
-Part I: 
+**Part I: **
 
-Introduction:
+**Introduction**
 ![structure](http://bedford.io/projects/sismid/lineup/pneumo/pneumo.jpg)
 
 Basic:
@@ -18,14 +18,14 @@ It is the classic example of a highly invasive, Gram-positive, extracellular bac
 
 It is part of the normal upper respiratory tract flora. As with many natural flora it can become pathogenic under the right conditions, typically when the immune system of the host is suppressed. Invasins, such as pneumolysin, an anti-phagocytic capsule, various adhesins, and immunogenic cell wall components are all major virulence factors.
 
-Genetics:
+**Genetics**
 The genome of S. pneumoniae is a closed, circular DNA structure that contains between 2.0 and 2.1 million base pairs depending on the strain. It has a core set of 1553 genes, plus 154 genes in its virulome, which contribute to virulence and 176 genes that maintain a noninvasive phenotype. Genetic information can vary up to 10% between strains.
 
-Epidemiology:
+**Epidemiology**
 
 ![](http://perspectivesinmedicine.cshlp.org/content/3/7/a010215/F1.large.jpg)
 
-Vaccines: 
+**Vaccines**
 
 - Prevnar (PCV7): 4, 6B, 9V, 14, 18C, 19F and 23F
 - Synflorix (PCV10):1, 4, 5, 6B, 7F, 9V, 14, 18C, 19F and 23F
@@ -36,9 +36,7 @@ Vaccines:
 primarily developed for the U.S. and European epidemiological situation, and therefore it has only a limited coverage of serotypes causing serious pneumococcal infections in most developing countries
 
 
-Part II: 
-
-Which parts of the immune system are regulating pathogens populations? How many strains are there?
+Q1: Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
 - Antibody response to capsular peptides facilitates phagocytosis and control of bacterial growth 
 - T cell response facilitates the production of antibodies to contain infection
@@ -46,7 +44,9 @@ Which parts of the immune system are regulating pathogens populations? How many 
 - This is a non-sterilizing response
 - There are 90+ strains/serotypes of pneumococcus
 
-What explains patterns of genetic diversity?
+Part II: 
+
+Q2: What explains patterns of genetic diversity?
 
 - Serotypes have variable B cell epitopes (though not T cell epitopes) due to selection from antibodies
 - Serotypes also have variable capsule sizes due to selection from neutrophils (thicker capsules are harder to phagocytose)
@@ -57,7 +57,7 @@ What explains patterns of genetic diversity?
 
 Part III:
 
-What explains population dynamics?
+Q3: What explains population dynamics?
 - Since 2002, PCV7 serotypes decreased significantly after the usage of conjugate vaccine PCV7 covering serotypes 4, 6B, 9V, 14, 18C, 19F, and 23F  
 - In 2010, following implementation of pneumococcal conjugate vaccine PCV13 (source CDC), changes in disease-causing serotypes included a significant reduction in PCV13 serotypes 1, 6A, 7F and 19A, followed by a substantial increase in non-vaccine serotypes 8, 12F, 15A, 15B/C, 22F, 23B and 24F observed in 2013/14 in children under 5 years of age when compared with 2012/13.
 - Pneumococcus are resistant to one or more antibiotics in 30% of cases (CDC)
@@ -66,6 +66,6 @@ What explains population dynamics?
 
 Part IV:
 
-What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+Q4: What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
 
