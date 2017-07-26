@@ -37,6 +37,7 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
   * there is cross immunity, maybe eventually high fitness serotype will take over(however timescale when compared to 70 years, effect of population structure?)
 
 
+  * ADE multistrain model bias towards coexistence?
   * to test if ADE plays a role, use Taken's theorem/nick reich et. al.
 * phylogenetic pattern within serotype(likely due to genetic drift)
   * struct of human population
