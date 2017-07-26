@@ -28,7 +28,9 @@ Two types of HIV:
 * HIV-2: much less common and less virulent 
 
 Both HIV-1 and HIV-2 are believed to have originated in non-human primates in West-central Africa, and are believed to have transferred to humans (a process known as zoonosis) in the early 20th century.
+
 HIV-1 appears to have originated in southern Cameroon through the evolution of SIV(cpz), a SIV that infects wild chimpanzees. The closest relative of HIV-2 is SIV, a virus of the sooty mangabey in West Africa. New World monkeys such as the owl monkey are resistant to HIV-1 infection, possibly because of a genomic fusion of two viral resistance genes. 
+
 HIV-1 is thought to have jumped the species barrier on at least three separate occasions, giving rise to the three groups of the virus, M, N, and O (Sharp et al, 2001)
 
 ![](http://www.nature.com/nrmicro/journal/v5/n2/images/nrmicro1594-f1.jpg)
