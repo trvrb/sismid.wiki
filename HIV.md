@@ -22,12 +22,7 @@ The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycopro
 Factors such as [inflammation in the genital tract](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3244362/) at the time of infection, CCR5delta32 genetic status, age, and other host factors also play a role in determining the set point viral load of an individual. This is the more stable viral load present in early chronic infection and is an important marker of disease virulence. Individuals with high set point viral load will also have faster disease progression and a higher risk of transmission.
 
 ![](http://www.pipelinedrugs.com/biotechnology_encyclopedia/500px-Hiv-timecourse.png)
-
-
-## Genetic Diversity   
-
-HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
-
+## Strains:
 Two types of HIV:
 * HIV-1: responsible to the worldwide AIDS epidemic (immunologically distinct from HIV-2)
 * HIV-2: much less common and less virulent 
@@ -35,12 +30,14 @@ Two types of HIV:
 ![](http://www.nature.com/nrmicro/journal/v5/n2/images/nrmicro1594-f1.jpg)
 Phylogenetic tree of HIV (Ariën et al, 2007)
 
+## Genetic Diversity   
+
+HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
+
 Two general mechanisms generate the observed high level of genetic variability, thus lead to accumulation of genetic diversity.  
 
 1. Mutations by the error prone viral reverse transcriptase and through the actions of host cellular factors, such as the APOBEC family of nucleic acid editing enzymes. 
 2. Retroviral recombination-- The HIV reverse transcriptase can utilize both copies of the co-packaged viral genome. This process can lead to the shuffling of mutations between viral genomes (Smyth et al, 2012). 
-
-
 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
 From the population perspectives, transmission bottleneck maybe an explanation to the geographic-dependent genetic distribution pattern:
