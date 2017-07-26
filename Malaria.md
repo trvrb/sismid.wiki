@@ -165,6 +165,8 @@ This pattern of antibody recognition may favor immune evasion of malaria parasit
 
 
 ### Models proposed in the literature
+There were 243 million malaria cases reported, and nearly a million deaths - primarily of children under 5 years. With no effective vaccine in sight and many of the older antimalarial drugs losing effectiveness due to the parasite evolving drug resistance, prevention (using bed nets) is still the only advisory given to afflicted persons. Malaria has also gained prominence in recent times since climate change or global warming is predicted to have unexpected effects on its incidence. Both increase and fluctuation in temperature affects the vector and parasite life cycle. This can cause reduced prevalence of the disease in some areas, while it may increase in others. Thus climate change can affect malaria prevalence pattern by moving away from lower latitudes to regions where populations have not developed immunity to the disease.
+
 ![](http://media.springernature.com/full/springer-static/image/art%3A10.1186%2F1475-2875-10-202/MediaObjects/12936_2010_Article_1790_Fig2_HTML.jpg)
 
 #### Ross Model (1911)
