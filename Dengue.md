@@ -34,6 +34,8 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
   * common ansestry 1000 years ago
   * 300 years ago spill over from primate to human 
   * 100 years ago start establishing urban cycle(increase in pop size and density)
+
+  * to test if ADE plays a role, use Taken's theorem/nick reigh et. al.
 * phylogenetic pattern within serotype(likely due to genetic drift)
   * struct of human population
   * lack of mobility of mosquito population
