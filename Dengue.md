@@ -8,7 +8,7 @@ Nayantara
 ## Introduction
 
 -The Dengue virus (DENVs) are single stranded, positive sense RNA viruses. 
-![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# 
+![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)
 
 **Serotypes**
 * Four antigenically distinct serotypes (DENV-1, 2, 3 and 4) belonging to the Flavivirus genus within the family Flaviviridae.
