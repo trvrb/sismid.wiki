@@ -182,9 +182,11 @@ Anderson and May considered the ~21 days latency period of the parasite in human
 More complex models try to capture additional factors that are relevant to model the dynamics of a malaria epidemic in heterogenous populations.
 For example, some additional factors that need to be included are: (i) Age and immunity, (ii) Host-Pathogen variability and resistant Strains, (iii) Environmental factors, (iv) Social and economic factors, and (v) Migration and visitation.
 
-### Vectors
+### Vector
 
 There are approximately 3,500 species of mosquitoes grouped into 41 genera. Human malaria is transmitted only by females of the genus Anopheles. Of the approximately 430 Anopheles species, only 30-40 transmit malaria (i.e., are "vectors") in nature.
+
+Malaria is transmitted among humans by female mosquitoes of the genus Anopheles. Female mosquitoes take blood meals to carry out egg production, and such blood meals are the link between the human and the mosquito hosts in the parasite life cycle. The successful development of the malaria parasite in the mosquito (from the "gametocyte" stage to the "sporozoite" stage) depends on several factors. The most important is ambient temperature and humidity (higher temperatures accelerate the parasite growth in the mosquito) and whether the Anopheles survives long enough to allow the parasite to complete its cycle in the mosquito host ("sporogonic" or "extrinsic" cycle, duration 10 to 18 days). Differently from the human host, the mosquito host does not suffer noticeably from the presence of the parasites.
 
 ![](https://www.cdc.gov/malaria/images/graphs/map_950pxwide.gif)
 
