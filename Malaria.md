@@ -154,6 +154,8 @@ leading to antibody affinity maturation may fail to be triggered.
 5. Research indicates that repetitive domains of MSP-1 and MSP-2 induce IgG3-polarized antibody responses. 
 This pattern of antibody recognition may favor immune evasion of malaria parasites, since IgG3 antibodies are typically short-lived (half-life, 8 days) and wane in the absence of frequent boosting.
 
+### Phylogenetic Tree of Plasmodium Species
+![](https://preview.ibb.co/nuTiKk/Screen_Shot_2017_07_26_at_8_43_09_AM.png)
 
 
 ### References
