@@ -68,12 +68,8 @@ Covering global diversity of circulating clades is difficult-- may only cover so
 Clades are geographically isolated, with the most diversity in Central and West Africa: more diversity and recombinant viruses. Southern Africa has mainly Clade C, the developed world Clade B.    
 
 
-## HIV Information 
-_from Wikipedia_      
-### Background     
-HIV is a member of the genus Lentivirus,[8] part of the family Retroviridae.[9]
 
-HIV is different in structure from other retroviruses. It is roughly spherical[14] with a diameter of about 120 nm, around 60 times smaller than a red blood cell.[15] It is composed of two copies of positive single-stranded RNA that codes for the virus's nine genes enclosed by a conical capsid composed of 2,000 copies of the viral protein p24.[16] The single-stranded RNA is tightly bound to nucleocapsid proteins, p7, and enzymes needed for the development of the virion such as reverse transcriptase, proteases, ribonuclease and integrase. A matrix composed of the viral protein p17 surrounds the capsid ensuring the integrity of the virion particle.[16]
+
 
 
 ### Interactions with Immune System    
