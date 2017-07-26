@@ -201,7 +201,7 @@ http://rsif.royalsocietypublishing.org/content/12/113/20150848
 How does immunity to malaria develop over time? "It is still unclear whether such broad-spectrum, clinical and partial parasitological immunity is conferred by numerous, highly specific immune responses, by a smaller number of extensively crossreactive immune responses or by the eventual development of immune responses targeting highly conserved proteins."
 
 * Related question: Why does natural immunity to malaria appear to wane quickly without consistent exposure to the parasite? (e.g. upon emigration from a malaria endemic area)
-* Potentially investigate with modeling study - in each of the hypotheses above, immunity is developed through a different aspect of the disease dynamics; which mechanism most closely replicates data in terms of age at which clinical immunity develops, prevalence of clinical immunity, etc.
+* Potentially investigate with modeling study - which mechanism most closely replicates data in terms of age at which clinical immunity develops, prevalence of clinical immunity, etc.
 * Collect longitudinal blood samples in endemic areas and investigate changing immune response over time
 * Implications for vaccine development
 
