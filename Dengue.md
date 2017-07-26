@@ -51,7 +51,8 @@ A dengue vaccine is available -CYD-TDV- Dengvaxia® a recombinant live attenuate
 
 ## What explains population dynamics?
 ![](http://rsif.royalsocietypublishing.org/content/royinterface/10/86/20130414/F1.large.jpg)
-
+![](http://rspb.royalsocietypublishing.org/content/royprsb/276/1667/2541/F1.large.jpg)
+![](http://rspb.royalsocietypublishing.org/content/royprsb/276/1667/2541/F5.large.jpg)
 ## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 1. Can we predict accurately DENV outbreaks by serotype?
 2. Can Zika act antigenically as a DENV serotype?
