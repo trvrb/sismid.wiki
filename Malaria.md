@@ -184,6 +184,10 @@ http://rsif.royalsocietypublishing.org/content/12/113/20150848
 
 ## Open questions
 
-Why does immunity to malaria appear to wane quickly? 1) Natural immunity to malaria appears to fade without consistent exposure to the parasite (e.g. upon emigration from a malaria endemic area) 2) Vaccine-induced immunity wanes within a few years, even with boosters
+How does immunity to malaria develop over time? "It is still unclear whether such broad-spectrum, clinical and partial parasitological immunity is conferred by numerous, highly specific immune responses, by a smaller number of extensively crossreactive immune responses or by the eventual development of immune responses targeting highly conserved proteins."
 
-- Not mechanistic, but wonder if modeling can give some insights into waning immunity, possible mechanisms and behavior
+* Possibly related question: Why does natural immunity to malaria appear to wane quickly without consistent exposure to the parasite? (e.g. upon emigration from a malaria endemic area)
+* At the population-level, might explore by comparing age of development of clinical immunity in areas of moderate v. high endemicity (can use modeling to develop hypotheses of what patterns might look like)
+* To investigate more specifically, collect longitudinal blood samples in endemic areas and look at immune responses that are occurring
+
+Riley, Eleanor M., and V. Ann Stewart. "Immune mechanisms in malaria: new insights in vaccine development." Nature medicine 19.2 (2013): 168-178.
