@@ -10,6 +10,8 @@ HIV infects vital cells in the human immune system such as helper T cells (speci
 Target and kill CD4+ cells: 
 The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.
 
+Factors such as [inflammation in the genital tract](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3244362/)at the time of infection may lead to faster disease progression, CCR5delta32 genetic status, age, and other host factors also play a role in determining the set point viral load of an individual. This is the more stable viral load present in early chronic infection and is an important marker of disease virulence. Individuals with high set point viral load will also have faster disease progression and a higher risk of transmission.
+
 ![](http://www.pipelinedrugs.com/biotechnology_encyclopedia/500px-Hiv-timecourse.png)
 
 
@@ -42,7 +44,8 @@ The effective population size for HIV1 subtypes A and B has been estimated to be
 Demographic models must also account for dynamic interactions such HIV's negative impacts on fertility and these impacts on population size through time (Heuveline 2003).    
 Genetic diversity is also very impacted by the transmission bottleneck (Vracken et al. 2014).  This causes a large loss in genetic diversity in each transmission event.
 [image](http://journals.plos.org/ploscompbiol/article/figure?id=10.1371/journal.pcbi.1003505.g002)
-![image](http://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003505.g002&type=large)
+![image](http://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003505.g002&type=large)   
+   
 ## Outstanding Questions    
 **Clade diversity for vaccines**     
 Covering global diversity of circulating clades is difficult-- may only cover some clades which would not be effective globally    
