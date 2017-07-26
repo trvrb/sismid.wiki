@@ -183,6 +183,9 @@ More complex models try to capture additional factors that are relevant to model
 For example, some additional factors that need to be included are: (i) Age and immunity, (ii) Host-Pathogen variability and resistant Strains, (iii) Environmental factors, (iv) Social and economic factors, and (v) Migration and visitation.
 
 ### Vectors
+
+There are approximately 3,500 species of mosquitoes grouped into 41 genera. Human malaria is transmitted only by females of the genus Anopheles. Of the approximately 430 Anopheles species, only 30-40 transmit malaria (i.e., are "vectors") in nature.
+
 ![](https://www.cdc.gov/malaria/images/graphs/map_950pxwide.gif)
 
 
