@@ -59,9 +59,14 @@ There are 4 dengue serotypes, and their interactions will highly influence the p
 * The relationship between serotype diversity and prevalence is complicated. They are negatively correlated at lag 0 but positively correlated at lag -1 and +1. More serotypes cause more infection, but then one will dominate others so the the circulating serotype will decrease.
 ![](http://www.pnas.org/content/103/38/14234/F1.large.jpg)
 * The extinction of the 1980–1992 clade and the rise of the 1990–2002 clade exactly coincides with a decline in prevalence of DENV-1 and an increase in prevalence of DENV-4. They further conducted simulation, and results suggest that cross-protection may cause out-phase of some serotypes. 
+
 ## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 1. Can we predict accurately DENV outbreaks by serotype?
-2. Can Zika act antigenically as a DENV serotype?
-3. How vaccination can shape the evolution of DENV?
-4. How does presence of JE/YF vaccination influence DENV dynamics
-5. How does serotype replacement influence dynamics
+-Epi surveillance system: Description of cases and serotypes circulation (historical): Time series 
+-Sentinel surveillance: Circulation of virus dengue and other flavivirus
+-Field studies: Collect information about transmission, incidence rates, serotypes and possible genotypes. 
+
+2. How vaccination can shape the evolution of DENV?
+- History of serotypes and genotypes that have been circulating in the area
+- Active monitoring system of virus circulating once the vaccine is introduced. 
+- JE/YF vaccination /transmission influence DENV dynamics
