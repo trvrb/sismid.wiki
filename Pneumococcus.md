@@ -58,7 +58,9 @@ Q2: What explains patterns of genetic diversity?
 - Horizontal Gene Transfer between different strains
 - The presence of accessory genes, movable transposable elements for adaptations
 - Acquisition of drug resistance genes
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3648787/figure/F1/
+
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3648787/figure/F1/
+
 **Part III**
 
 Q3: What explains population dynamics?
