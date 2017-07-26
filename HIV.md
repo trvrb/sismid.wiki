@@ -30,6 +30,8 @@ Two types of HIV:
 ![](http://www.nature.com/nrmicro/journal/v5/n2/images/nrmicro1594-f1.jpg)
 Phylogenetic tree of HIV (Ariën et al, 2007)
 
+![](http://ars.els-cdn.com/content/image/1-s2.0-S1471491411002103-gr2.jpg)
+
 ## Genetic Diversity   
 
 HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
