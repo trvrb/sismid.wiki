@@ -89,7 +89,7 @@ How many strains are there?
 New World (SL and 7G8) 
 Asia (Indo3)  
 Africa (3D7, GB4, LE5 and NF54) 
-
+![](http://ibb.co/f3YdkQ)
 http://www.uniprot.org/taxonomy/5833
 
 
