@@ -33,7 +33,7 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
 * Two hypothesis: ADE or **geographic/ecologic partition**
 * * common ansestry 1000 years ago
 * * 300 years ago spill over from primate to human 
-* * 100 years ago start establishing urban cycle
+* * 100 years ago start establishing urban cycle(increase in pop size and density)
 
 highly mutagentic\
 -recombination\
