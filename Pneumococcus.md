@@ -10,8 +10,9 @@ Part I:
 
 Introduction:
 ![structure](http://bedford.io/projects/sismid/lineup/pneumo/pneumo.jpg)
+
 Basic:
-The pneumococcus, member of genus streptococcus, was first isolated simultaneously and independently by the U.S. Army physician George Sternberg and the French chemist Louis Pasteur. 
+The pneumococcus, member of genus streptococcus, was first isolated in 1886 simultaneously and independently by the U.S. Army physician George Sternberg and the French chemist Louis Pasteur. 
 
 It is the classic example of a highly invasive, Gram-positive, extracellular bacterial pathogen. It is a major cause of morbidity and mortality globally causing more deaths than any other infectious disease. At highest risk are the smallest children and the elderly with ∼1 million children below 5 years of age dying yearly.
 
@@ -29,7 +30,8 @@ Vaccines:
 - Prevnar (PCV7): 4, 6B, 9V, 14, 18C, 19F and 23F
 - Synflorix (PCV10):1, 4, 5, 6B, 7F, 9V, 14, 18C, 19F and 23F
 - Prevnar 13 (PCV13):1, 3, 4, 5, 6A, 6B, 7F, 9V, 14, 18C, 19A, 19F and 23F
-![Vaccine efficacy](https://en.wikipedia.org/wiki/Pneumococcal_conjugate_vaccine#/media/File:US_incidence_of_invasive_streptococcal_disease_before_and_after_vaccine_introduction.jpg)
+
+![Vaccine Efficacy](https://upload.wikimedia.org/wikipedia/commons/e/e4/US_incidence_of_invasive_streptococcal_disease_before_and_after_vaccine_introduction.jpg)
 
 primarily developed for the U.S. and European epidemiological situation, and therefore it has only a limited coverage of serotypes causing serious pneumococcal infections in most developing countries
 
