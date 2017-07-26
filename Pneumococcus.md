@@ -42,7 +42,7 @@ Issue: Primarily developed for the U.S. and European epidemiological situation, 
 
 Q1: Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
-
+https://www.acsu.buffalo.edu/~andersh/research/STRPN.asp
 
 - Antibody response to capsular peptides facilitates phagocytosis and control of bacterial growth 
 - T cell response facilitates the production of antibodies to contain infection
