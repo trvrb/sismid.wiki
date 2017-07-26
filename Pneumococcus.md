@@ -46,14 +46,15 @@ What explains patterns of genetic diversity?
 - Serotypes have variable B cell epitopes (though not T cell epitopes) due to selection from antibodies
 - Serotypes also have variable capsule sizes due to selection from neutrophils (thicker capsules are harder to phagocytose)
 - Insertion, deletion, and inversion as a result of genome recombination
-- Horizontal Gene Transfer among different strains
-- The presence of accessory genes for adaptations
+- Horizontal Gene Transfer between different strains
+- The presence of accessory genes, movable transposable elements for adaptations
+- Acquisition of drug resistance genes
 
 
 What explains population dynamics?
 - Since 2002, PCV7 serotypes decreased significantly after the usage of conjugate vaccine PCV7 covering serotypes 4, 6B, 9V, 14, 18C, 19F, and 23F  
 - In 2010, following implementation of pneumococcal conjugate vaccine PCV13 (source CDC), changes in disease-causing serotypes included a significant reduction in PCV13 serotypes 1, 6A, 7F and 19A, followed by a substantial increase in non-vaccine serotypes 8, 12F, 15A, 15B/C, 22F, 23B and 24F observed in 2013/14 in children under 5 years of age when compared with 2012/13.
-
+- Pneumococcus are resistant to one or more antibiotics in 30% of cases (CDC)
 - Influenza infection facilitates pneumococcal colonization of the lungs, making pneumonia common during flu season.
 - Neutrophils recruited in response to Haemophilus influenzae in the nasopharynx adversely impact pneumococcal colonization (apparent competition).
 
