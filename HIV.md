@@ -42,7 +42,7 @@ The effective population size for HIV1 subtypes A and B has been estimated to be
 Demographic models must also account for dynamic interactions such HIV's negative impacts on fertility and these impacts on population size through time (Heuveline 2003).    
 Genetic diversity is also very impacted by the transmission bottleneck (Vracken et al. 2014).  This causes a large loss in genetic diversity in each transmission event.
 [image](http://journals.plos.org/ploscompbiol/article/figure?id=10.1371/journal.pcbi.1003505.g002)
-
+![image](http://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003505.g002&type=large)
 ## Outstanding Questions    
 **Clade diversity for vaccines**     
 Covering global diversity of circulating clades is difficult-- may only cover some clades which would not be effective globally    
