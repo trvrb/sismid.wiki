@@ -6,26 +6,26 @@ Xueting
 Clement
 
 # Notes
-**Part I: **
 
-**Introduction**
+**Part I**
+
+_**Introduction**_
 ![structure](http://bedford.io/projects/sismid/lineup/pneumo/pneumo.jpg)
 
-Basic:
 The pneumococcus, member of genus streptococcus, was first isolated in 1886 simultaneously and independently by the U.S. Army physician George Sternberg and the French chemist Louis Pasteur. 
 
 It is the classic example of a highly invasive, Gram-positive, extracellular bacterial pathogen. It is a major cause of morbidity and mortality globally causing more deaths than any other infectious disease. At highest risk are the smallest children and the elderly with ∼1 million children below 5 years of age dying yearly.
 
 It is part of the normal upper respiratory tract flora. As with many natural flora it can become pathogenic under the right conditions, typically when the immune system of the host is suppressed. Invasins, such as pneumolysin, an anti-phagocytic capsule, various adhesins, and immunogenic cell wall components are all major virulence factors.
 
-**Genetics**
+_**Genetics**_
 The genome of S. pneumoniae is a closed, circular DNA structure that contains between 2.0 and 2.1 million base pairs depending on the strain. It has a core set of 1553 genes, plus 154 genes in its virulome, which contribute to virulence and 176 genes that maintain a noninvasive phenotype. Genetic information can vary up to 10% between strains.
 
-**Epidemiology**
+_**Epidemiology**_
 
 ![](http://perspectivesinmedicine.cshlp.org/content/3/7/a010215/F1.large.jpg)
 
-**Vaccines**
+_**Vaccines**_
 
 - Prevnar (PCV7): 4, 6B, 9V, 14, 18C, 19F and 23F
 - Synflorix (PCV10):1, 4, 5, 6B, 7F, 9V, 14, 18C, 19F and 23F
@@ -33,8 +33,7 @@ The genome of S. pneumoniae is a closed, circular DNA structure that contains be
 
 ![Vaccine Efficacy](https://upload.wikimedia.org/wikipedia/commons/e/e4/US_incidence_of_invasive_streptococcal_disease_before_and_after_vaccine_introduction.jpg)
 
-primarily developed for the U.S. and European epidemiological situation, and therefore it has only a limited coverage of serotypes causing serious pneumococcal infections in most developing countries
-
+primarily developed for the U.S. and European epidemiological situation, and therefore it has only a limited coverage of serotypes causing serious pneumococcal infections in most developing countries.
 
 Q1: Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
@@ -44,7 +43,7 @@ Q1: Which parts of the immune system are regulating pathogens populations? How m
 - This is a non-sterilizing response
 - There are 90+ strains/serotypes of pneumococcus
 
-Part II: 
+**Part II**
 
 Q2: What explains patterns of genetic diversity?
 
@@ -55,7 +54,7 @@ Q2: What explains patterns of genetic diversity?
 - The presence of accessory genes, movable transposable elements for adaptations
 - Acquisition of drug resistance genes
 
-Part III:
+**Part III**
 
 Q3: What explains population dynamics?
 - Since 2002, PCV7 serotypes decreased significantly after the usage of conjugate vaccine PCV7 covering serotypes 4, 6B, 9V, 14, 18C, 19F, and 23F  
@@ -64,7 +63,7 @@ Q3: What explains population dynamics?
 - Influenza infection facilitates pneumococcal colonization of the lungs, making pneumonia common during flu season.
 - Neutrophils recruited in response to Haemophilus influenzae in the nasopharynx adversely impact pneumococcal colonization (apparent competition).
 
-Part IV:
+**Part IV**
 
 Q4: What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
