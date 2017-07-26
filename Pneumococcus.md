@@ -75,7 +75,8 @@ Q3: What explains population dynamics?
 
 Q4: What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
-- Is there a trade-off between transmissibility and persistence/colonization?
+
+In both Bordetella and pneumococcal transmission models, mice are not always infectious even if they are colonized. Additionally, theoretical work (Osnas et al. Am Nat 2015) predicts that more transmissible strains may expand the wave-front of an epidemic, but eventually be displaced by better colonizers. **Is there a trade-off between transmissibility and persistence/colonization?**
 - We would sample children in daycare settings, who are likely to be colonized and infect each other. We would use nasopharyngeal swabs to isolate bacterial strains, serotype them, determine how serotype prevalences change over time, and estimate the duration of carriage by serotype. Serotypes with faster increases in prevalence or estimated R0s would be determined to be more transmissible.
 - Using the infant mouse model of pneumococcal transmission employed by Jeff Weiser's lab, we would determine how well each isolate sheds from the nares of infected mice in an experimental setting.
 - We would also assay each strain to quantify resistance to phagocytosis, speed of biofilm formation during initial colonization, and the duration of carriage in this experimental model.
