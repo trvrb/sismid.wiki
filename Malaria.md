@@ -84,11 +84,14 @@ Parasite defense:  Invading RBC because they do not express MHC class I thus esc
  P. falciparum expresses a variant antigen on the surface of infected erythrocytes (PfEMP1) which expresses different adherence proteins such as (ICAM1), vascular cell-adhesion molecule 1 (VCAM1), CD31, CD36, thrombospondin, endothelial-cell selectin (E-selectin), chondroitin sulphate A (CSA) and hyaluronic. These proteins help the parasite to escape clearance from the spleen by sequestering infected RBC and concentrating parasites in different organs.
 
 How many strains are there? 
+
 ~172
 New World (SL and 7G8) 
 Asia (Indo3)  
 Africa (3D7, GB4, LE5 and NF54) 
-  
+
+http://www.uniprot.org/taxonomy/5833
+
 
 References
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066453/
