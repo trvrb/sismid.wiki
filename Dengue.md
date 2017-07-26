@@ -66,9 +66,10 @@ There are 4 dengue serotypes, and their interactions will highly influence the p
 
 ## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 1. Can we predict accurately DENV outbreaks by serotype?
-* Epi surveillance system: Description of cases and serotypes circulation (historical): Time series 
+* Epi surveillance system: Description of cases and serotypes circulation (historical): Time series: Serotype-specific immunity.
 * Sentinel surveillance: Circulation of virus dengue and other flavivirus
 * Field studies: Collect information about transmission, incidence rates, serotypes and possible genotypes. 
+* Seasonality and cross-protection.
 
 2. How vaccination can shape the evolution of DENV?
 * History of serotypes and genotypes that have been circulating in the area
