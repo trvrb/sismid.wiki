@@ -14,7 +14,7 @@ _**Introduction**_
 
 The pneumococcus, member of genus streptococcus, was first isolated in 1886 simultaneously and independently by the U.S. Army physician George Sternberg and the French chemist Louis Pasteur. 
 
-It is the classic example of a highly invasive, Gram-positive, extracellular bacterial pathogen. It is a major cause of morbidity and mortality globally causing more deaths than any other infectious disease. At highest risk are the smallest children and the elderly with ∼1 million children below 5 years of age dying yearly.
+It is the classic example of a highly invasive, Gram-positive, extracellular bacterial pathogen. 
 
 It is part of the normal upper respiratory tract flora. As with many natural flora it can become pathogenic under the right conditions, typically when the immune system of the host is suppressed. Invasins, such as pneumolysin, an anti-phagocytic capsule, various adhesins, and immunogenic cell wall components are all major virulence factors.
 
@@ -22,9 +22,13 @@ _**Genetics**_
 
 The genome of pneumococcus is a closed, circular DNA structure that contains between 2.0 and 2.1 million base pairs depending on the strain. It has a core set of 1553 genes, plus 154 genes in its virulome, which contribute to virulence and 176 genes that maintain a noninvasive phenotype. Genetic information can vary up to 10% between strains.
 
-_**Epidemiology**_
+_**Progression of pneumococcal disease**_
 
 ![](http://perspectivesinmedicine.cshlp.org/content/3/7/a010215/F1.large.jpg)
+
+_**Epidemiology**_
+
+It is a major cause of morbidity and mortality globally causing more deaths than any other infectious disease. At highest risk are the smallest children and the elderly with ∼1 million children below 5 years of age dying yearly.
 
 _**Vaccines**_
 
