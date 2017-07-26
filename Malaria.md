@@ -80,6 +80,23 @@ Merozoites avoid being killed by liver phagocytes by covering themselves in memb
 Antibodies: by binding to infected erythrocytes and mediating their phagocytosis (opsonization) by circulating macrophages. 
 Complement: lysing extracellular merozoites preventing invasion of RBC.
 T-cells: producing of pro-inflammatory cytokines such as IFN-γ and TNF-α and activating specific B-cell clones that will produce anti-parasite 
+Parasite defense:  Invading RBC because they do not express MHC class I thus escaping from recognition by CD8+ T cells.
+ P. falciparum expresses a variant antigen on the surface of infected erythrocytes (PfEMP1) which expresses different adherence proteins such as (ICAM1), vascular cell-adhesion molecule 1 (VCAM1), CD31, CD36, thrombospondin, endothelial-cell selectin (E-selectin), chondroitin sulphate A (CSA) and hyaluronic. These proteins help the parasite to escape clearance from the spleen by sequestering infected RBC and concentrating parasites in different organs.
+
+How many strains are there? 
+~172
+New World (SL and 7G8) 
+Asia (Indo3)  
+Africa (3D7, GB4, LE5 and NF54) 
+  
+
+References
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066453/
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3396512/
+https://www.researchgate.net/profile/Georges_Grau/publication/7623371_Immunological_processes_in_malaria_pathogenesis/links/0912f50a4169c18984000000.pdf
+www.uniprot.org
+
+
 
 
 ## Genetic diversity
