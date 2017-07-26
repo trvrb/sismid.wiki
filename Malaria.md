@@ -114,3 +114,16 @@ For example, some additional factors that need to be included are: (i) Age and i
 
 
 http://rsif.royalsocietypublishing.org/content/12/113/20150848
+
+## Open questions
+* Waning immunity in malaria
+
+** In areas of intense transmission, children become resistant to the most severe forms of malaria by the age of five or so, however, they remain susceptible to uncomplicated episodes of febrile malaria until late childhood or early adolescence when they transition to a malaria resistant state and rarely suffer from clinical malaria
+** Even though resistance to disease is eventually acquired with cumulative malaria exposure, resistance to liver infection is rarely if ever achieved such that adults living in endemic areas frequently have asymptomatic infections
+
+- Not mechanistic, but wonder if modeling can give some insights into waning immunity, possible mechanisms and behavior
+
+Crompton, Peter D., et al. "Malaria immunity in man and mosquito: insights into unsolved mysteries of a deadly infectious disease." Annual review of immunology 32 (2014): 157-187.
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4075043/
+
+Langhorne, Jean, et al. "Immunity to malaria: more questions than answers." Nature immunology 9.7 (2008): 725-732. https://www.researchgate.net/profile/Anne-Marit_Sponaas/publication/5293780_Immunity_to_Malaria_More_Questions_than_Answers/links/0fcfd5093860ceb540000000/Immunity-to-Malaria-More-Questions-than-Answers.pdf
