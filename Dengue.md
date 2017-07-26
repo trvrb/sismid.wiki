@@ -48,10 +48,6 @@ A dengue vaccine is available -CYD-TDV- Dengvaxia® a recombinant live attenuate
   * high variation of mosquito population
   * transmission strongly modulated by seasonality
 
-highly mutagentic\
--recombination\
--migration\
--size and density of human population increase\
 
 ## What explains population dynamics?
 
