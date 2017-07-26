@@ -35,7 +35,7 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
 ## What explains population dynamics?
 
 
-##What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 1. Can we predict accurately DENV outbreaks by serotype?
 2. Can Zika act antigenically as a DENV serotype?
 3. How vaccination can shape the evolution of DENV?
