@@ -132,6 +132,10 @@ Recombination between alleles of opposite allelic classes, however, are suppress
 
 C. The right panel (C) represents classical meiotic recombination between alleles of the same dimorphic class (represented with gray shading). This process is suggested to occur across the dimorphic domains of malarial surface antigens, generating further sequence diversity within dimorphic lineages.
 
+Perfect and imperfect repeats aid in creating diversity in malarial antigens by creating low-complexity regions. 
+Low-complexity regions were of little interest until it was discovered that there was an unusual abundance
+of them in the P. falciparum genome: 87% percent of proteins contain at least one low-complexity region, compared to 65- 70% in other eukaryotes.
+
 Five different hypotheses possibly explain how repeat arrays may allow for effective immune evasion by malaria parasites. 
 1. Non-functional but immunodominant repeats may prevent the immune system from mounting effective responses against other epitopes (the ‘smoke-screen’ hypothesis).
 2. Repeat diversity may enable parasites to evade immune effectors primed by past exposure to divergent forms of the same antigen. 
