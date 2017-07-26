@@ -65,7 +65,7 @@ Demographic models must also account for dynamic interactions such HIV's negativ
 (Heuveline 2003)    
 
 Genetic diversity is also very impacted by the transmission bottleneck (Vracken et al. 2014).  This causes a large loss in genetic diversity in each transmission event.  The transmission bottleneck is disproportionate by sex as well; female recipients begin with more polymorphisms in early infection but the number decreases more quickly than in male recipients.     
-   ![image2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4289910/bin/nihms646325f4.jpg)   
+   ![image2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4289910/bin/nihms646325f3.jpg)   
 (Carlson 2014)    
 
 ## Outstanding Questions    
