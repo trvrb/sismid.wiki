@@ -34,6 +34,8 @@ ADE is a phenomenon in which viral replication is increased rather than decrease
 * * common ansestry 1000 years ago
 * * 300 years ago spill over from primate to human 
 * * 100 years ago start establishing urban cycle(increase in pop size and density)
+* phylogenetic pattern within serotype
+  * dd
 
 highly mutagentic\
 -recombination\
