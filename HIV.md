@@ -20,7 +20,7 @@ Factors such as [inflammation in the genital tract](https://www.ncbi.nlm.nih.gov
 HIV differs from many viruses in that it has very high genetic variability. This diversity is a result of its fast replication cycle, with the generation of about 10^10 virions every day, coupled with a high mutation rate of approximately 3 x 10^−5 per nucleotide base per cycle of replication and recombinogenic properties of reverse transcriptase.
 
 Two types of HIV:
-* HIV-1: responsible to the worldwide AIDS epidemic, and the immunologically distinct HIV-2
+* HIV-1: responsible to the worldwide AIDS epidemic (immunologically distinct from HIV-2)
 * HIV-2: much less common and less virulent 
 
 ![](http://www.nature.com/nrmicro/journal/v5/n2/images/nrmicro1594-f1.jpg)
