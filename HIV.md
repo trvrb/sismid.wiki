@@ -48,7 +48,7 @@ Demographic models must also account for dynamic interactions such HIV's negativ
 Genetic diversity is also very impacted by the transmission bottleneck (Vracken et al. 2014).  This causes a large loss in genetic diversity in each transmission event.
 [image](http://journals.plos.org/ploscompbiol/article/figure?id=10.1371/journal.pcbi.1003505.g002)
 ![image](http://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003505.g002&type=large)   
-   ![image2](https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=386486&s=49&r=1&c=3)
+   ![image2](https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=386487&s=49&r=1&c=1)
 ## Outstanding Questions    
 **Clade diversity for vaccines**     
 Covering global diversity of circulating clades is difficult-- may only cover some clades which would not be effective globally    
