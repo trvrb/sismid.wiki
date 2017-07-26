@@ -56,7 +56,8 @@ There are 4 dengue serotypes, and their interactions will highly influence the p
 
 ![](http://www.pnas.org/content/103/38/14234/F1.large.jpg)
 * It can be observed that the prevalence of serotype 1 to 3 are in-phase with each other, but not for prevalence of serotype 4.
-* The extinction of the 1980–1992 clade and the rise of the 1990–2002 clade exactly coincides with a decline in prevalence of DENV-1 and an increase in prevalence of DENV-4. They further conducted simulation, and results suggest that cross-protection may cause out-phase of some serotypes. 
+* For serotype 1, the extinction of the 1980–1992 clade and the rise of the 1990–2002 clade exactly coincides with a decline in prevalence of DENV-1 and an increase in prevalence of DENV-4. The similar event is also observed for serotype 2.
+* They further conducted simulation, by using SIR types model with seasonality, and results suggest that cross-protection may cause out-phase of some serotypes. 
 
 ## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 1. Can we predict accurately DENV outbreaks by serotype?
