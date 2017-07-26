@@ -5,14 +5,15 @@ Josh
 Xiuwen   
 
 ## Immune System Regulation 
-HIV infects vital cells in the human immune system such as helper T cells (specifically CD4+ T cells), macrophages, and dendritic cells.[4] 
+HIV infects vital cells in the human immune system such as helper T cells (specifically CD4+ T cells), macrophages, and dendritic cells. 
 Target and kill CD4+ cells: 
-The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.[50][51]
+The HIV virion enters macrophages and CD4+ T cells by the adsorption of glycoproteins on its surface to receptors on the target cell followed by fusion of the viral envelope with the cell membrane and the release of the HIV capsid into the cell.
+![](http://www.nature.com/nrmicro/journal/v5/n2/images/nrmicro1594-f1.jpg)
+
+
 ![](http://www.pipelinedrugs.com/biotechnology_encyclopedia/500px-Hiv-timecourse.png)
 
   
-Transmission bottleneck in reducing the genetic diversity. In sexual transmission, it is commonly believed that one virus is infecting one cell.   
-
 ## Genetic Diversity   
 Two types of HIV:
 * HIV-1: responsible to the worldwide AIDS epidemic, and the immunologically distinct HIV-2
@@ -26,6 +27,7 @@ Two general mechanisms generate the observed high level of genetic variability, 
 ![](https://en.wikipedia.org/wiki/HIV#/media/File:HIV-SIV-phylogenetic-tree_straight.svg)
 
 Many factors affect the virulence and life history of transmitted viruses.  While there is a lot of genetic diversity within hosts, in general only one viral strain is transmitted to another individual.
+On the population level, 
 
 ![](http://ars.els-cdn.com/content/image/1-s2.0-S1471491411002103-gr2.jpg)
  
