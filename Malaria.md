@@ -19,6 +19,9 @@ Immune response to Plasmodium falciparum: https://www.researchgate.net/profile/S
 
 http://rsif.royalsocietypublishing.org/content/12/113/20150848
 
+## Plasmodium Species Life Cycle
+![](https://images.nature.com/full/nature-assets/nrmicro/journal/v14/n8/images/nrmicro.2016.79-f1.jpg)
+
 # Literature
 
 ## Immunity
