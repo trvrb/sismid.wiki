@@ -94,29 +94,18 @@ Schematic representation of three major malarial antigens, the merozoite surface
 
 Genetic recombination accounts for most variation seen in malarial antigens, as it occurs several orders of magnitude more frequently than single-nucleotide replacements and a single recombination event changes several nucleotides at once.
 
-![](https://www.dropbox.com/s/em5gh7hnjhlbpol/ferreira2007_fig3.jpg?dl=0)
-
+![](https://preview.ibb.co/cXbDKk/ferreira2007_fig3.jpg)
 
 Examples of recombination processes that generate sequence diversity in malarial surface antigens. 
 
-The left panel (A)
-represents a strand-slippage event during mitosis. The nascent (upper) strand becomes displaced from the parental (lower)
-strand during DNA replication and reaannels out of phase with it, generating an insertion of a repeat motif (grey square) without
-changing non-repetitive flanking sequences (grey rectangles). A similar slippage process in the parental strand would result in
-the deletion of one repeat motif from the nascent strand. These processes are suggested to generate variation in repeat arrays
-of surface malarial antigens (see Fig. 4C). 
+A. The left panel (A) represents a strand-slippage event during mitosis. The nascent (upper) strand becomes displaced from the parental (lower) strand during DNA replication and reaannels out of phase with it, generating an insertion of a repeat motif (grey square) without changing non-repetitive flanking sequences (grey rectangles). A similar slippage process in the parental strand would result in the deletion of one repeat motif from the nascent strand. These processes are suggested to generate variation in repeat arrays
+of surface malarial antigens. 
 
-The central panel (B) represents classical meiotic recombination between alleles of
-dimorphic allelic lineages (represented in white and black). The duplicated homologous chromosomes undergo crossing-over
-during meiosis, leading to a new combination of dimorphic blocks of sequence in two of the meiotic products. This process is
-suggested to occur in several domains of the msp-1 locus of P. falciparum, generating new mosaics of sequences [24].
-Recombination between alleles of opposite allelic classes, however, are suppressed in strictly dimorphic segments of malarial
-surface antigen genes, such as blocks 6-16 of msp-1. 
+B. The central panel (B) represents classical meiotic recombination between alleles of dimorphic allelic lineages (represented in white and black). The duplicated homologous chromosomes undergo crossing-over during meiosis, leading to a new combination of dimorphic blocks of sequence in two of the meiotic products. This process is
+suggested to occur in several domains of the msp-1 locus of P. falciparum, generating new mosaics of sequences.
+Recombination between alleles of opposite allelic classes, however, are suppressed in strictly dimorphic segments of malarial surface antigen genes, such as blocks 6-16 of msp-1. 
 
-The right panel (C) represents classical meiotic recombination between
-alleles of the same dimorphic class (represented with gray shading). This process is suggested to occur across the dimorphic
-domains of malarial surface antigens, generating further sequence diversity within dimorphic lineages.
-
+C. The right panel (C) represents classical meiotic recombination between alleles of the same dimorphic class (represented with gray shading). This process is suggested to occur across the dimorphic domains of malarial surface antigens, generating further sequence diversity within dimorphic lineages.
 
 Five different hypotheses possibly explain how repeat arrays may allow for effective immune evasion by malaria parasites. 
 1. Non-functional but immunodominant repeats may prevent the immune system from mounting effective responses against other epitopes (the ‘smoke-screen’ hypothesis).
