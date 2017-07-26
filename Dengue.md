@@ -11,6 +11,7 @@ Nayantara
 ![](http://bedford.io/projects/sismid/lineup/dengue/dengue.png)# Group\
 
 -Four antigenically distinct serotypes (DENV-1, 2, 3 and 4) belonging to the Flavivirus genus within the family Flaviviridae.\
+
 -There was news of a 5th Serotype? The fifth variant DENV-5 was isolated in October 2013 in Malaysia. This serotype follows the sylvatic cycle unlike the other four serotypes which follow the human cycle.
 -DENV is transmitted by Aedes mosquitoes, primarily Aedes aegypti. \
 
@@ -20,8 +21,9 @@ Nayantara
 Immune system\
 
 ![](https://www.nature.com/nrmicro/journal/v11/n6/images/nrmicro3030-f2.jpg)
-Antibody Dependent enhancement (ADE)
-ADE is a phenomenon in which viral replication is increased rather than decreased by immune sera, has been observed for a large number of viruses. The most striking in vivo example of ADE in humans is dengue in which ADE is thought to increase the severity of clinical manifestations of dengue virus infection by increasing virus replication.
+\
+Antibody Dependent enhancement (ADE)\
+ADE is a phenomenon in which viral replication is increased rather than decreased by immune sera, has been observed for a large number of viruses. The most striking in vivo example of ADE in humans is dengue in which ADE is thought to increase the severity of clinical manifestations of dengue virus infection by increasing virus replication.\
 
 ## **What explains patterns of genetic diversity?**
 
