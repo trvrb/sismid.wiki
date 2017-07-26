@@ -64,10 +64,18 @@ Q2: What explains patterns of genetic diversity?
 **Part III**
 
 Q3: What explains population dynamics?
+
+Innate immunity
 - Bacteria with thicker capsules are more effective at colonizing because the capsule inhibits neutrophil phagocytosis.
+
+Adaptive immunity
 - Since 2002, PCV7 serotypes decreased significantly after the usage of conjugate vaccine PCV7 covering serotypes 4, 6B, 9V, 14, 18C, 19F, and 23F  
 - In 2010, following implementation of pneumococcal conjugate vaccine PCV13 (source CDC), changes in disease-causing serotypes included a significant reduction in PCV13 serotypes 1, 6A, 7F and 19A, followed by a substantial increase in non-vaccine serotypes 8, 12F, 15A, 15B/C, 22F, 23B and 24F observed in 2013/14 in children under 5 years of age when compared with 2012/13.
+
+Drug resistance
 - Pneumococcus are resistant to one or more antibiotics in 30% of cases (CDC)
+
+Co-infection
 - Influenza infection facilitates pneumococcal colonization of the lungs, making pneumonia common during flu season.
 - Neutrophils recruited in response to Haemophilus influenzae in the nasopharynx adversely impact pneumococcal colonization (apparent competition). 
 
