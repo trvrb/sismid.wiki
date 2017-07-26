@@ -22,6 +22,10 @@ Immune system\
 
 ![](https://www.nature.com/nrmicro/journal/v11/n6/images/nrmicro3030-f2.jpg)
 \
+To fight the infection, the immune system produces antibodies to neutralize the dengue viral particles, and the complement system is activated to help the antibodies and white blood cells remove the virus. The immune response also includes cytotoxic T cells (lymphocytes), which recognize and kill infected cells.
+
+A primary infection from each serotype confers homotypic immunity against its type, but not against the others, so one can have multiple infections. In addition, a secondary dengue infection can increase the risk of developing severe disease.
+
 Antibody Dependent enhancement (ADE)\
 ADE is a phenomenon in which viral replication is increased rather than decreased by immune sera, has been observed for a large number of viruses. The most striking in vivo example of ADE in humans is dengue in which ADE is thought to increase the severity of clinical manifestations of dengue virus infection by increasing virus replication.\
 
