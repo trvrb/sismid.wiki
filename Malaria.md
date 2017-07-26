@@ -192,5 +192,6 @@ How does immunity to malaria develop over time? "It is still unclear whether suc
 * Related question: Why does natural immunity to malaria appear to wane quickly without consistent exposure to the parasite? (e.g. upon emigration from a malaria endemic area)
 * Potentially investigate with modeling study - in each of the hypotheses above, immunity is developed through a different aspect of the disease dynamics - which most closely replicates data in terms of age at which clinical immunity develops, prevalence of clinical immunity, etc.
 * Collect longitudinal blood samples in endemic areas and look at immune responses that are occurring
+* Implications for vaccine development
 
 Riley, Eleanor M., and V. Ann Stewart. "Immune mechanisms in malaria: new insights in vaccine development." Nature medicine 19.2 (2013): 168-178.
