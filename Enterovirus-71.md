@@ -59,7 +59,7 @@ In several Asian countries, epidemics of hand, foot, mouth disease (HFMD) usuall
 
 ## Treatment/Prevention
 
-There are no effective vaccines and specific antiviral therapies available, in part due to the lack of understanding of the viral pathogenesis.
+An EV71 vaccine (inactivated whole virus; C4 genotype) was approved by the China Food and Drug Administration (CFDA) in December of 2015. This vaccine has not progressed through clinical trials outside of China. It provides cross-neutralizing antibody responses against B sub-genotypes of EV71, but not against Coxsackievirus A (CA). (http://www.tandfonline.com/doi/abs/10.1586/14760584.2016.1138862)
 
 Corticosteroids and intravenous immunoglobulin are mandatory treatments for patients with neurological conditions in Taiwan; these treatments have anti-inflammatory properties.
 
@@ -76,10 +76,10 @@ Human P-selectin glycoprotein ligand-1 (PSGL-1; CD162), a protein expressed on l
 It is not understood why some patients are highly susceptible to EV71 infection and develop fatal or severe neurological symptoms. One potential explanation is that patients with severe/fatal symptoms have lymphopenia and depletion of CD4 and CD8 T cells. A mouse model showed that mice deficient in lymphocytes, especially B cells, are very susceptible to EV71 infection (http://jvi.asm.org/content/83/13/6477.full). A future question of interest proposed by the authors is to assess whether EV71 infected patients with fatal/severe symptoms have any deficit in lymphocyte and antibody responses.
 
 # References
-[1]: http://jvi.asm.org/content/83/13/6477.full
-[2]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099286/
-[3]: https://www.ncbi.nlm.nih.gov/pubmed/19543284
-[4]: http://jvi.asm.org/content/89/22/11500.full
-[5]: https://jbiomedsci.biomedcentral.com/articles/10.1186/1423-0127-21-16
-[6]: https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-016-1755-0
-[7]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279337/
+1. http://jvi.asm.org/content/83/13/6477.full
+2. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5099286/
+3. https://www.ncbi.nlm.nih.gov/pubmed/19543284
+4. http://jvi.asm.org/content/89/22/11500.full
+5. https://jbiomedsci.biomedcentral.com/articles/10.1186/1423-0127-21-16
+6. https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-016-1755-0
+7. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3279337/
