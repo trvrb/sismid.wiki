@@ -19,7 +19,8 @@ It is the classic example of a highly invasive, Gram-positive, extracellular bac
 It is part of the normal upper respiratory tract flora. As with many natural flora it can become pathogenic under the right conditions, typically when the immune system of the host is suppressed. Invasins, such as pneumolysin, an anti-phagocytic capsule, various adhesins, and immunogenic cell wall components are all major virulence factors.
 
 _**Genetics**_
-The genome of S. pneumoniae is a closed, circular DNA structure that contains between 2.0 and 2.1 million base pairs depending on the strain. It has a core set of 1553 genes, plus 154 genes in its virulome, which contribute to virulence and 176 genes that maintain a noninvasive phenotype. Genetic information can vary up to 10% between strains.
+
+The genome of pneumococcus is a closed, circular DNA structure that contains between 2.0 and 2.1 million base pairs depending on the strain. It has a core set of 1553 genes, plus 154 genes in its virulome, which contribute to virulence and 176 genes that maintain a noninvasive phenotype. Genetic information can vary up to 10% between strains.
 
 _**Epidemiology**_
 
@@ -33,7 +34,7 @@ _**Vaccines**_
 
 ![Vaccine Efficacy](https://upload.wikimedia.org/wikipedia/commons/e/e4/US_incidence_of_invasive_streptococcal_disease_before_and_after_vaccine_introduction.jpg)
 
-primarily developed for the U.S. and European epidemiological situation, and therefore it has only a limited coverage of serotypes causing serious pneumococcal infections in most developing countries.
+Issue: Primarily developed for the U.S. and European epidemiological situation, and therefore it has only a limited coverage of serotypes causing serious pneumococcal infections in most developing countries.
 
 Q1: Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
