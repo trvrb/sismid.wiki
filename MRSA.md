@@ -17,3 +17,6 @@ https://www.sciencedirect.com/science/article/pii/S1473309912702682
 
 - Paper by Morell and Balkin 2010 'Methicillin-Resistant Staphylococcus Aureus: A Pervasive Pathogen Highlights the Need for New Antimicrobial Development'
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3002151/
+
+- Paper by Coll et al 2017 'http://stm.sciencemag.org/content/9/413/eaak9745/tab-pdf'
+http://stm.sciencemag.org/content/9/413/eaak9745/tab-pdf
