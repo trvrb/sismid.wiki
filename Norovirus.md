@@ -1,7 +1,8 @@
 # Group
 
-Brent, Jeremy, Mary
+Brent Allman, Mary Bushman, Jeremy Harris.
 
 # Notes
 
-TBD
+If someone throws up with norovirus near you, then you are highly likely to be exposed to and potentially contracting the virus.
+
