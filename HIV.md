@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Molly, Joe, Jim, Florencia, Katie
 
 # Notes
 
