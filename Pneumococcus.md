@@ -1,7 +1,0 @@
-# Group
-
-TBD
-
-# Notes
-
-TBD
