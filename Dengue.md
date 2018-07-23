@@ -12,4 +12,4 @@ Intro
 
 •	What explains population dynamics? (Kidus)
 
-•	What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study? (Niky and Lin)
+•	What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study? (Niki and Lin)
