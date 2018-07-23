@@ -12,6 +12,9 @@ http://www.uft.org/our-rights/mrsa-methicillin-resistant-staphylococcus-aureus
 - Wikipedia page on MRSA
 https://en.wikipedia.org/wiki/Methicillin-resistant_Staphylococcus_aureus
 
+- Blog post discussing HA vs CA MRSA
+http://scienceblogs.com/mikethemadbiologist/2008/05/08/the-silly-distinction-between/
+
 - Paper by Harris et al 2010 describing MRSA global population structure:
 http://science.sciencemag.org/content/327/5964/469.full
 
