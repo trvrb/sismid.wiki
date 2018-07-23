@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Niky, Lin, Kidus, Andrew, Branden
 
 # Notes
 
