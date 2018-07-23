@@ -1,6 +1,9 @@
 # Group
 
-Matt, Mirjam, Elizabeth, Zoe zadyson(at)gmail(dot)com
+Matt
+matthew.mietchen@wsu.edu
+
+, Mirjam, Elizabeth, Zoe zadyson(at)gmail(dot)com
 
 # Notes
 
