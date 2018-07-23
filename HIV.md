@@ -1,7 +1,7 @@
 # Group
 
 * Molly
-* Joe
+* Joe (jthicks89@gmail.com)
 * Florencia, 
 * Katie (kistlerk@uw.edu)
 * Jim (kornkit@uw.edu)
