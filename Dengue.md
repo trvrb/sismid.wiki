@@ -1,6 +1,6 @@
 # Group
 
-Niky, Lin, Kidus, Andrew, Branden
+Niki, Lin, Kidus, Andrew, Branden
 
 # Notes
 
