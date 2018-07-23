@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Flavia, Luojun, Ottavia
 
 # Notes
 
