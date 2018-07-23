@@ -11,16 +11,16 @@ Lauren, Yuki
 # Notes
 
 Overview:
-Enterovirus 71 (EV71) is the primary causative agent of hand, food, and mouth disease (HFMD). Primarily spread via the oral-fecal route. It has also been associated with sever neurological disease particularly in children. No vaccines have be clinically approved to treat EV71
+Enterovirus 71 (EV71) is the primary causative agent of hand, food, and mouth disease (HFMD). Primarily spread via the oral-fecal route and by direct contact. It has also been associated with sever neurological disease particularly in children. An inactivated EV71 vaccine has been licensed in China, and there are currently several candidates currently under investigation.
 
 Immune Response:
-
+Current models indicate that herd immunity is the major driving force influencing epidemic dynamics.
 
 Disease:
 
 
 Viral Genetic Diversity:
-
+Strains are subdivided into six genogroups A-F. Groups B and C have been further subdivided into 5 subgroups. EV71 is a member of genogroup or serogroup A. 
 
 Population Dynamics:
 not temporally or regionally restricted
