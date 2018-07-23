@@ -4,7 +4,6 @@ Niki, Lin, Kidus, Andrew, Branden
 
 # Notes
 
-Intro
 
 •	Which parts of the immune system are regulating pathogens populations? How many strains are there? (Andrew)
 
