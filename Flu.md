@@ -5,7 +5,7 @@ Lola, Wes, Divya, Ai, Yifan
 
 ## 1. Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
-How many subtypes/lineages/'strains'? 
+### How many subtypes/lineages/'strains'? 
 
 Subtypes H/N –  
 * 3 main in humans – H1N1, H2N2, H3N2
@@ -17,18 +17,18 @@ Within subtypes
 
 If you consider the whole virus – difficult to say what a strain or lineage is. 
 
-Immune response
+### Immune response
 
-Innate -
-B – antibodies largely to HA, also NA 
-T – internal genes? 
-memory B/T cells - ?? 
+* Innate -
+* B – antibodies largely to HA, also NA 
+* T – internal genes? 
+* memory B/T cells - ?? 
 
 What is driving evolution in viruses? 
 
-Fast mutation rate (differences in rates of HA), drift 
-Reassortment – limited by host/virus subtype compatibility
-Host adaptation – receptors, replication, adaptive immune evasion, innate immune evasion (avoid CpG-containing oligonucleotides), physiological (stability)
+* Fast mutation rate (differences in rates of HA), drift 
+* Reassortment – limited by host/virus subtype compatibility
+* Host adaptation – receptors, replication, adaptive immune evasion, innate immune evasion (avoid CpG-containing oligonucleotides), physiological (stability)
 
 ----
 
