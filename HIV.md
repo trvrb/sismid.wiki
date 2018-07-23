@@ -29,3 +29,24 @@ Questions:
 ## 3. What explains population dynamics?
 ## 4. What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
+#Outline - molly's notes
+HIV life cycle
+* Retrovirus
+
+HIV phylogeny
+* Tree of within host vs between hosts
+* 2 groups, HIV-1 and HIV-2
+    * 2 major groups with HIV-1 (M & N)
+        * 8 subgroups
+            * 60 different epidemic strains
+                * A lot of intra-host diversity
+                    * Timing of intra-host diversity
+
+HIV immunity
+* Which parts of the immune system are regulating pathogens populations? How many strains are there?
+* Break up into different parts of immune response
+
+HIV within-host progression
+* Timeline of clinical presentation (acute stage, peak viremia, establishing latent pool, long term consequences)
+* Genetic diversity within host
+    * during acute vs. chronic infection
