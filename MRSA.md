@@ -14,3 +14,6 @@ https://microreact.org/project/NJ-zAij8
 
 - Paper by Harris et al 2013 'Whole-genome sequencing for analysis of an outbreak of meticillin-resistant Staphylococcus aureus: a descriptive study'
 https://www.sciencedirect.com/science/article/pii/S1473309912702682
+
+- Paper by Morell and Balkin 2010 'Methicillin-Resistant Staphylococcus Aureus: A Pervasive Pathogen Highlights the Need for New Antimicrobial Development'
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3002151/
