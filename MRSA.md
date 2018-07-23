@@ -11,3 +11,6 @@ http://science.sciencemag.org/content/327/5964/469.full
 
 - Interactive phylogeny from the Harris et al paper 
 https://microreact.org/project/NJ-zAij8
+
+- Paper by Harris et al 2013 'Whole-genome sequencing for analysis of an outbreak of meticillin-resistant Staphylococcus aureus: a descriptive study'
+https://www.sciencedirect.com/science/article/pii/S1473309912702682
