@@ -16,5 +16,6 @@ Niki, Lin, Kidus, Andrew, Branden
 # Answers
 
 
-So far, five serotypes have been identified, with 47 strains.
-This is a single-strand positive RNA virus, i.e. it doesn't need to be transcribed to be translated.
+So far, five serotypes have been identified, with 47 strains. The strains are DENV-1, DENV-2, DENV-3, DENV-4, and a recently discovered (October 2013) DENV-5.
+
+This is a single-strand positive RNA virus, i.e. it doesn't need to be re-transcribed into a complementary RNA strand to be translated.
