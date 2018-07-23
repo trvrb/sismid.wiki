@@ -3,7 +3,7 @@
 Matt
 matthew(dot)mietchen(at)wsu(dot)edu
 
-, Mirjam, Elizabeth, Zoe zadyson(at)gmail(dot)com
+, Mirjam, Elizabeth eyuu2123 AT gmail DOT com, Zoe zadyson(at)gmail(dot)com
 
 # Notes
 - Paper by Harris et al 2010 describing MRSA global population structure:
