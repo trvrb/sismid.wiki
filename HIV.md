@@ -15,3 +15,4 @@ Questions:
 * What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
 Founder virus more adapted to HLA type leads to higher viral loads (Carlson 2016)
+Glycan shield masks HIV surface protein from immune recognition
