@@ -9,7 +9,7 @@ If someone throws up with norovirus near you, then you are highly likely to be e
 
 Which parts of the immune system are regulating pathogens populations? How many strains are there?
 
-Perhaps infection is mediated by innate immune system because infection lasts 2-4 days once established, which is too fast for an adaptive immune response to mediate infection.
+* Perhaps infection is mediated by innate immune system because infection lasts 2-4 days once established, which is too fast for an adaptive immune response to mediate infection.
 
 What explains patterns of genetic diversity?
 
