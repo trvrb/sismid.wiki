@@ -1,7 +1,8 @@
 # Group
 
-Molly, Joe, Jim, Florencia, 
+Molly, Joe, Florencia, 
 Katie (kistlerk@uw.edu)
+Jim (kornkit@uw.edu)
 
 # Notes
 
