@@ -27,8 +27,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3002151/
 - Paper by Coll et al 2017 'http://stm.sciencemag.org/content/9/413/eaak9745/tab-pdf'
 http://stm.sciencemag.org/content/9/413/eaak9745/tab-pdf
 
-
--Paper by Methicillin-resistant Staphylococcus aureus: An update on the epidemiology, treatment options and infection control
+- Paper by Methicillin-resistant Staphylococcus aureus: An update on the epidemiology, treatment options and infection control
 Author links open overlay panelSamar S.BoswihiEdet E.Udo
 https://www.sciencedirect.com/science/article/pii/S2352081717301708
 
