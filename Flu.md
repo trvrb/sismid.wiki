@@ -2,7 +2,36 @@
 Lola, Wes, Divya, Ai, Yifan
 
 # Notes
-* Which parts of the immune system are regulating pathogens populations? How many strains are there?
+
+## 1. Which parts of the immune system are regulating pathogens populations? How many strains are there?
+
+How many subtypes/lineages/'strains'? 
+
+Subtypes H/N –  
+* 3 main in humans – H1N1, H2N2, H3N2
+* 3 main in swine – H1N1, H1N2, H3N2
+* all in aquatic birds – many more but not all combinations 
+
+Within subtypes 
+* up to 3 lineages H3 in humans, 3 H1 in swine 
+
+If you consider the whole virus – difficult to say what a strain or lineage is. 
+
+Immune response
+
+Innate -
+B – antibodies largely to HA, also NA 
+T – internal genes? 
+memory B/T cells - ?? 
+
+What is driving evolution in viruses? 
+
+Fast mutation rate (differences in rates of HA), drift 
+Reassortment – limited by host/virus subtype compatibility
+Host adaptation – receptors, replication, adaptive immune evasion, innate immune evasion (avoid CpG-containing oligonucleotides), physiological (stability)
+
+----
+
 * What explains patterns of genetic diversity?
 * What explains population dynamics?
 * What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
