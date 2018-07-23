@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Lauren, Yuki
 
 # Notes
 
