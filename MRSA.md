@@ -9,6 +9,9 @@ matthew(dot)mietchen(at)wsu(dot)edu
 - Summary information on MRSA
 http://www.uft.org/our-rights/mrsa-methicillin-resistant-staphylococcus-aureus
 
+- Wikipedia page on MRSA
+https://en.wikipedia.org/wiki/Methicillin-resistant_Staphylococcus_aureus
+
 - Paper by Harris et al 2010 describing MRSA global population structure:
 http://science.sciencemag.org/content/327/5964/469.full
 
