@@ -19,6 +19,8 @@ Questions:
 * Show difference inter host and intra host phylogenetic tree
 * Innate immunity
 * Attacks CD4 T cells
+* CD8 T cells
+* NK cells
 * Glycan shield masks HIV surface protein from immune antibody recognition
 * Autoreactive B cells
 * Founder virus more adapted to HLA type leads to higher viral loads (Carlson 2016)
