@@ -10,6 +10,11 @@
 
 Questions:
 * Which parts of the immune system are regulating pathogens populations? How many strains are there?
+2 species HIV 1 and 2
+4 groups M (major), N, O, and P
+M has at least 11 subtypes (A, B, C, D, E, F, G, H, I, J, K)
+
+
 * What explains patterns of genetic diversity?
 * What explains population dynamics?
 * What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
