@@ -1,6 +1,6 @@
 # Group
 
-TBD
+Brent, Jeremy, Mary
 
 # Notes
 
