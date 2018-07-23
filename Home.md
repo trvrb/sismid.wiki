@@ -5,7 +5,7 @@
 * [[HIV]]
 * [[Malaria]]
 * [[Norovirus]]
-* [[Pneumococcus]]
+* [[MRSA]]
 * [[Rotavirus]]
 
 # Presentations
