@@ -1,6 +1,6 @@
 # Group
 
-* Molly
+* Molly (mmr252@psu.edu)
 * Joe (jthicks89@gmail.com)
 * Florencia, 
 * Katie (kistlerk@uw.edu)
@@ -31,7 +31,8 @@ Questions:
 ## 3. What explains population dynamics?
 ## 4. What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
-#Outline - molly's notes
+
+## Outline - molly's notes
 HIV life cycle
 * Retrovirus
 
