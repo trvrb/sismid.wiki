@@ -13,6 +13,7 @@ Questions:
 * 2 species HIV 1 and 2
 * 4 groups M (major), N, O, and P
 * M has at least 11 subtypes (A, B, C, D, E, F, G, H, I, J, K)
+HIV Evolutionary Dynamics Within and Among Hosts (Lemey 2006)
 
 * Show viral load and CD4 counts first
 * Show difference inter host and intra host phylogenetic tree
