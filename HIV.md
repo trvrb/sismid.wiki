@@ -14,12 +14,12 @@ Questions:
 * 4 groups M (major), N, O, and P
 * M has at least 11 subtypes (A, B, C, D, E, F, G, H, I, J, K)
 
-Show viral load and CD4 counts first
-Show difference inter host and intra host phylogenetic tree
-Innate immunity
-Attacks CD4 T cells
-Glycan shield masks HIV surface protein from immune antibody recognition
-Founder virus more adapted to HLA type leads to higher viral loads (Carlson 2016)
+* Show viral load and CD4 counts first
+* Show difference inter host and intra host phylogenetic tree
+* Innate immunity
+* Attacks CD4 T cells
+* Glycan shield masks HIV surface protein from immune antibody recognition
+* Founder virus more adapted to HLA type leads to higher viral loads (Carlson 2016)
 
 
 
