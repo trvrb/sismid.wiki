@@ -5,6 +5,10 @@ matthew(dot)mietchen(at)wsu(dot)edu
 
 , Mirjam, Elizabeth eyuu2123 AT gmail DOT com, Zoe zadyson(at)gmail(dot)com
 
+MRSA Talk Outline
+ - https://docs.google.com/document/d/1yB1AZXz9_KPG1ksGVLC2NhmVf-dazd1Qai46FWeE4pw/edit?usp=sharing
+
+
 # Notes
 - Summary information on MRSA
 http://www.uft.org/our-rights/mrsa-methicillin-resistant-staphylococcus-aureus
