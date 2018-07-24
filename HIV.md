@@ -53,3 +53,7 @@ HIV within-host progression
 * Timeline of clinical presentation (acute stage, peak viremia, establishing latent pool, long term consequences)
 * Genetic diversity within host
     * during acute vs. chronic infection
+
+## Resources
+
+Useful HIV pdf: https://www.stemcell.com/media/files/wallchart/WA10015-Immune_Response_HIV.pdf
