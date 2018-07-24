@@ -34,6 +34,7 @@ Questions:
 ## 3. What explains population dynamics?
 * Figure 1 of Perelson et al.
 * So far, we have been discussing compartmental models on a population scale, but here we are focusing on within-host viral dynamics resulting in a compartmental model where compartments are infected cells within the patient.
+* This simple model can be expanded to include terms describing treatment and the immune response, creating more realistic dynamics under varying situations.
 * These types of models have helped explain phases in viral decay, which helps explain continued mutation even under treatment, potentially providing a mechanism for antiretroviral resistance.
 ## 4. What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
