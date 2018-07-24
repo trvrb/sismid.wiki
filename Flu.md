@@ -43,7 +43,7 @@ What is driving evolution in viruses?
 
 ## What explains population dynamics?
 
-
+* persistence of same viruses in each new set of piglets in farms
 
 
 
