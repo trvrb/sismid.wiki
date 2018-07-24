@@ -8,6 +8,8 @@ matthew(dot)mietchen(at)wsu(dot)edu
 MRSA Talk Outline
  - https://docs.google.com/document/d/1yB1AZXz9_KPG1ksGVLC2NhmVf-dazd1Qai46FWeE4pw/edit?usp=sharing
 
+GOOGLE SLIDES
+https://docs.google.com/presentation/d/1eO2mUz3aUsBaGzCBi1LJhSGDSzA8kzkjAm8DMtWIHpw/edit?usp=sharing
 
 # Notes
 - Summary information on MRSA
