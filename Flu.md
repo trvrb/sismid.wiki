@@ -35,3 +35,12 @@ What is driving evolution in viruses?
 * What explains patterns of genetic diversity?
 * What explains population dynamics?
 * What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+
+Model to assess:
+High turnover drives prolonged persistence of influenza in managed pig herds
+Pitzer V et al.
+J R Soc Interface. 2016 Jun; 13(119): 20160138
+
+Inferring patterns of influenza transmission in swine from multiple streams of surveillance data
+Strelioff C et al.
+Proc R Soc B 280: 20130872
