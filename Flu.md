@@ -41,10 +41,25 @@ What is driving evolution in viruses?
 
 -----
 
-* What explains population dynamics?
-* What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+## What explains population dynamics?
 
-Model to assess:
+
+
+
+
+-----
+
+## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
+
+reassortment, dynamics of non-surface proteins
+
+
+
+
+
+-----
+
+## Model to assess:
 
 High turnover drives prolonged persistence of influenza in managed pig herds
 Pitzer V et al.
