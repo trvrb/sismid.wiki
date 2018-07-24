@@ -36,3 +36,6 @@ https://www.sciencedirect.com/science/article/pii/S2352081717301708
 
 - Paper by Foster 2005 'IMMUNE EVASION BY STAPHYLOCOCCI'
 https://www.nature.com/articles/nrmicro1289.pdf
+
+- Paper by Richardson et al 2018 'https://www.nature.com/articles/s41559-018-0617-0'
+https://www.nature.com/articles/s41559-018-0617-0
