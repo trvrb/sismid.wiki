@@ -16,11 +16,17 @@ Niki, Lin, Kidus, Andrew, Branden
 # Answers
 
 
-So far, four primary serotypes have been identified with 47 strains. The strains are DENV-1, DENV-2, DENV-3, DENV-4, (and DENV-5?). Dengue virus primarily infects keratinocytes and Langerhans cells (dendritic cells located in the skin) and confers strong, potentially lifelong protection against that respective serotype. However, secondary infection of dengue by a different serotype is the biggest risk factor for severe disease. A peculiar feature of dengue virus is antibody-dependent enhancement in which antibodies that are not especially effective against a dengue serotype actually mediate infection. While the mechanism is still not entirely known, it is hypothesized that antibodies are not able to neutralize the virus; the antibody bound to the virus then binds to Fcgamma receptors on immune cells, resulting in the phagocytosis of the virus. This allows dengue to gain entry into the cell and continue its replication cycle.
+1) So far, four primary serotypes have been identified with 47 strains. The strains are DENV-1, DENV-2, DENV-3, DENV-4, (and DENV-5?). Dengue virus primarily infects keratinocytes and Langerhans cells (dendritic cells located in the skin) and confers strong, potentially lifelong protection against that respective serotype. However, secondary infection of dengue by a different serotype is the biggest risk factor for severe disease. A peculiar feature of dengue virus is antibody-dependent enhancement in which antibodies that are not especially effective against a dengue serotype actually mediate infection. While the mechanism is still not entirely known, it is hypothesized that antibodies are not able to neutralize the virus; the antibody bound to the virus then binds to Fcgamma receptors on immune cells, resulting in the phagocytosis of the virus. This allows dengue to gain entry into the cell and continue its replication cycle.
 
 This is a single-strand positive RNA virus, i.e. it doesn't need to be re-transcribed into a complementary RNA strand to be translated.
 
+2)
+The four (or five?) serotypes have co-circulated in Bangkok for several decades with epidemic outbreaks occurring every 8–10 years.
+Epidemics of serotypes 1, 2, and 3 occur at approximately the same time and an isolated epidemic of serotype 4 occurs in the intervening years.
+Models in Adams et al. (2016) suggest this is likely the result of cross-protective immunity and may be significantly altered by changes in the interserotypic immune reaction.
 
+There is a large discrepancy in seasonal dengue dynamics between viral sequence genealogies inferences and epidemiological data in hospitalization records in southern Vietnam.
+It is demonstrated that ecological factors such as seasonality, vector dynamics, and spatial structure affect genealogical inferences.
 
 References:
 
