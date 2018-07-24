@@ -32,7 +32,15 @@ What is driving evolution in viruses?
 
 ----
 
-* What explains patterns of genetic diversity?
+## What explains patterns of genetic diversity?
+
+* incursion of human (and bird) flu viruses into pigs that then get established in pig populations
+
+
+
+
+-----
+
 * What explains population dynamics?
 * What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
