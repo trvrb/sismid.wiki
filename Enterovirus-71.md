@@ -17,10 +17,10 @@ Immune Response:
 Current models indicate that herd immunity is the major driving force influencing epidemic dynamics.
 
 Disease:
-
+Rash on hands and feet, fever, and mouth sores. Occasionally causes severe neurological disease.
 
 Viral Genetic Diversity:
 Strains are subdivided into six genogroups A-F. Groups B and C have been further subdivided into 5 subgroups. EV71 is a member of genogroup or serogroup A. 
 
 Population Dynamics:
-not temporally or regionally restricted
+not temporally or regionally restricted. Cases of EV17 appear to be seasonal with a larger early peak followed by a smaller peak later in the (year)[http://journals.plos.org/plosmedicine/article/figure/image?size=large&id=10.1371/journal.pmed.1001958.g001] 
