@@ -51,7 +51,7 @@ What is driving evolution in viruses?
 
 ## What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
-reassortment, dynamics of non-surface proteins
+* reassortment, dynamics of non-surface proteins
 
 
 
