@@ -32,6 +32,9 @@ Questions:
 
 ## 2. What explains patterns of genetic diversity?
 ## 3. What explains population dynamics?
+# Figure 1 of Perelson et al.
+# So far, we have been discussing compartmental models on a population scale, but here we are focusing on within-host viral dynamics resulting in a compartmental model where compartments are infected cells within the patient.
+# These types of models have helped explain phases in viral decay, which helps explain continued mutation even under treatment, potentially providing a mechanism for antiretroviral resistance.
 ## 4. What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
 
 
