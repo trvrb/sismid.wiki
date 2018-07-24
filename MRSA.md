@@ -39,3 +39,7 @@ https://www.nature.com/articles/nrmicro1289.pdf
 
 - Paper by Richardson et al 2018 'https://www.nature.com/articles/s41559-018-0617-0'
 https://www.nature.com/articles/s41559-018-0617-0
+
+-Methicillin-Resistant Staphylococcus aureus (MRSA) Is Increasing in Norway: A Time Series Analysis of Reported MRSA and Methicillin-Sensitive S. aureus Cases, 1997–2010
+John F. Moxnes , Birgitte Freiesleben de Blasio, Truls Michael Leegaard, Aina E. Fossum Moen
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0070499
