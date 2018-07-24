@@ -23,7 +23,8 @@ This is a single-strand positive RNA virus, i.e. it doesn't need to be re-transc
 2)
 The four (or five?) serotypes have co-circulated in Bangkok for several decades with epidemic outbreaks occurring every 8–10 years.
 Epidemics of serotypes 1, 2, and 3 occur at approximately the same time and an isolated epidemic of serotype 4 occurs in the intervening years.
-Models in Adams et al. (2016) suggest this is likely the result of cross-protective immunity and may be significantly altered by changes in the interserotypic immune reaction.
+Models in Adams et al. (2016) suggest this is likely the result of cross-protective immunity, i.e. recognized antigen of one serotype informing an immune response to a subsequently-encountered different serotype.
+Changes in the interserotypic immune reaction may also influence these dynamics.
 
 There is a large discrepancy in seasonal dengue dynamics between viral sequence genealogies inferences and epidemiological data in hospitalization records in southern Vietnam.
 It is demonstrated that ecological factors such as seasonality, vector dynamics, and spatial structure affect genealogical inferences.
