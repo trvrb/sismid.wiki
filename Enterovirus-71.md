@@ -2,7 +2,7 @@
 
 Lauren, Yuki
 
-#Questions of Interest:
+# Questions of Interest:
 * Which parts of the immune system are regulating pathogens populations? How many strains are there?
 * What explains patterns of genetic diversity?
 * What explains population dynamics?
