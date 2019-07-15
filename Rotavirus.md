@@ -5,6 +5,7 @@
 Rotavirus
 	dsRNA
 	stable in environment
+![](https://ars.els-cdn.com/content/image/1-s2.0-S156713481200367X-gr3.jpg)
 
 10 VP7 and 7 VP4
 
