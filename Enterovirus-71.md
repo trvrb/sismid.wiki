@@ -1,4 +1,4 @@
-# Group
+# Group: Lisa, Mike, Nancy
 
 # Notes
 
