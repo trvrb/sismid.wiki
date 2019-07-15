@@ -15,4 +15,4 @@
 
 * Exercise 2: investigate pathogen-specific serological data
 * * Question 2: how many "strains" exist for your pathogen? Are there canonical serotypes? Or is it fuzzier?
-* * * There doesn't seem to be any other bacteria strains, however, from the vaccine there can be pertactin-deficient strains which can lead to vaccinated individuals to get infected.
+* * * There doesn't seem to be any other bacteria strains, however, from the vaccine there can be pertactin-deficient strains which can lead to vaccinated individuals to get infected (citation https://www.cdc.gov/pertussis/pertactin-neg-strain.html).
