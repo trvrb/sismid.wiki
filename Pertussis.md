@@ -7,8 +7,11 @@
 # Notes
 
 * Exercise 1: Review main immune interactions for chosen pathogens
-* * Question 1: What are the main immune selective pressures on the pathogen?
+ * * Question 1: What are the main immune selective pressures on the pathogen?
 * * *  One of the main driving forces for the evolution of B. pertussis is the immune pressure of vaccination (citation https://www.nature.com/articles/srep12888).
 * * * There is a chance that a fully vaccinated person, of any age, can catch this disease but the infection is mild (citation https://www.cdc.gov/pertussis/about/causes-transmission.html)
 * * * Possibly zoonotic; non-human primates are highly susceptible to B. pertussis. Zoos vaccinate their primates. unknown if it's in wildlife or just circulating within zoos (citation https://en.wikipedia.org/wiki/Bordetella_pertussis#As_a_zoonotic_disease).
-* * * Two toxins are responsible for inhibiting the immune system
+* * * Two toxins are responsible for inhibiting the immune system.    
+
+* Exercise 2: investigate pathogen-specific serological data
+* * Question 2: how many "strains" exist for your pathogen? Are there canonical serotypes? Or is it fuzzier?
