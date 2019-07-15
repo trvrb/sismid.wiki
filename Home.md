@@ -1,12 +1,9 @@
 # Pathogens
 
 * [[Dengue]]
-* [[Enterovirus 71]]
-* [[HIV]]
-* [[Malaria]]
-* [[Norovirus]]
-* [[MRSA]]
-* [[Flu]]
+* [[Enterovirus]]
+* [[Pertussis]]
+* [[Rotavirus]]
 
 # Presentations
 
