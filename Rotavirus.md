@@ -12,6 +12,8 @@ These mechanisms include (1) accumulation of point mutations (genetic drift) tha
 
 10 VP7 and 7 VP4
 
+Epidemiological studies (largely hospital based) have shown that 5 rotavirus genotypes (G1P[8], G3P[8], G4P[8], G2P[4], and G9P[8]) have been the most common types causing severe disease in children in most countries during the last 20 years
+
 nABs against outer glycoprotein
 	g and p assignment serotypes
 	G1 accounts for 75% of isolates
