@@ -18,6 +18,8 @@ RV infection is a relatively poor inducer of cytokine-secreting, virus-specific 
 Rotavirus
 	dsRNA
 	stable in environment
+
+2) Genetic diversity:
 ![](https://ars.els-cdn.com/content/image/1-s2.0-S156713481200367X-gr3.jpg)
 - Phylogenies do not show as strong of genetic drift as influenza, partly because lower mutation rate and dsRNA
 - Because of lower homotypic immunity than influenza, promotes coexistence of strains rather than sequential replacement of strains within subtypes
