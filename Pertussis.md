@@ -18,4 +18,7 @@
 * * * There doesn't seem to be any other bacteria strains, however, from the vaccine there can be pertactin-deficient strains which can lead to vaccinated individuals to get infected (citation https://www.cdc.gov/pertussis/pertactin-neg-strain.html).
 
 
-* Population dynamics/timeseries:  https://www.mivegec.ird.fr/images/stories/PDF_files/0439.pdf
+* Population dynamics/timeseries: 
+* * https://www.mivegec.ird.fr/images/stories/PDF_files/0439.pdf
+* * https://royalsocietypublishing.org/doi/abs/10.1098/rspb.2004.2847
+* * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4462337/
