@@ -76,4 +76,5 @@ Immune response
 - (C/D) - Equal protection against current strains but weak against new strain. In (C), new strain now cycles with G1P[8]
 
 Outstanding questions:
+- Heterotypic immunity - cross-neutralization panels and antigenic cartography
 - Can a new strain invade in absence of vaccination?
