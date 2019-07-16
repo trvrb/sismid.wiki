@@ -41,3 +41,13 @@ Monitoring
 Immune response
 	B and T
 	VP4 and VP7 neutralize
+
+
+Population dynamics:
+- G1P[8] is the dominant strain in most parts of the world, but occasionally other strains dominate
+![](https://www.pnas.org/content/pnas/108/48/19353/F1.large.jpg?width=800&height=600&carousel=1)
+
+- Modeled the strength of homo- and heterotypic immunity and its impact on coexistence and cyclic dynamics
+- Introduced vaccination which either provided stronger immunity to G1P[8] or equal immunity against all
+- Preferential immunity against G1P[8] lead to the dominance of other strains
+- Equal immunity against all lead to continued dominance of G1P[8]
