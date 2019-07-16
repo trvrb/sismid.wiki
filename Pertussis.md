@@ -26,3 +26,4 @@
 * * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4462337/
 * * http://rohanilab.ecology.uga.edu/wp-content/uploads/2013/11/Blackwood_et2012.pdf
 * * https://www.sciencedirect.com/science/article/pii/S0264410X06010097
+* * https://www.cambridge.org/core/journals/epidemiology-and-infection/article/seasonal-patterns-in-time-series-of-pertussis/F87D5148B8E7CAE52AADDE563766A1B8
