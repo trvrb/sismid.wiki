@@ -23,6 +23,9 @@ Rotavirus
 
 ![](https://ars.els-cdn.com/content/image/1-s2.0-S156713481200367X-gr3.jpg)
 - Different species
+- Epidemiological studies (largely hospital based) have shown that 5 rotavirus genotypes (G1P[8], G3P[8], G4P[8], G2P[4], and G9P[8]) have been the most common types causing severe disease in children in most countries during the last 20 years
+- Genotypes vary across years cycling 3-7 years (rotavirus a)
+
 
 ![](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/gbe/7/9/10.1093_gbe_evv157/2/m_evv157f3p.jpeg?Expires=1563391232&Signature=IYFn-gUqTMtFY~90-Ug-pAeErCZEo46VOXbO8gC44MhvNtEs4IxN3-KyKUI-08RdfVg3yvy2DswuuS6OU7zaHP1EC57Kbc7TIXXmAOr7Zv0neUuB3uRYq~h9IAtVLMwtJZ3t7BgVbNU5tb9kEhZRz3CFdSwkQ8OH8TiDZi5aGzytYSrjNNB~P7G0b9990hRkyQOKwM-NpikKyOr8fPP~R9ozHLP2-efWC2MUVSqYHIXgAhAsriYot5cf8wroxiLd9k7h9oAnweN4MvX8Hy2oHFpl3MHNzEFwQhc~JtyP8143s6DygIfr7NwvOcqSQEJgIMXB1B6IU4mAZ08~E~IORw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
 - Phylogenies do not show as strong of genetic drift as influenza, partly because lower mutation rate and dsRNA
@@ -36,7 +39,6 @@ These mechanisms include (1) accumulation of point mutations (genetic drift) tha
 
 10 VP7 and 7 VP4
 
-Epidemiological studies (largely hospital based) have shown that 5 rotavirus genotypes (G1P[8], G3P[8], G4P[8], G2P[4], and G9P[8]) have been the most common types causing severe disease in children in most countries during the last 20 years
 
 nABs against outer glycoprotein
 	g and p assignment serotypes
@@ -45,9 +47,6 @@ G1P8
 
 2008 WGS genotyping
 	Multiple Genes used to classify
-
-Monitoring
-	Genotypes vary across years cycling 3-7 years (rotavirus a)
 
 Immune response
 	B and T
