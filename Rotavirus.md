@@ -20,9 +20,13 @@ Rotavirus
 	stable in environment
 
 2) Genetic diversity:
+
 ![](https://ars.els-cdn.com/content/image/1-s2.0-S156713481200367X-gr3.jpg)
 - Phylogenies do not show as strong of genetic drift as influenza, partly because lower mutation rate and dsRNA
 - Because of lower homotypic immunity than influenza, promotes coexistence of strains rather than sequential replacement of strains within subtypes
+
+![](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/gbe/7/9/10.1093_gbe_evv157/2/evv157f2p.jpeg?Expires=1563391440&Signature=xNJ6WSL8bahejz-V4PeMpVaWgzMNVrvTMDzCrECtXeW5km18xgwK-PMYdAibD33chy1oJomhoGM0ZJlZLTQhvwG2z15obINOjo84DpObJwDcGr8C8j0iW7RZl0fnUnB0ZdSPcNZqLSsKFE5ulm~YFWJrr0wpWBTFLq0yHxbwILX1Z1qjWh4XelvC70Txbjs8KSo~4EQZXNgFGTE4mb2aK14fvOjgZQhC-R9cZsBHteBDEnl2U4xTk6jtkg2sB20YS7P0AxSa6rjWOiWsFGCWFRGuvJnRb7MAhzqduxtQeMiISm2TStActiiYNrO1H6b~e~YI0KvMMxyzHgI0M-B0ww__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
+- Emergence of new clades after vaccination programs started
 
 These mechanisms include (1) accumulation of point mutations (genetic drift) that can lead to antigenic changes; (2) reassortment that lead to viruses with novel genetic and antigenic characteristics, which can occur as a result of exchange between 2 human strains or human and animal strains; (3) direct transmission of animal strains into a human host; and (4) gene rearrangement (eg, deletions, duplications, and insertions) into coding or noncoding regions, primarily of nonstructural genes
 
