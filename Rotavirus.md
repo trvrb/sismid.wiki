@@ -54,7 +54,7 @@ Immune response
 	VP4 and VP7 neutralize
 
 
-Population dynamics:
+4) Population dynamics:
 - G1P[8] is the dominant strain in most parts of the world, but occasionally other strains dominate
 - Cycles are typically 3-11 years
 ![](https://www.pnas.org/content/pnas/108/48/19353/F1.large.jpg?width=800&height=600&carousel=1)
