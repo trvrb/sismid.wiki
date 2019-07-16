@@ -2,6 +2,14 @@
 
 # Notes
 
+1)Immunology
+
+In a seminal paper, Velazquez et al. [80] followed up 200 healthy children over their first 2 years of life for the occurrence of RV disease and for associated immune responses. Primary RV infection typically resulted in AGE, but protection developed against subsequent RV infections, with a progressively lower risk of disease. No moderate or severe disease was observed after 2 RV infections. 
+
+Immunity after neonatal RV infection did not confer protection from reinfection [86–88], but in some cases, it protected against severe clinical disease
+
+
+
 Rotavirus
 	dsRNA
 	stable in environment
