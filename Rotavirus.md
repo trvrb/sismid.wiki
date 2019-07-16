@@ -22,6 +22,9 @@ Rotavirus
 2) Genetic diversity:
 
 ![](https://ars.els-cdn.com/content/image/1-s2.0-S156713481200367X-gr3.jpg)
+- Different species
+
+![](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/gbe/7/9/10.1093_gbe_evv157/2/m_evv157f3p.jpeg?Expires=1563391232&Signature=IYFn-gUqTMtFY~90-Ug-pAeErCZEo46VOXbO8gC44MhvNtEs4IxN3-KyKUI-08RdfVg3yvy2DswuuS6OU7zaHP1EC57Kbc7TIXXmAOr7Zv0neUuB3uRYq~h9IAtVLMwtJZ3t7BgVbNU5tb9kEhZRz3CFdSwkQ8OH8TiDZi5aGzytYSrjNNB~P7G0b9990hRkyQOKwM-NpikKyOr8fPP~R9ozHLP2-efWC2MUVSqYHIXgAhAsriYot5cf8wroxiLd9k7h9oAnweN4MvX8Hy2oHFpl3MHNzEFwQhc~JtyP8143s6DygIfr7NwvOcqSQEJgIMXB1B6IU4mAZ08~E~IORw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
 - Phylogenies do not show as strong of genetic drift as influenza, partly because lower mutation rate and dsRNA
 - Because of lower homotypic immunity than influenza, promotes coexistence of strains rather than sequential replacement of strains within subtypes
 
