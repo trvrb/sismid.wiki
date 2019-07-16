@@ -8,7 +8,12 @@ In a seminal paper, Velazquez et al. [80] followed up 200 healthy children over 
 
 Immunity after neonatal RV infection did not confer protection from reinfection [86–88], but in some cases, it protected against severe clinical disease
 
+The majority of RV-specific B cells circulating in the blood in children express the gut-specific homing receptor α4β7 [106, 107], suggesting local protective action.
 
+RV infection is a relatively poor inducer of cytokine-secreting, virus-specific CD8+ cells [114], although these cells are present in the peripheral blood in most adults [115]. Circulating RV-specific T-helper (Th) cells are detected in blood samples from infants during the convalescent phase [26, 27]. Dendritic cells infected with RV in vitro can stimulate RV-specific T cells to secrete Th1 cytokines [116, 117] and have been shown to produce IFN-γ after infection with rhesus RV [117] but are less efficient in presenting antigens in infants and young children than in adults [114]. The role of cell-mediated immune responses for protection in humans remains to be explored.
+
+![](https://media.nature.com/lw926/nature-assets/nrdp/2017/nrdp201783/images_hires/nrdp201783-f6.jpg)
+![](https://media.nature.com/lw926/nature-assets/nrdp/2017/nrdp201783/images_hires/nrdp201783-f7.jpg)
 
 Rotavirus
 	dsRNA
