@@ -45,9 +45,25 @@ Immune response
 
 Population dynamics:
 - G1P[8] is the dominant strain in most parts of the world, but occasionally other strains dominate
+- Cycles are typically 3-11 years
 ![](https://www.pnas.org/content/pnas/108/48/19353/F1.large.jpg?width=800&height=600&carousel=1)
 
 - Modeled the strength of homo- and heterotypic immunity and its impact on coexistence and cyclic dynamics
+	-- Model based on reduced susceptibility and infectiousness (Rel. risk for homotypic reinfection: 0.01-0.5, Rel. risk for heterotypic reinfection: 0.5-1.0).
+ 	-- After infection with 2 types, assumed that host was immune to all
+![](https://www.pnas.org/content/pnas/108/48/19353/F2.large.jpg?width=800&height=600&carousel=1)
+- Found that shorter cycles occur if relative risk to homotypic strain is weaker (A)
+
 - Introduced vaccination which either provided stronger immunity to G1P[8] or equal immunity against all
-- Preferential immunity against G1P[8] lead to the dominance of other strains
-- Equal immunity against all lead to continued dominance of G1P[8]
+![](https://www.pnas.org/content/pnas/108/48/19353/F3.large.jpg?width=800&height=600&carousel=1)
+- Preferential immunity against G1P[8] lead to the dominance of other strains (B, C)
+- Equal immunity against all lead to continued dominance of G1P[8] (D,E)
+
+- Emergence of novel strains
+![](https://www.pnas.org/content/pnas/108/48/19353/F4.large.jpg?width=800&height=600&carousel=1)
+- (A) Vaccine protects preferentially to G1P[8], with some protection to new strain
+- (B) Vaccine provides no protection against new strain
+- (C/D) - Equal protection against current strains but weak against new strain. In (C), new strain now cycles with G1P[8]
+
+Outstanding questions:
+- Can a new strain invade in absence of vaccination?
