@@ -19,6 +19,8 @@ Rotavirus
 	dsRNA
 	stable in environment
 ![](https://ars.els-cdn.com/content/image/1-s2.0-S156713481200367X-gr3.jpg)
+- Phylogenies do not show as strong of genetic drift as influenza, partly because lower mutation rate and dsRNA
+- Because of lower homotypic immunity than influenza, promotes coexistence of strains rather than sequential replacement of strains within subtypes
 
 These mechanisms include (1) accumulation of point mutations (genetic drift) that can lead to antigenic changes; (2) reassortment that lead to viruses with novel genetic and antigenic characteristics, which can occur as a result of exchange between 2 human strains or human and animal strains; (3) direct transmission of animal strains into a human host; and (4) gene rearrangement (eg, deletions, duplications, and insertions) into coding or noncoding regions, primarily of nonstructural genes
 
