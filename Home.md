@@ -1,16 +1,1 @@
-# Pathogens
-
-* [[Dengue]]
-* [[Enterovirus]]
-* [[Pertussis]]
-* [[Rotavirus]]
-
-# Presentations
-
-Each person in the group should address one of the questions. There will be 10 minutes total for each group presentation. 
-
-* Which parts of the immune system are regulating pathogens populations? How many strains are there?
-* What explains patterns of genetic diversity?
-* What explains population dynamics?
-* What's an outstanding question for your system? How would you conduct a study to address this and how would you analyze data from this study?
-
+The GitHub wiki is no longer used as part of the course. Groups are instead encouraged to collaborate using GDocs.
